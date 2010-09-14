@@ -1,1 +1,5 @@
-Welcome to the nbites wiki!
+h1. Northern Bites Overview
+
+h2. Team Overview
+
+The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College.
