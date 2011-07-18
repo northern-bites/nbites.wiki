@@ -13,14 +13,15 @@ The number to the lab is 798-7125 or x7125. If you don't have card access, call 
 The terminal is the cool black and white screen with the white blinking cursor that you see in any movie, and it helps us to easily do most everything that we do. Using the terminal you can do everything you could do through the graphical interface, and much more.
 
 Some useful commands for the terminal are:
-+**cd** - change directory
-+**man** - manual: this is a long description of a command, i.e. "man cd"
-+**mkdir** - make directory: this actually creates a new directory
-+**ls** - list: shows you all of the files, scripts, and directories where you are
-+**pwd** - print working directory: tells you where you are
-+**make** - compile: you can add -j2 or -j4 to use multiple cores and speed things up
-+**./scriptname** - runs the script that is named "scriptname"
-+**help** - tells you what other commands are available
+
+* **cd** - change directory
+* **man** - manual: this is a long description of a command, i.e. "man cd"
+* **mkdir** - make directory: this actually creates a new directory
+* **ls** - list: shows you all of the files, scripts, and directories where you are
+* **pwd** - print working directory: tells you where you are
+* **make** - compile: you can add -j2 or -j4 to use multiple cores and speed things up
+* **./scriptname** - runs the script that is named "scriptname"
+* **help** - tells you what other commands are available
 
 It would be good to test these out on a computer sometime to familiarize yourself with them. Note that windows has different names for some commands. Also, we don't support windows as a development platform, so if you don't have a mac or linux machine, borrow one of the lab macbooks.
 
