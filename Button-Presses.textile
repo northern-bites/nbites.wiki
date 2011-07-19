@@ -1,0 +1,23 @@
+h1. Button Presses
+
+p. To interact with the Nao, we use sequences of button presses, usually using the chest button.
+
+h2. Chest Button
+
+p. For each number of button presses, the effect is as follows:
+
+# Advance to next game state (initial -> ready -> set -> playing <-> penalized)
+# Remove joint stiffnesses
+# Speak name and IP address
+# Go directly to initial state
+# Enable joint stiffnesses
+# Restart python behaviors (will crash after 17 uses)
+# Restart wireless (runs $>/etc/init.d/wireless restart)
+
+h2. Foot Bumpers
+
+p. When the robot is in the initial state, pressing the left foot bumper once will change which team the robot is on. If the robot is listening to Game Controller, this change will get overridden by Game Controller within seconds.
+
+h3. Other Page Links
+
+p. [[Practical Nao]]
