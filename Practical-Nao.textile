@@ -1,0 +1,46 @@
+h1. Practical Nao
+
+p. This page has practical information for using a Nao robot.
+
+h2. Interact with a Nao
+
+p. The primary means of direct interaction with a Nao is through button presses. You can find a full list of commands on the [[Button Presses]] page.
+
+h2. Booting a Nao
+
+* To turn on a Nao: Press the front chest button.
+* To connect from the terminal via ssh:
+
+<pre><code>$ssh nao@<robot IP></code></pre>
+
+p. We use aliases for our robots for convenience. Usually, you can use <robot's name> (if you are connecting via wireless) or <robot's name>.local (if you are connecting via ethernet).
+
+h2. Shutting down a Nao
+
+p. Preferably, you should shut down the Nao via the command line. ssh into the robot and type:
+
+<pre><code>$shutdown -hf now</code></pre>
+
+p. If this doesn't work, you can perform a hard shutdown by pressing and holding the front chest button.
+
+p. IMPORTANT: Make sure that the Nao's stiffnesses are off or someone is holding it before you shut it down. Otherwise, the Nao will suddenly fall over, and we want to avoid damaging or breaking them. To turn off their stiffnesses, press the chest button twice.
+
+h2. Stopping a Nao
+
+p. To stop the naoqi program without shutting down the robot, ssh into the robot and type:
+
+<pre><code>$nao stop</code></pre>
+
+p. IMPORTANT: Follow the same safety guidelines for turning off the robot. Stopping naoqi will cause stiff robots to fall over and hurt themselves.
+
+h2. Installing and Running our Code on the Nao
+
+p. _Section under construction_
+
+h2. Taking Pictures with the Nao
+
+p. _Section under construction_
+
+h3. Other Page Links
+
+p. [[Beginner's Guide]]
