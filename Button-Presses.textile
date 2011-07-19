@@ -19,7 +19,7 @@ You can check out the code for the button presses here in "RoboGuardian":https:/
 
 h2. Foot Bumpers
 
-p. When the robot is in the initial state, pressing the left foot bumper once will change which team the robot is on. If the robot is listening to Game Controller, this change will get overridden by Game Controller within seconds.
+p. When the robot is in the initial state, pressing the left foot bumper once will change which team the robot is on. If the robot is listening to Game Controller, this change will get overridden by Game Controller within seconds. Similarly, pressing the right foot bumper once will change which team has kickoff, also overridden by Game Controller.
 
 h3. Other Page Links
 
