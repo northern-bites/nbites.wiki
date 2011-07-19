@@ -4,7 +4,7 @@ p. To interact with the Nao, we use sequences of button presses, usually using t
 
 h2. Chest Button
 
-p. For each number of button presses, the effect is as follows:
+p. To turn the Nao on, press the chest button once and wait. To turn a nao off using the chest button, press and hold the button. While the Nao is on, there are a variety of commands available through button presses. For each number of button presses, the effect is as follows:
 
 # Advance to next game state (initial -> ready -> set -> playing <-> penalized)
 # Remove joint stiffnesses
