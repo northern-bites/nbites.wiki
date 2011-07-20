@@ -33,9 +33,38 @@ p. To stop the naoqi program without shutting down the robot, ssh into the robot
 
 p. IMPORTANT: Follow the same safety guidelines for turning off the robot. Stopping naoqi will cause stiff robots to fall over and hurt themselves.
 
-h2. Installing and Running our Code on the Nao
+h2. Installing our Code on the Nao
 
-p. _Section under construction_
+p. This section assumes that you have all of the needed software already on your machine. If you don't, check out the [[Installing Software]] and [[Getting our Code]] pages.
+
+p. Once you're all set up, open a terminal and cd into the nbites/src/man/ directory. Run the following commands:
+
+<pre><code>$make clean
+$make cross</code></pre>
+
+p. "make" is the compiling command. "clean" resets everything to defaults, which tends to solve a lot of problems. If you're having problems compiling, or you've just upgrade/updated something (like the SDK), make sure to run "make clean". "make cross" brings up a setup page for the compiler. At first, there are only a couple fields you need to worry about here.
+
+* "GC_PLAYER_NUMBER" is the player number. Game controller uses this to penalize the right robots.
+* "GC_PLAYER_TEAM" is the player's team code. Robots with the same team code will think they are on the same team.
+* "PYTHON_PLAYER" is the behavior you're loading onto the robot. These always start with a lowercase p, such as "pBrunswick" (our normal game player), "pSnapshot" (a special behavior for picture taking), and "pNone" (which, unsurprisingly, does nothing).
+* "REMOTE_ADDRESS" is the IP for the robot. Usually, you can either use <robotname> if you're installing via wireless, or <robotname>.local if you're installing over ethernet.
+* "ROBOT_NAME" is the name of the robot you're using.
+* "CMAKE_BUILD_TYPE" should always be set to "Release".
+* "COLOR_TABLE" is the color table the robot will use for vision. Usually this is correct already.
+
+p. Unless you have a very good reason to and you know what you're doing, don't change any of the other settings. Remember that running "make clean" will reset all the defaults. Once you've set your behavior and robot IP, press the 'c' key to configure, then the 'g' key to generate the files. Finally, make sure the robot is on and run the command:
+
+<pre><code>$make install -j4</code></pre>
+
+p. This will install the code onto the robot. It will take a few minutes the first time, but it's faster the next time, I swear. As long as you didn't change too much. If you have a multicore computer, make sure you have the "-j4" at the end, as this will make it 4 times faster. If your computer doesn't have 4 cores, or you don't know, use it anyway, since it won't slow you down. Anyway, if you want to know more about how this entire system actually works, check out [[The Build System]].
+
+h2. Running our Code on the Nao
+
+p. Once you've turned on a robot and installed the behavior you want, you'll want to restart the robot. This ensures that it's now running the code you just installed. ssh into the robot and run the following command:
+
+<pre><code>$nao restart && naolog</code></pre>
+
+p. The first part will restart naoqi, which will take a few minutes. The second part means that all output from the behavior you run will show up in your terminal. This lets you catch compiler errors, behavior crashes, and all sorts of useful debugging information. Once the robot starts up, you'll see a lot of color coded stuff, part of which should tell you which behavior is loaded. The robot automatically starts in "initial" mode, so use [[Button Presses]] to get it in "playing". Don't forget to turn the stiffnesses off before shutting the robot down!
 
 h2. Taking Pictures with the Nao
 
