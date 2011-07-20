@@ -1,5 +1,7 @@
 Currently (summer 2011) we have two distinct goals, one YELLOW and one BLUE.  This is likely to change soon.  Each goal consists of two posts connected by a crossbar.  The goal of the vision system is to accurately detect these goals and provide distance and bearing information to our localization system.  
 
+![A RoboCup Goal](https://robocup.bowdoin.edu/media/wiki/Goal.jpg)
+
 Since we know where the goals are on the field we use that information to constrain our search for posts.  In particular the goal posts are relatively near the field edges.  That means they are normally almost completely above the field horizon in the image (this is not true when the robot is at the side of the goals).  
 
 The first part of our algorithm is to scan up from the field horizon in every column of the image.  As we scan we look for runs of YELLOW or BLUE.  If the runs meet our criteria we save them in a data structure.  Once we have scanned all of the columns we then look specifically for BLUE and YELLOW posts.  
