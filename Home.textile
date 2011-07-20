@@ -20,6 +20,7 @@ h2. Overviews of the man major components
 ** [[Logging]]
 * [[Localization]]
 * [[Behaviors]]
+** [[The Goalie]]
 
 h2. And what makes it tick (well, besides the CPU clock :) )
 * [[The Build System]]
