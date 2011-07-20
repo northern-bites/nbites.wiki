@@ -1,4 +1,4 @@
-The Northern Bites vision system consists of a variety of steps.  The individual steps here can be quite complex and will have their own pages. The main vision loop described here takes place mainly in Threshold.cpp which can be found in src/man/vision/
+The Northern Bites vision system consists of a variety of steps.  The individual steps here can be quite complex and will have their own pages. The main vision loop described here takes place mainly in [Threshold.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/vision/Threshold.cpp) which can be found in src/man/vision/
 
 1.  Transfer the image from the camera.  
 2.  Color Segment the raw image while simultaneously scanning for edge points for the Hough Transform  
