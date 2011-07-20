@@ -1,0 +1,18 @@
+The Northern Bites vision system consists of a variety of steps.  The individual steps here can be quite complex and will have their own pages.
+
+1.  Transfer the image from the camera.  
+2.  Color Segment the raw image while simultaneously scanning for edge points for the Hough Transform  
+3.  Find the field horizon and convex hull of the field by looking for GREEN pixels  
+4.  Perform the Hough Transform to find lines limiting the search to the area under the convex hull  
+5.  Intersect the lines to find field corners  
+6.  Scan up vertically from the convex hull to look for goal posts  
+7.  Scan down vertically from the convex hull to find balls, field crosses, and robots - note: plan to switch to horizontal scan  
+8.  Identify all "objects" on the field  
+9.  Determine localization information for each object (distance, bearing, etc.)  
+## Limitations and ideas for improvement
+1.  Instead of slow vertical scans, scan the field horizontally.  We can also take advantage of the fact that items nearer to us are larger (and therefore our scan resolution can be coarser).  
+2.  We only look for robots below the convex hull.  Looking for white, rather than bands may work better.  
+3.  We do not see partially occluded goal posts.  In conjunction with field lines we could overcome this limitation for many situations.  
+4.  Color segmentation, while useful, has lots of problems - it is imprecise, takes laborious calibration, etc.  We are trying to move increasingly to edge-based approaches  
+5.  We are purely sensor driven.  Which is to say we don't use any memory or any knowledge to help.  This has many advantages, but ultimately it slows things down and makes us less precise than we could be.  
+6.  Our distance estimates are either based on size in the image (e.g. the width of a post) or on pose information (the position and geometry of the camera).  Both have their problems.  Pose works better, but small errors in pose lead to increasingly large errors as the distance gets further.  We can help by using the nearest objects to estimate distance to further objects.  
