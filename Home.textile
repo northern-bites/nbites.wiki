@@ -12,11 +12,12 @@ h2. Beginner stuff
 
 h2. Overviews of the man major components
 * [[Vision]]
+** [[Line Detection]]
 * [[Motion]]
-* [[Kicks]]
-* [[Scripted Motions]]
+** [[Kicks]]
+** [[Scripted Motions]]
 * [[Memory]]
-* [[Logging]]
+** [[Logging]]
 * [[Localization]]
 * [[Behaviors]]
 
@@ -25,3 +26,4 @@ h2. And what makes it tick (well, besides the CPU clock :) )
 * [[Python wrapping]]
 * [[Sensor monitoring]]
 * [[Tool]]
+* [[Threads]]
