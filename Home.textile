@@ -16,6 +16,7 @@ h2. Overviews of the man major components
 ** [[Field Horizon and Convex Hull]]  
 ** [[Goal Posts]]
 ** [[The Ball]]
+** [[Robots]]
 ** [[Field Crosses]]
 * [[Motion]]
 ** [[Kicks]]
