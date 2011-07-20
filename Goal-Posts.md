@@ -1,4 +1,4 @@
-Currently (summer 2011) we have two distinct goals, one YELLOW and one BLUE.  This is likely to change soon.  Each goal consists of two posts connected by a crossbar.  The goal of the vision system is to accurately detect these goals and provide distance and bearing information to our localization system.  
+Currently (summer 2011) we have two distinct goals, one YELLOW and one BLUE.  This is likely to change soon.  Each goal consists of two posts connected by a crossbar.  The goal of the vision system is to accurately detect these goals and provide distance and bearing information to our localization system. The code for finding goal posts is in the ill-named (it was a good name 5 years ago) [ObjectFragments.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/vision/ObjectFragments.cpp).  
 
 ![A RoboCup Goal](https://robocup.bowdoin.edu/media/wiki/Goal.jpg)
 
