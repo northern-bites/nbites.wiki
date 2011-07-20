@@ -5,7 +5,7 @@ The Northern Bites vision system consists of a variety of steps.  The individual
 3.  Find the [[Field Horizon and Convex Hull]] of the field by looking for GREEN pixels  
 4.  Perform the Hough Transform to find lines limiting the search to the area under the convex hull  
 5.  Intersect the lines to find field corners  
-6.  Scan up vertically from the convex hull to look for goal posts  
+6.  Scan up vertically from the convex hull to look for [[Goal Posts]]    
 7.  Scan down vertically from the convex hull to find balls, field crosses, and robots - note: plan to switch to horizontal scan  
 8.  Identify all "objects" on the field  
 9.  Determine localization information for each object (distance, bearing, etc.)  
