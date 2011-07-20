@@ -13,7 +13,8 @@ h2. Beginner stuff
 h2. Overviews of the man major components
 * [[Vision]]
 ** [[Line Detection]]
-** [[Field Horizon and Convex Hull]]
+** [[Field Horizon and Convex Hull]]  
+** [[Goal Posts]]
 * [[Motion]]
 ** [[Kicks]]
 ** [[Scripted Motions]]
