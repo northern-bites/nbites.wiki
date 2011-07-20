@@ -2,7 +2,7 @@ h1. Northern Bites
 
 The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College. If you're interested to find out more about the team and its endeavors then visit the "Northern Bites website":http://robocup.bowdoin.edu/blog/ or check out our [[Team Overview]]. This wiki will guide you through starting off using our code and the way it works. It is by far a complete description of our code base, but if there is something that you can't find on the wiki and you think would be useful then make sure to add it! Also you can also ask the living wikis (a.k.a "team members":https://github.com/northern-bites) about anything.
 
-A few useful beginner links:
+Without further ado, links!
 
 h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
