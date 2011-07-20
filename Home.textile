@@ -25,6 +25,11 @@ h2. Overviews of the man major components
 ** [[Logging]]
 * [[Localization]]
 * [[Behaviors]]
+** [[Kick Decider]]
+** [[Playbook]]
+** [[Player]]
+** [[Navigator]]
+** [[Head Tracker]]
 ** [[The Goalie]]
 * [[Comm]]
 
