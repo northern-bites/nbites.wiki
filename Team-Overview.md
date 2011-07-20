@@ -1,4 +1,4 @@
-h2. Team Overview
+## Team Overview
 
 The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College.6
 
