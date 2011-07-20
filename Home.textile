@@ -1,23 +1,25 @@
-h1. Northern Bites Overview
+h1. Northern Bites
 
-h2. Team Overview
+The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College. If you're interested to find out more about the team and its endeavors then visit the "Northern Bites website":http://robocup.bowdoin.edu/blog/ or check out our [[Team Overview]]. This wiki will guide you through starting off using our code and the way it works. It is by far a complete description of our code base, but if there is something that you can't find on the wiki and you think would be useful then make sure to add it! Also you can also ask the living wikis (a.k.a "team members":https://github.com/northern-bites) about anything.
 
-The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College.6
+A few useful beginner links:
 
-The Northern Bites began in 2005 as an honors project by Greydon Foil ('05).  The team competed in the U.S. Open that year and did not score a goal, but did earn a 0-0 tie.
+h2. Beginner stuff
+* [[So You Want to Join the Northern Bites]]
+* [[Beginner's Guide]]  
 
-In 2006, the Northern Bites won their first match at the U.S. Open by defeating a team from Brown University.  The 2006 team was also the first to compete at RoboCup, which was held in Bremen, Germany.  That team made it to the final 16 with wins over Spelman (1-0) and TJ Ark (5-1) along the way.
+h2. Overviews of the man major components
+* [[Vision]]
+* [[Motion]]
+* [[Kicks]]
+* [[Scripted Motions]]
+* [[Memory]]
+* [[Logging]]
+* [[Localization]]
+* [[Behaviors]]
 
-In 2007 the Northern Bites won the world championship in Atlanta, GA by defeating the defending champs NUBots 5-1.
-
-In 2008 the Northern Bites finished 3rd in the last four-legged league competition.  The Bites' only loss came in a 0-0 game against eventual champion The German Team.  The game went to penalty shots and the Bites lost 2-0.  Also in 2008, the Bites competed in the initial Standard Platform League competition featuring humanoid robots.  The Bites finished in the top 8 despite not having any functioning cameras on their robots.
-
-In 2009 the Northern Bites finished 2nd in the Standard Platform League in Graz, Austria.  The 14 goals the Northern Bites was second most in the tournament by a wide margin.
-
-In 2010 the Northern Bites made the quarterfinals in Singapore, but lost to eventual 2nd place finisher rUNSWift.
-
-In 2011 the Northern Bites made the round of 16, but failed to advance to the quarterfinals for the first time since 2006.
-
-h3. Other Page Links
-[[Beginner's Guide]]  
-[[So You Want to Join the Northern Bites]]
+h2. And what makes it tick (well, besides the CPU clock :) )
+* [[The Build System]]
+* [[Python wrapping]]
+* [[Sensor monitoring]]
+* [[Tool]]
