@@ -18,6 +18,6 @@ CMake will generate most of the flags it passes to GCC automatically (like -I an
 
 The compilation and optimization flags we pass to gcc are defined at the top of [base_definitions.cmake](https://github.com/northern-bites/nbites/blob/master/src/man/cmake/base_definitions.cmake).
 
-The `-On` flag specifies optimization level, where 3 is the highest. The short story is that the compiler makes really safe optimization up to `-O2`, but `-O3` really cracks the whip and hella-optimizes the code. Of course the downside is that if bugs are introduced at `-O3` level they're hard to trace because the code becomes mangled. 
+The `-On` flag specifies optimization level, where 3 is the highest. The short story is that the compiler makes really safe optimization up to `-O2`, but `-O3` really cracks the whip and hella-optimizes the code. Of course the downside is that if bugs are introduced at `-O3` level they're hard to trace because the code becomes mangled. Also, of note is the fact that any optimization level lower than `-O3` makes our code run really slow.
 
 The `-w...` flags specified are used to suppress compiler warnings. Compiler warnings occur when the compiler detects something iffy about the code (unused variables, etc.) but if the problem is not severe enough, then it won't abort the compilation process. Some warnings are important though, for example if you inadvertently convert a variable from float to int, then you will lose all of the decimal part in the conversion.
