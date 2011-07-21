@@ -6,5 +6,5 @@ To look at the layers at the basis of compilation closer:
 * [[Makefiles]]
 * [[NBites CMake Setup]]
 
-And also some useful information about [[CCache]]
+And also some useful information about [[CCache]].
 
