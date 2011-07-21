@@ -22,6 +22,7 @@ p. Some useful commands for the terminal are:
 * **make** - compile: you can add -j2 or -j4 to use multiple cores and speed things up
 * **./scriptname** - runs the script that is named "scriptname"
 * **help** - tells you what other commands are available
+* **grep** - the fastest way to find anything, e.g. "grep MacGuffin *.java" would find all instances of MacGuffin in every file whose name ends in .java
 
 p. It would be good to test these out on a computer sometime to familiarize yourself with them. Note that windows has different names for some commands. Also, we don't support windows as a development platform, so if you don't have a mac or linux machine, borrow one of the lab macbooks.
 
