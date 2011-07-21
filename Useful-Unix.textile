@@ -1,6 +1,6 @@
 h1. Useful Unix
 
-p. A good place to find lots of information for beginners is [here](http://vic.gedris.org/Manual-ShellIntro/1.2/ShellIntro.pdf).
+p. A good place to find lots of information for beginners is "here":http://vic.gedris.org/Manual-ShellIntro/1.2/ShellIntro.pdf.
 
 p. Using the terminal/emacs will be a lot less painful if you know the shortcuts/commands.
 
