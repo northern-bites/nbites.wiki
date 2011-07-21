@@ -11,7 +11,8 @@ h2. Keyboard Shortcuts
 * Ctrl + 'd': delete forward one character.
 * Ctrl + 'c': cancel currently running program or command.
 * Ctrl + 'k': "kill" the current line, which deletes all characters from the cursor to the end of the line
-* Ctrl + 'w': delete backwards one word.
+* Ctrl + 'w': delete backwards one word.  
+* Up Arrow: gives you the contents of your last command (can be used repeatedly to go back any number of commands)  
 
 h2. Scripts
 
