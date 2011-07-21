@@ -6,6 +6,5 @@ To look at the layers at the basis of compilation closer:
 * [[Makefiles]]
 * [[NBites CMake Setup]]
 
-And also some useful information about cross-compiling:
+And also some useful information about [[Cross-compiling]] and [[CCache]]
 
-* [[Cross-compiling]]
