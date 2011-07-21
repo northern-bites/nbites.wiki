@@ -8,7 +8,7 @@ You can read more about make and Makefile in this [tutorial](http://mrbook.org/t
 ### Makefiles in the src folder context
 We use manually coded makefiles in order to make the cmake calls that will generate the makefiles needed to build our code.
 Therefore these makefiles are usually made up of mostly virtual targets, and none of them actually make any calls to gcc.
-After cmake is done doing its thing, then these makefiles will also call make on the CMake generated Makefiles. The cool thing is that any flags passed to the original make command get passed down to the new make command (NBites e.g. if you call make -j4, then it's as if you are calling make -j4 on the CMake generated Makefiles as well, which is what actually speeds up the compiling of the code!).
+After cmake is done doing its thing, then these makefiles will also call make on the CMake generated Makefiles. The cool thing is that any flags passed to the original make command get passed down to the new make command (NBites e.g. if you call `make -j4`, then it's as if you are calling `make -j4` on the CMake generated Makefiles as well, which is what actually speeds up the compiling of the code!).
 You can look at the QTool [Makefile](https://github.com/northern-bites/nbites/blob/master/src/qtool/Makefile) for a good example of this.
 
 ### Makefiles in the build folder context
