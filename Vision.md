@@ -7,7 +7,7 @@ The Northern Bites vision system consists of a variety of steps.  The individual
 5.  Intersect the lines to find field corners  
 6.  Scan up vertically from the convex hull to look for [[Goal Posts]]    
 7.  Scan down vertically from the convex hull to find [[The Ball]], [[Field Crosses]], and [[Robots]] (and [[Other Vision Stuff]]) - note: plan to switch to horizontal scan  
-8.  Identify all "objects" on the field  
+8.  Perform [[Object Recognition]]   
 9.  Determine localization information for each object (distance, bearing, etc.)  
 
 ## Limitations and ideas for improvement
