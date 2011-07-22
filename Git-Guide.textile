@@ -1,0 +1,25 @@
+h1. Git Guide
+
+p. This page has details on how to install and set up git. For our guidelines on how to use git, see [[Git Rules]].
+
+h2. Software
+
+p. First, you'll need to download git onto your computer. For macs, download the package from "here":http://code.google.com/p/git-osx-installer/. For linux users (or mac users without the most recent OS), look for binaries "here":http://git-scm.com/. You'll also want to download the gitk program (it's very useful), so run this command from a terminal to get it:
+
+<pre><code>$sudo apt-get install gitk</code></pre>
+
+p. Next, you'll want to download our code from github. The [[Github]] page has everything you need to know to get a new github account up and running, and to get the northern bites code.
+
+h2. Guides
+
+p. You'll probably want to check out a few git guides to get you more acquainted with the software.
+
+* "GitMagic":http://www-cs-students.stanford.edu/~blynn/gitmagic/ch02.html for a quick tutorial.
+* "One Hour Git Screencast":https://robocup.bowdoin.edu/files/git/peepcode-015-git.mov if you prefer video.
+* "Git Server Setup":http://blog.commonthread.com/2008/4/14/setting-up-a-git-server
+* "Git Reference":http://gitref.org/ very simple layout, great resource.
+* "ProGit":http://progit.org/ a great a free (online) book on effective git use.
+* "Git for the Lazy":http://www.spheredev.org/wiki/Git_for_the_lazy a simple reference for beginners.
+* "Git Immersion":http://gitimmersion.com/index.html a nice walkthrough
+
+p. You should also check out the [[Git Tweaks]] page for some very useful personalizations. They will make your life much easier, trust me.
