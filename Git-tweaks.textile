@@ -50,3 +50,8 @@ p. On mac OS X, to be able to tab complete names of branches, remotes, etc in gi
 Then, add this line to your .bash_rc, .profile, .bash_profile, or equivalent:
 
 bc. source .git-completion.sh
+
+h3. Other Links
+
+p. [[Git Guide]]
+[[Git Rules]]
