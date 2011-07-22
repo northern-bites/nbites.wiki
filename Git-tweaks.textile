@@ -1,0 +1,45 @@
+h1. Git Tweaks
+
+h2. Required
+
+p. You need to set your username and email so that anyone else using git knows who committed what.
+
+<pre><code>$git config --global user.name "Robert C. Ball"
+$git config --global user.email "rball@bowdoin.edu"
+</code></pre>
+
+p. If you are working on someone else's user name, or on a shared account, you will not want to set these globally. If you leave off the '--global' option, you can sent these values for each individual git repository, thus enabling multiple people to maintain separate repositories on the same computer. We would like to maintain accountability for all code changes, less for blaming people when something goes wrong than for being able to find out who to talk to about a problem.
+
+h2. Optional
+
+p. You will probably find it useful to set some aliases. Let's be honest, we're all lazy, and typing "checkout" over and over is annoying, so eventually you'll want to set at least a few of these up.
+
+<pre><code>$git config --global alias.br branch
+$git config --global alias.ci commit
+$git config --global alias.co checkout
+$git config --global alias.st status
+</code></pre>
+
+p. If you prefer not to use vi (the default editor) you can set your editor with the command:
+
+<pre><code>$git config --global core.editor "emacs -nw"
+</code></pre>
+
+p. (On linux, this sets the editor to be emacs on the command line. Remove the '-nw' to pop up a GUI.)
+
+p. You can colorize the output of many git commands too:
+
+<pre><code>$git config --global color.status auto
+</code></pre>
+
+h2. Productivity Enhancements
+
+p. To see your currently checked out git branch in your command prompt, add this to your .bashrc, .profile, .bash_profile, or equivalent:
+
+bc. #Git branch in the prompt
+export PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[31m\]`git branch 2>/dev/null|cut -f2 -d\* -s`\[\033[01;34m\]$\[\033[00m\] '
+
+p. On mac OS X, to be able to tab complete names of branches, remotes, etc in git, download "this":https://robocup.bowdoin.edu/files/git/git-completion.sh file and rename it (use the 'mv' command in the terminal) to ~/.git-completion.sh
+Then, add this line to your .bash_rc, .profile, .bash_profile, or equivalent:
+
+bc. source .git-completion.sh
