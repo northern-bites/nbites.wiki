@@ -37,7 +37,14 @@ h2. Productivity Enhancements
 p. To see your currently checked out git branch in your command prompt, add this to your .bashrc, .profile, .bash_profile, or equivalent:
 
 bc. #Git branch in the prompt
-export PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[31m\]`git branch 2>/dev/null|cut -f2 -d\* -s`\[\033[01;34m\]$\[\033[00m\] '
+export PS1='\
+[\033[01;32m\]\u@\h\
+[\033[01;34m\] \w\
+[\033[31m\]`git branch 2>/dev/null|cut -f2 -d\* -s`\
+[\033[01;34m\]$\
+[\033[00m\] '
+
+p. Since the github wiki, or possibly just your browser in general, does some weird auto formatting, the above code is written across a bunch of different lines. Sorry. Make sure that when you put this into your bash profile, you only have it on 2 lines: the first is "#Git branch in the prompt", the second line should be everything else (without any line breaks).
 
 p. On mac OS X, to be able to tab complete names of branches, remotes, etc in git, download "this":https://robocup.bowdoin.edu/files/git/git-completion.sh file and rename it (use the 'mv' command in the terminal) to ~/.git-completion.sh
 Then, add this line to your .bash_rc, .profile, .bash_profile, or equivalent:
