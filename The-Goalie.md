@@ -31,4 +31,16 @@ The goalie stops chasing when:
 
 
 # Positioning
-The goalie has two different positioning states.  One of which is a special state for kick off.
+The goalie has two different positioning states.  One of which is a special state for kick off.  The positioning state is where the goalie should probably spend most of the game because if the ball is far away it should be just looking at it and finding the middle of the goal to stand at.  The only difference between the kick off position and the normal position is that on the kick off position we assume we are in the correct position so we just take a couple steps forward and never try to reposition after that.
+
+The goalie will position when:
+
+1. It should stop chasing.
+
+2. When it is done saving.
+
+The goalie will stop positioning when:
+
+1. It should save.
+
+2. It should chase.
