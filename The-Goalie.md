@@ -13,7 +13,7 @@ The goalie dive is a quick by safe motion for the robot which covers about half 
 The squat save is meant for balls that are close to the body (approximately 15 cm or less in either direction).  This save creates an M shape with the goalies legs.  This save has a special stand up that the goalie does after remaining in the squat position for 5 seconds.
 
 # Chasing
-The goalie uses the same chase behavior as the other players on the field but it is monitored by a bunch of different transitions to keep the goalie from going to far.
+The goalie uses the same chase behavior as the other players on the field but it is monitored by a bunch of different transitions to keep the goalie from going to far.  The goalie will not stop chasing when in a kicking state because we want the goalie to finish the kick.
 
 The goalie starts chasing when:
 
