@@ -3,7 +3,7 @@
 The goalie is a player which works separately from the other players on the field most of the time.  The goalie uses systems that were created for field players but also has specialized systems to better adapt to the needs of the goalie.  The goalie has three general areas: Saving, Chasing, or Positioning.  Most of the time the goalie is in one of these three roles.
 
 # Saving
-The goalie has two basic saves: Dive and Squat.  It remains down in the save postions for 5 seconds (2011 Rules).  The decision to save is made based on a "Heat" sensor.  Heat is the term for when a robot is near the ball.  Heat is a number ranging from 0-20.  0 is when the ball is not near the robot, 20 is when the ball is probably about to be kicked by a robot.  When heat is above 10 the goalie will prepare to save.  The goalie waits until heat drops and velocity is high and moving towards the goalie to decide which way to save.  The goalie will squat save if the ball is going to end up within 15 on either side of the goalie.  It will dive is the ball is between 15 and 250 cm away.  Farther than 250 the goalie will squat because the ball is probably really far away but just to be safe.
+The goalie has two basic saves: Dive and Squat.  It remains down in the save postions for 5 seconds (2011 Rules).  The decision to save is made based on a "Heat" sensor.  Heat is the term for when a robot is near the ball.  Heat is a number ranging from 0-20.  0 is when the ball is not near the robot, 20 is when the ball is probably about to be kicked by a robot.  When heat is above 10  or acceleration is less than -20 the goalie will prepare to save.  The goalie waits until heat drops and velocity is high and moving towards the goalie to decide which way to save.  The goalie will squat save if the ball is going to end up within 15 on either side of the goalie.  It will dive is the ball is between 15 and 250 cm away.  Farther than 250 the goalie will squat because the ball is probably really far away but just to be safe.
 
 ** NOTE: The goalie saving will get a lot better when the ball system improves.  **
 
@@ -15,9 +15,15 @@ The squat save is meant for balls that are close to the body (approximately 15 c
 # Chasing
 The goalie uses the same chase behavior as the other players on the field but it is monitored by a bunch of different transitions to keep the goalie from going to far.
 
+The goalie starts chasing when:
+1. The ball is with in the chase limit.
+
 The goalie stops chasing when:
-1.
-2.
+1. Ball has been off for a lot of frames
+2. The goalie is more than 1/4 of the way up the field.
+3. The goalie is outside of its box and the ball is past the chase limit
+4. Ball is past the chase limit or ball has a relativeX value too high.
+
 
 # Positioning
 The goalie has two different positioning states.  One of which is a special state for kick off.
