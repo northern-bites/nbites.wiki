@@ -19,9 +19,13 @@ The goalie starts chasing when:
 1. The ball is with in the chase limit.
 
 The goalie stops chasing when:
+
 1. Ball has been off for a lot of frames
+
 2. The goalie is more than 1/4 of the way up the field.
+
 3. The goalie is outside of its box and the ball is past the chase limit
+
 4. Ball is past the chase limit or ball has a relativeX value too high.
 
 
