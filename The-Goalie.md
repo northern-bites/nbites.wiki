@@ -16,6 +16,7 @@ The squat save is meant for balls that are close to the body (approximately 15 c
 The goalie uses the same chase behavior as the other players on the field but it is monitored by a bunch of different transitions to keep the goalie from going to far.
 
 The goalie starts chasing when:
+
 1. The ball is with in the chase limit.
 
 The goalie stops chasing when:
@@ -26,7 +27,7 @@ The goalie stops chasing when:
 
 3. The goalie is outside of its box and the ball is past the chase limit
 
-4. Ball is past the chase limit or ball has a relativeX value too high.
+4. Ball is past the chase limit or ball has a relX value too high.
 
 
 # Positioning
