@@ -4,9 +4,11 @@ p. This page has details on how to install and set up git. For our guidelines on
 
 h2. Software
 
-p. First, you'll need to download git onto your computer. For macs, download the package from "here":http://code.google.com/p/git-osx-installer/. Alternately you can look for binaries "here":http://git-scm.com/. For Linux, you can get both git and gitk program in a jiffy (a gtk gui viewer for git), so run this command from a terminal to get it:
+p. First, you'll need to download git onto your computer. For Linux, you can get both git and gitk program in a jiffy (gitk is a gtk gui viewer for git), so run this command from a terminal to get it:
 
 <pre><code>$sudo apt-get install git-core gitk</code></pre>
+
+For macs, download the package from "here":http://code.google.com/p/git-osx-installer/. Alternately you can look for binaries "here":http://git-scm.com/.
 
 p. Next, you'll want to download our code from github. The [[Github]] page has everything you need to know to get a new github account up and running, and to get the northern bites code.
 
