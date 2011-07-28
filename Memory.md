@@ -2,8 +2,12 @@ The Memory module is a relatively new addition to our system. It is based around
 
 ### Memory Objects
 
-Each Memory "Object" is a wrapper around a Proto Message (a Protocol Buffer Message) that provides a means to update the information stored in the proto message from an outside source (e.g. we want data in the vision part of memory to store the data obtained from vision). Also, each such Object stores a pointer to its "source".
+Each Memory "Object" is a wrapper around a Proto Message (a Protocol Buffer Message) that provides a means to update the information stored in the proto message from an outside source (e.g. we want data in the vision part of memory to store the data obtained from vision). Also, each such Object stores a pointer to its "source". All of these are objects are managed in the [main Memory class.](https://github.com/northern-bites/nbites/blob/master/src/man/memory/Memory.h)
 
 ### Providers and Memory as a Subscriber
 
-Now that we have a mechanism to store the information the question of when to store it arises. The memory has no idea when information gets updated in the system, so having the memory poll for information would be useless. Thus we have each object class that provides any information extend the Provider class, and add Memory as a Subscriber to such a Provider at runtime. 
+Now that we have a mechanism to store the information the question of when to store it arises. The memory has no idea when information gets updated in the system, so having the memory poll for information would be useless. Thus we have each object class that provides any information extend the Provider class, and add Memory as a Subscriber to such a Provider at runtime. When the Provider signals new information with a call to the function notify, then the memory object will be tasked with updating its information based on its source.
+
+### Future work
+* Integrating the memory objects tighter with corresponding sources, with a side result being avoiding some of the copying that occurs.
+* Keeping some memory objects in a circular buffer, so that we have a history of the information of the object (useful with vision and such)
