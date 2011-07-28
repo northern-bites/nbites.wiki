@@ -2,6 +2,8 @@ h1. Useful Unix
 
 p. A good place to find lots of information for beginners is "here":http://vic.gedris.org/Manual-ShellIntro/1.2/ShellIntro.pdf.
 
+p. It's HIGHLY recommended you also check out "this article that compiles all the useful things a Linux user should know":http://www.quora.com/Linux/What-are-some-time-saving-tips-that-every-Linux-user-should-know .
+
 p. Using the terminal/emacs will be a lot less painful if you know the shortcuts/commands.
 
 h2. Keyboard Shortcuts
