@@ -7,6 +7,8 @@ The goalie has two basic saves: Dive and Squat.  It remains down in the save pos
 
 ** NOTE: The goalie saving will get a lot better when the ball system improves.  **
 
+There are also testing saves that can be used to test the save decision.  The goalie will point the direction the goalie would dive or it will point forwards if it would save center.
+
 ## Dive
 The goalie dive is a quick by safe motion for the robot which covers about half of the goal when the goalie is positioned in the center of the goal.  The goalie can dive both right and left.  Once the goalie dives it will remain on the ground for 5 seconds then do a "roll out" which just gets the goalie onto its back.  Once on its back the goalie will get up using the normal back stand up.
 ## Squat
