@@ -12,10 +12,8 @@ It's important to note that we cheat with our system of FSAs. We keep extra vari
 
 Things in our FSA system can get really messy, however. We just finished reworking the Player FSA. To give you an idea of how complicated things can get when the behaviors are poorly maintained, here are a few pictures. The text in the bubbles indicate different states and the arrows between them are the transitions. The dotted lines mean that the transition takes place after the next vision frame is acquired and solid lines mean that the next state looks at the current information. The different colors just indicate which files the states are in.
 
-Old FSA:
-![Complicated, huh?](http://www.flickr.com/photos/northern_bites/6006754704/sizes/l/in/photostream/)
+[Old FSA](http://www.flickr.com/photos/northern_bites/6006754704/sizes/l/in/photostream/)
 
-New FSA:
-![Lookin' Good!](http://www.flickr.com/photos/northern_bites/6006210789/sizes/l/in/photostream/)
+[New FSA](http://www.flickr.com/photos/northern_bites/6006210789/sizes/l/in/photostream/)
 
 So hopefully that gives you an idea of what our system of FSAs looks like. In the future, we would like to eliminate some, if not all of our FSAs for a few different reasons. The Head Tracker and Navigator systems should act more like interfaces to a C++ based control mechanism. The Motion system should receive objectives or goals from the behavior, but it alone should decide how best to move to the objective. This means building higher level control into the Motion System, which seems counter-intuitive, as the high level stuff should be in behaviors. However, the motion system has the knowledge of how itself operates (e.g. maximum speeds, safe angles, etc.) that the behavior doesn't need to know necessarily. Also moving the player from an FSA to a behavior tree approach would definitely be a good direction to look.
