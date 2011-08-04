@@ -17,3 +17,27 @@ Things in our FSA system can get really messy, however. We just finished reworki
 [New FSA](http://www.flickr.com/photos/northern_bites/6006210789/sizes/l/in/photostream/)
 
 So hopefully that gives you an idea of what our system of FSAs looks like. In the future, we would like to eliminate some, if not all of our FSAs for a few different reasons. The Head Tracker and Navigator systems should act more like interfaces to a C++ based control mechanism. The Motion system should receive objectives or goals from the behavior, but it alone should decide how best to move to the objective. This means building higher level control into the Motion System, which seems counter-intuitive, as the high level stuff should be in behaviors. However, the motion system has the knowledge of how itself operates (e.g. maximum speeds, safe angles, etc.) that the behavior doesn't need to know necessarily. Also moving the player from an FSA to a behavior tree approach would definitely be a good direction to look.
+
+## Order of Operations
+
+No, this will not be a review of PEMDAS. This section will explain what actually gets called and in what order. This is important to know so that when using information from a submodule, you aren't using the previous frame's data. The origin of behavior processing is in the C++ in [Noggin.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Noggin.cpp#L276), which  calls the 'run' method in Python. From there we have a pretty simple order:
+
+* [run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Brain.py#L227) = main control loop
+    - [time.time()](http://docs.python.org/library/time.html#time.time) = updates the current time
+    - [sonar.updateSensors()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/typeDefs/Sonar.py#L16) = updates the sonar sensors
+    - [updateComm()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Brain.py#L259) = updates any new information from comm
+    - [update()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Brain.py#L274) = updates visual/localization information for ball, posts, self (should rename this)
+    - [leds.processLeds()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Leds.py#L91) = sends color update to LEDs (should move this toward the end)
+    - [gameController.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/GameController.py#L50) = runs the python interface for the gameController (FSA)
+    - [fallController.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/FallController.py#L26) = runs the submodule to ensure we fall safely and get back up (FSA)
+    - [updatePlaybook()/playbook.update()/pb.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L55) = main loop for playbook
+        + [aPrioriTeammateUpdate()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L313) = updates all the teammate information needed for playbook
+        + [strategize()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L71) runs decision tree process for playbook
+        + [updateStateInfo()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L117) report any changes
+    - [player.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/players/pBrunswick.py#L62) = runs player decision process where [[Kick Decider]] and tracker and navigator calls happen (FSA)
+    - [tracker.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/headTracking/HeadTracking.py) = runs decision process for head tracking, currently not overwritten (FSA)
+    - [nav.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/navigator/Navigator.py#L53) = runs decision process for navigation (FSA)
+    - [setPacketData()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Brain.py#L292) = sends comm latest information
+    - [out.updateLogs()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/util/NaoOutput.py#L35) = updates logs if logging is turned on (shouldn't use this)
+
+Hopefully this will let you explore the codebase a little easier than finding things on you own. But don't worry. There's still lots of exploration to be done! There are many more method calls that are too complicated to include here, but you can track them down without too much trouble.
