@@ -32,8 +32,8 @@ No, this will not be a review of PEMDAS. This section will explain what actually
     - [fallController.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/FallController.py#L26) = runs the submodule to ensure we fall safely and get back up (FSA)
     - [updatePlaybook()/playbook.update()/pb.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L55) = main loop for playbook
         + [aPrioriTeammateUpdate()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L313) = updates all the teammate information needed for playbook
-        + [strategize()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L71) runs decision tree process for playbook
-        + [updateStateInfo()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L117) report any changes
+        + [strategize()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L71) = runs decision tree process for playbook
+        + [updateStateInfo()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/playbook/GoTeam.py#L117) = report any changes
     - [player.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/players/pBrunswick.py#L62) = runs player decision process where [[Kick Decider]] and tracker and navigator calls happen (FSA)
     - [tracker.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/headTracking/HeadTracking.py) = runs decision process for head tracking, currently not overwritten (FSA)
     - [nav.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/navigator/Navigator.py#L53) = runs decision process for navigation (FSA)
