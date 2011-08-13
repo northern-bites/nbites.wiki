@@ -1,4 +1,4 @@
-g* Layout
+* Navigator
   The current (Summer 2011) Navigator is based on the premise that it has two responsibilities:
 
 - To go somewhere
