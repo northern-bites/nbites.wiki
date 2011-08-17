@@ -45,3 +45,20 @@ If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure 
 `$> sudo apt-get install aptitude`
 
 and replace all `apt-get`s above with `aptitude`
+
+## 2. Setup Your .bashrc ##
+
+Add the following lines to ~/.bashrc:
+
+`export WEBOTS_HOME=/usr/local/webots`  
+`export AL_DIR=/usr/local/nao`
+
+In other words, run
+
+`$> pico ~/.bashrc`
+
+Then paste the two lines above into the file. You can add a comment, prefaced with a `#`, to remind yourself that those lines are for RoboCup. 
+
+**Note:** MAKE SURE THERE IS NO TRAILING SLASH AFTER WEBOTS (ie /usr/local/webots/). IT WILL CAUSE AWFUL BUGS THAT WILL RUIN YOU. 
+
+## 3. 
