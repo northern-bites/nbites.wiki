@@ -7,7 +7,7 @@ Without further ado, links!
 h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
-* [[Setting Up]]
+* [[Setting Up Your Computer]]
 * [[Practical Nao]]
 
 h2. Overviews of the man major components
