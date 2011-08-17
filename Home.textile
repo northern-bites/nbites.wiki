@@ -38,7 +38,7 @@ h2. Overviews of the man major components
 
 h2. And what makes it tick (well, besides the CPU clock :) )
 * [[The Build System]]
-* [[Virtual Box]]
+* [[About Virtual Box]]
 * [[Python Wrapping]]
 * [[Sensor monitoring]]
 * [[Tool]]
