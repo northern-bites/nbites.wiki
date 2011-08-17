@@ -1,6 +1,25 @@
 While most of our systems are written in C++, the [behavior system](https://github.com/northern-bites/nbites/wiki/Behaviors) is written in Python. Since behaviors can't run all by themselves and need information from or need to control the C++ systems, the two languages have to interact.
-*****
+
 ### Some Background Information ###
+
 Standard Python is implemented in C, and Python is billed as easily extensible with C or C++. The [Python/C API](http://docs.python.org/c-api/intro.html) is the most immediately obvious way to extend Python (provide new, specific functionality to Python) or embed it in a C or C++ program (use Python for a small part of a larger program, which is essentially what we do). If you `#include Python.h` you can use the various definitions in the API in your C/C++ program and thus gain access to Python from C++. **However.**  
+
 For the type of embedding that we do in particular, using the Python/C API is a *huge* headache. This [simple example](http://docs.python.org/extending/extending.html#a-simple-example) is not really all that simple, and our C++ systems are far from simple.  
+
 To save ourselves many a headache, most of our C++ systems are "wrapped" (meaning that their information is provided for Python's use) using [Boost.Python](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/). There are many [Boost C++ libraries](http://www.boost.org/) and we use several in our code base, such as the [smart pointer](http://www.boost.org/doc/libs/1_47_0/libs/smart_ptr/smart_ptr.htm) library, along with Boost.Python. (If you're not familiar with the idea of a library, hit up the [wikipedia article](http://en.wikipedia.org/wiki/Library_(computing)). 
+ 
+Looking at [this example](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/tutorial/doc/html/index.html#python.quickstart), you can see that this library makes it a lot easier to wrap a C++ function than the Python/C API, although still not always a complete piece of cake. Most of the information needed to work with Boost.Python can be found in its [reference pages](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/v2/reference.html), but this library is somewhat under-documented, and the doc pages can be frustrating. The [tutorial](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/tutorial/doc/html/index.html), however, is fairly helpful, as are a few other pages ([here](http://wiki.python.org/moin/boost.python) for example).
+
+### Where to Look ###
+Each of the wrapped systems should have its own "Py[system name].h/cpp" files. They are, in no particular order:
+
+* LEDs - [PyLights.h](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PyLights.h) and [PyLights.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PyLights.cpp)
+* RoboGuardian - [PyRoboGuardian.h](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PyRoboGuardian.h) and [PyRoboGuardian.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PyRoboGuardian.cpp)
+* Sensors - [PySensors.h](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PySensors.h) and [PySensors.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PySensors.cpp)
+* Speech - [PySpeech.h](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PySpeech.h) and [PySpeech.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PySpeech.cpp)
+* Logging - [PyLoggingBoard.h](https://github.com/northern-bites/nbites/blob/master/src/man/memory/log/PyLoggingBoard.h) and [PyLoggingBoard.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/memory/log/PyLoggingBoard.cpp)
+* Motion - [PyMotion.h](https://github.com/northern-bites/nbites/blob/master/src/man/motion/PyMotion.h), [PyMotionClasses.h](https://github.com/northern-bites/nbites/blob/master/src/man/motion/PyMotionClasses.h), [PyMotionCommand.h](https://github.com/northern-bites/nbites/blob/master/src/man/motion/PyMotionCommand.h), and [PyMotion.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/motion/PyMotion.cpp)
+* Constants - [PyConstants.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyConstants.h) and [PyConstants.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyConstants.cpp)
+* Combination Objects - [PyObjects.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyObjects.h) and [PyObjects.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyObjects.cpp)
+* Localization - [PyLoc.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyLoc.h) and [PyLoc.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyLoc.cpp)
+* Vision - [PyVision.h](https://github.com/northern-bites/nbites/blob/master/src/man/vision/PyVision.h) and [PyVision.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/vision/PyVision.cpp)
