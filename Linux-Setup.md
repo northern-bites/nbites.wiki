@@ -24,6 +24,8 @@ If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure 
 `$> sudo apt-get update`  
 `$> sudo apt-get install sun-java6-jdk `
 
+Tab through the agreement and accept.
+
 * Install python2.6-dev (you already get the non-dev one from build-essential)
 
 `$> sudo apt-get install python2.6-dev`
@@ -61,7 +63,7 @@ Then paste the two lines above into the file. You can add a comment, prefaced wi
 
 **Note:** MAKE SURE THERE IS NO TRAILING SLASH AFTER WEBOTS (ie /usr/local/webots/). IT WILL CAUSE AWFUL BUGS THAT WILL RUIN YOU. 
 
-## 3. Install NaoQi
+## 3. Install NaoQi ##
 
 Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/1.10.44/).
 
@@ -77,3 +79,7 @@ if your version is 1.10.44.
 Finally, create a symlink for the directory. This connects it to the AL_DIR variable you set in .bashrc.
 
 `$> sudo ln -s /usr/local/nao-1.10.44/ /usr/local/nao`
+
+## 4. Setup Git and Get the Source##
+
+Move on to [[Configuring Git]] so you can get our source code and start working! 
