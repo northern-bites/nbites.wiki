@@ -1,4 +1,4 @@
-If you want to work with the Northern Bites' code, you need to set up your computer with the various software and files that support it. Linux is the team's only supported operating system, but you have several options as to how you'll actually work in a Linux environment. They are:
+If you want to work with the Northern Bites' code, you need to set up your computer with the various software and files that support it. Linux is the team's only supported operating system, and since the team is most familiar with [Ubuntu](http://www.ubuntu.com/), we use that distribution in particular. You do have several options as to how you'll actually work in a Linux environment, however. They are:
 
 * Using a [VirtualBox](http://www.virtualbox.org/) on a machine that runs another OS. 
     + pros: very easy to set up
