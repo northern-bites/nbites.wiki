@@ -42,5 +42,41 @@ Git will attach your information to your commits, so be sure your set this info,
 
 If you are working on someone else's user name, or on a shared account, you will not want to set these globally. If you leave off the '--global' option, you can sent these values for each individual git repository, thus enabling multiple people to maintain separate repositories on the same computer. Keep in mind that we would like to maintain accountability for all code changes, less for blaming people when something goes wrong than for being able to find out who to talk to about a problem.
 
+## 8. Make aliases. (Optional) 
 
+These will provide shorter names for common git commands. For example `git branch` would be `git br` if you run the following commands:
+
+`git config --global alias.br branch`     
+`git config --global alias.ci commit`   
+`git config --global alias.co checkout`   
+`git config --global alias.st status`  
+
+Feel free to make the aliases whatever makes the most sense to you. 
+
+## 9. Other useful tweaks (Optional)
+
+If you prefer to use emacs instead of vi (the default editor), run: 
+
+`$> git config --global core.editor "emacs -nw"`
+
+On Linux, this sets the editor to be emacs (on the command line). Remove the -nw to pop up a GUI.
+
+Colorize git:
+
+`$> git config --global color.status auto`
+
+Git-aware bash command prompt:
+
+Add these lines to your .bashrc to see the currently checked-out git branch in your command prompt:
+
+    #Git branch in the prompt
+    export PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[31m\]`git branch 2>/dev/null|cut -f2 -d\* -s`\[\033[01;34m\]$\[\033[00m\] '
+
+In other words, run
+
+`$> pico ~/.bashrc`
+
+and paste the above lines into the file. 
+
+You should now be good to go! Using git is a learning process, so see our [[Git Links]] for help. 
 
