@@ -84,9 +84,7 @@ if your version is 1.10.44.
 
 Finally, create a symlink for the directory. This connects it to the AL_DIR variable you set in .bashrc.
 
-`$> sudo ln -s /usr/local/nao-1.10.44/ /usr/local/nao`
-
-**Note:** If you're using 64 bit Linux, you also need the 64-bit cross tool chain.
+`$> sudo ln -s /usr/local/nao-1.10.44/ /usr/local/nao`  
 
 Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-linux.tar.gz) and place it in your nbites folder. So find the .tar.gz file you just downloaded and run:
 
@@ -94,6 +92,9 @@ Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-li
 `$> mv ext ~/nbites/ext`  
 
 or whatever the path is to your nbites folder.
+
+**Note:** If you're using 64 bit Linux, you also need the [64-bit cross tool chain](https://robocup.bowdoin.edu/files/software/nao/cross_compiler_stuff/linux-x64-crosstoolchain.tar.gz).
+
 
 ## 4. Setup Git and Get the Source##
 
