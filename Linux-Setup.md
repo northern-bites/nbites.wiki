@@ -83,6 +83,13 @@ Finally, create a symlink for the directory. This connects it to the AL_DIR vari
 
 **Note:** If you're using 64 bit Linux, you also need the 64-bit cross tool chain.
 
+Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-linux.tar.gz) and place it in your nbites folder. So find the .tar.gz file you just downloaded and run:
+
+`$> tar -xvzf ext-nbites-linux-tar.gz`  
+`$> mv ext ~/nbites/ext`  
+
+or whatever the path is to your nbites folder.
+
 ## 4. Setup Git and Get the Source##
 
 Move on to [[Configuring Git]] so you can get our source code and start working! 
