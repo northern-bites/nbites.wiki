@@ -56,7 +56,12 @@ and replace all `apt-get`s above with `aptitude`
 
 Add the following lines to ~/.bashrc:
  
-`export AL_DIR=/usr/local/nao`
+`export AL_DIR=/usr/local/nao`  
+`export NBITES_DIR=/home/[your_username]/nbites`  
+`export LD_LIBRARY_PATH=/home/[your_username]/nbites/ext/lib:$LD_LIBRARY_PATH`  
+`export PATH=/home/[your_username]/nbites/ext/bin:$PATH`  
+
+Assuming that your nbites folder is located in your user directory. Change the path if it is located somewhere else. 
 
 In other words, run
 
