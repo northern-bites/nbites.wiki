@@ -1,5 +1,12 @@
 If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure you have at least version 10.10 (Maverick Meerkat).
 
+# For Minimal Work #
+CD into nbites/scripts/util and run, with [naoqi version] being the latest version of Naoqi, currently 1.10.44:  
+
+`$> ./linux_setup.sh [naoqi version]`
+
+This script sets up a Linux machine with all necessary software and files. Or... 
+
 ## 1. Install Necessary Packages ##
 
 * Install a compiler. The easiest way to do this is
@@ -9,6 +16,10 @@ If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure 
 * Install CMake. It should be version 2.8. 
 
 `$> sudo apt-get install cmake`
+
+* Install curl.
+
+`$> sudo apt-get install curl`  
 
 * Install ccmake, the curses GUI for cmake.
 
@@ -23,20 +34,13 @@ If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure 
 `$> sudo add-apt-repository ppa:sun-java-community-team/sun-java6`  
 `$> sudo apt-get update`  
 `$> sudo apt-get install sun-java6-jdk `
+`$> sudo update-java-alternatives -s java-6-sun`
 
 Tab through the agreement and accept.
 
 * Install python2.6-dev (you already get the non-dev one from build-essential)
 
 `$> sudo apt-get install python2.6-dev`
-
-* Install Boost.
-
-`$> sudo apt-get install libboost-dev libboost-python-dev libboost-signals-dev`
-
-* Install ZLib (compression)
-
-`$> sudo apt-get install zlib1g-dev libmpfr-dev libmpfr1ldbl`
 
 **Optional:** Install ccache
 
@@ -51,17 +55,14 @@ and replace all `apt-get`s above with `aptitude`
 ## 2. Setup Your .bashrc ##
 
 Add the following lines to ~/.bashrc:
-
-`export WEBOTS_HOME=/usr/local/webots`  
+ 
 `export AL_DIR=/usr/local/nao`
 
 In other words, run
 
 `$> pico ~/.bashrc`
 
-Then paste the two lines above into the file. You can add a comment, prefaced with a `#`, to remind yourself that those lines are for RoboCup. 
-
-**Note:** MAKE SURE THERE IS NO TRAILING SLASH AFTER WEBOTS (ie /usr/local/webots/). IT WILL CAUSE AWFUL BUGS THAT WILL RUIN YOU. 
+Then paste the lines above into the file. You can add a comment, prefaced with a `#`, to remind yourself that those lines are for RoboCup. 
 
 ## 3. Install NaoQi ##
 
@@ -79,6 +80,8 @@ if your version is 1.10.44.
 Finally, create a symlink for the directory. This connects it to the AL_DIR variable you set in .bashrc.
 
 `$> sudo ln -s /usr/local/nao-1.10.44/ /usr/local/nao`
+
+**Note:** If you're using 64 bit Linux, you also need the 64-bit cross tool chain.
 
 ## 4. Setup Git and Get the Source##
 
