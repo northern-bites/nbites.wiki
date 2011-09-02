@@ -2,7 +2,7 @@ If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure 
 
 # For Minimal Work #
 
-* Install Git (and gitk, a useful GUI). You'll need to configure it, too. Check out [[Configuring Git]].
+Install Git (and gitk, a useful GUI). You'll need to configure it, too. Check out [[Configuring Git]].
 
 `$> sudo apt-get install git-core gitk`
 
