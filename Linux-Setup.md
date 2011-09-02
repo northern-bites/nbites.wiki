@@ -53,7 +53,19 @@ Tab through the agreement and accept.
 
 * Install python2.6-dev (you already get the non-dev one from build-essential)
 
-`$> sudo apt-get install python2.6-dev`
+`$> sudo apt-get install python2.6-dev`  
+
+* Install libmpfr1ldbl, a legacy version of libmpfr needed for gcc to work  
+
+`$> sudo apt-get install libmpfr1ldbl`
+
+* Install Boost (libraries that our code depends on)
+
+`$> sudo apt-get install libboost-dev libboost-python-dev libboost-signals-dev`  
+
+* Install ZLib (compression)
+
+`$> sudo apt-get install zlib1g-dev`  
 
 **Optional:** Install ccache
 
