@@ -47,3 +47,8 @@ h2. And what makes it tick (well, besides the CPU clock :) )
 * [[Sensor monitoring]]
 * [[Tool]]
 * [[Threads]]
+
+h2. Useful References
+* [[Configure a Nao]]
+* [[Update your SDK]]
+* [[Time Profiling]]
