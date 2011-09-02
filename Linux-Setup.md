@@ -14,7 +14,11 @@ CD into nbites/scripts/util and run, with [naoqi version] being the latest versi
 
 `$> ./linux_setup.sh [naoqi version]`
 
-This script sets up a Linux machine with all necessary software and files. Or... 
+This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
+
+# Otherwise #
+
+a.k.a a more detailed walkthrough
 
 ## 1. Install Necessary Packages ##
 
