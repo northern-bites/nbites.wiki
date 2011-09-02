@@ -33,3 +33,54 @@ The hostname passed to the robot should be the name of the robot in lowercase (e
 ## 5. Boot Robot with Key
 
 Place the USB key in the robot's head and turn the robot on. Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be [hostname].local.
+
+## 6. Run setup-home-folder
+
+Run, in util/scripts  
+
+`./setup-home-folder <robot IP> <username>`  
+
+using the IP of the robot (ie [hostname].local), and its username (ie nao) to setup the necessary directories and files in /home/nao/ on the robot. Its default password should be nao.
+
+## 7. Change Password
+
+This can be done through the web interface (type the robot's IP into the address bar of your browser and go to the Settings page) or by ssh-ing into the robot and running the command:
+
+`$> passwd`  
+
+## 8. Wireless
+
+Go to the Network page of the web interface. 
+
+## 9. Double Check
+
+Turn the robot off and then back on to make sure everything runs properly. 
+
+## What This Accomplishes (Northern Bites Customizations)
+
+These are the jobs which are completed by the scripts listed above.
+
+This following nao init setup is achieved by the script, but we keep the explanation of why we use it here for posterity.
+
+With the move to the new naoqi, we have to hack things a bit to make logging occur how we like it. Use scp to put the Northern Bites-formatted naoqi init script in /etc/init.d and then move the default naoqi to naoqi.dist. Then make a symlink to our version named naoqi.
+
+`$> scp [path/to/naoqi.nbites] nao@[robot address]:~/.`  
+`$> ssh nao@[robot address]`  
+`$> su`  
+`$> mv /home/nao/naoqi.nbites /etc/init.d/.`  
+`$> cd /etc/init.d`  
+`$> mv naoqi naoqi.dist`  
+`$> ln -s naoqi.nbites naoqi`
+  
+Add these line to your /etc/profile to get naolog to work
+
+`$> alias naolog='tail -f /home/nao/naoqi/log/naoqi.log'`  
+`$> alias nao='/etc/init.d/naoqi'`  
+
+**Done!**
+
+Now you can install to the robot and run naoqi by calling
+
+`$> nao restart && naolog`  
+
+to restart naoqi and start logging it.
