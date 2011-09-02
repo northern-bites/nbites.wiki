@@ -19,3 +19,18 @@ Sometimes flashing the stick will mess up the second partition on the robot's st
 Use nbites/util/scripts/download-files.sh to download the audio files and libraries needed for the Nao. It will place the libraries in nbites/lib/ and the audio files in util/audio/.
 
 Note: You can skip downloading if you have already downloaded the files
+
+## 4. Run setup-usb-key
+
+Mount both partitions of the Nao's freshly flashed USB key and run the setup-usb-key script in scripts/. This will install some custom files and necessary libraries on the robot, tweak the hostname, and add a few bash aliases so that we may use the Nao as we always have.
+
+So you should run 
+ 
+`./setup-usb-key <mount point> <hostname>`
+  
+where <mount point> is the mount point of the root partition given in GParted (under Linux, eg. /media/42424242-1120-1120-1120-424242424242/)
+The hostname passed to the robot should be the name of the robot in lowercase (e.g. spock).
+
+## 5. Boot Robot with Key
+
+Place the USB key in the robot's head and turn the robot on. Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be [hostname].local.
