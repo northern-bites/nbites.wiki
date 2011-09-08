@@ -67,6 +67,10 @@ Tab through the agreement and accept.
 
 `$> sudo apt-get install zlib1g-dev`  
 
+* Install ant so that you can build the tool.  
+
+`$> sudo apt-get install ant`  
+
 **Optional:** Install ccache
 
 `$> sudo apt-get install ccache`
