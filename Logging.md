@@ -1,0 +1,5 @@
+The way we manage logging in man is by associating each Memory Object (MObject) with a Logger object. The Logger then has the duty to log the information in the Memory Object in some way. These associations are maintained in a LoggingBoard object (Think of it as a map between each MObject and its Logger). In turn each Logger is associated with an IOProvider, which provider a destination for the logger to output its data to. This separates the logging mechanism itself from the final destination, so a Logger doesn't care if its destination is local (the robot) or remote (wireless), and the IOProvider doesn't care how the information it's being given is packaged.
+
+The Logging Board is then subscribed to Memory. Whenever a Memory Object gets updated, its associated Logger will log. It can also be done manually by calling
+LoggingBoard::log(MObject_ID);
+with a valid MObject_ID.
