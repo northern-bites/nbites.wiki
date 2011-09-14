@@ -1,6 +1,6 @@
 **The northern bites currently uses python to implement all scripted motions.  Scripted motions include the front stand up, back stand up, kicks, pans, and scans.**
 
-The front stand up, back stand up, and kicks are called SweetMoves (cause they're sweet) while pans and scans are considered HeadMoves.  Essentially SweetMoves and HeadMoves define constants which are a tuple of tuples of joint angles, an interpolation type, interpolation time, and stiffnesses.  The stiffnesses are defined as constants in another file.  
+The front stand up, back stand up, and kicks are called SweetMoves (cause they're sweet) while pans and scans are considered HeadMoves.  Essentially SweetMoves and HeadMoves define constants which are a tuple of tuples of joint angles, an interpolation type, interpolation time, and stiffnesses.  The stiffnesses are defined as constants in another file. 
 
 Interpolation type is the way we change to the next determined joint angle.  Interpolations are calculated in ChopShop.      A linear interpolation is when the motors are essentially moving at constant speed while executing the next joint command.  Smooth interpolation is when the motors start and end slow and move quickly in the middle.  The difference is apparent when watching the movements, linear commands start and end jerky while smooth commands are, well, smoother.
 
