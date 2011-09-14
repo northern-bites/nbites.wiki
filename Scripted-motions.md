@@ -1,4 +1,4 @@
-*The northern bites currently uses python to implement all scripted motions.  Scripted motions include the front stand up, back stand up, kicks, pans, and scans.*  
+**The northern bites currently uses python to implement all scripted motions.  Scripted motions include the front stand up, back stand up, kicks, pans, and scans.**
 
 The front stand up, back stand up, and kicks are called SweetMoves (cause they're sweet) while pans and scans are considered HeadMoves.  Essentially SweetMoves and HeadMoves define constants which are a tuple of tuples of joint angles, an interpolation type, interpolation time, and stiffnesses.  The stiffnesses are defined as constants in another file.  
 
