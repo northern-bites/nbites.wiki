@@ -45,7 +45,7 @@ h2. And what makes it tick (well, besides the CPU clock :) )
 * [[About Virtual Box]]
 * [[Python Wrapping]]
 * [[Sensor monitoring]]
-* [[Tool]]
+* [[QTool]]
 * [[Threads]]
 
 h2. Useful References
