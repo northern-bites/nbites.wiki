@@ -6,7 +6,7 @@ Each Memory "Object" is a wrapper around a Proto Message (a Protocol Buffer Mess
 
 ### Providers and Memory as a Subscriber
 
-Now that we have a mechanism to store the information the question of when to store it arises. The memory has no idea when information gets updated in the system, so having the memory poll for information would be useless. Thus we have each object class that provides any information extend the Provider class, and add Memory as a Subscriber to such a Provider at runtime. When the Provider signals new information with a call to the function notify, then the memory object will be tasked with updating its information based on its source.
+Now that we have a mechanism to store the information the question of when to store it arises. The memory has no idea when information gets updated in the system, so having the memory poll for information would be hard to do. Thus we have each object class that provides any information extend the Provider class, and add Memory as a Subscriber to such a Provider at runtime. When the Provider signals new information with a call to the function notify, then the memory object will be tasked with updating its information from its associated data source (so MVision will pull info from Vision, etc.).
 
 ### Future work
 * Integrating the memory objects tighter with corresponding sources, with a side result being avoiding some of the copying that occurs.
