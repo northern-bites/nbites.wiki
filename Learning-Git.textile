@@ -1,0 +1,9 @@
+h1. Learning Git
+
+p. This page has some links to guides that will help you learn how to use git.
+
+* The "Git Reference":http://gitref.org/ page is a good, basic look at git. The sidebar reference is great if you need to double check something.
+* "Git Magic":http://www-cs-students.stanford.edu/~blynn/gitmagic/ch02.html is another overview of git. A little longer than the others.
+* "ProGit":http://progit.org/ is a free online book on "Effective Git Use."
+* "Git for the Lazy":http://www.spheredev.org/wiki/Git_for_the_lazy is a very short reference guide.
+* "Git Immersion":http://gitimmersion.com/index.html is a nice walkthough.
