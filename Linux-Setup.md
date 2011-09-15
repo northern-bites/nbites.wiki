@@ -10,7 +10,7 @@ Clone the repository
 
 `$>git clone git://github.com/northern-bites/nbites.git`
 
-CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi, currently 1.10.44:  
+CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi, currently `1.10.44`:  
 
 `$> ./linux_setup.sh [naoqi version]`
 
