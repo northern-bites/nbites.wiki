@@ -13,6 +13,7 @@ h2. Beginner stuff
 *** [[Installing Linux]]
 *** [[Configuring Git]]
 * [[Practical Nao]]
+* [[Learning Git]]
 
 h2. Overviews of the man major components
 * [[Vision]]
