@@ -2,15 +2,11 @@ If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure 
 
 # For Minimal Work #
 
-Install Git (and gitk, a useful GUI). You'll need to configure it, too. Check out [[Configuring Git]].
+Install Git (and gitk, a useful GUI). You'll need to configure it, too.
 
 `$> sudo apt-get install git-core gitk`
 
-Make sure you have your github account set up right ([[Setting up Github]])
-
-Clone the repository
-
-`$>git clone git://github.com/northern-bites/nbites.git`
+Follow steps 1-5 in [[Configuring Git]]. The script will take care of the rest.
 
 CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi, currently `1.10.44`:  
 
