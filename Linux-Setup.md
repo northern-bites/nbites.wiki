@@ -6,6 +6,8 @@ Install Git (and gitk, a useful GUI). You'll need to configure it, too. Check ou
 
 `$> sudo apt-get install git-core gitk`
 
+Make sure you have your github account set up right ([[Setting up Github]])
+
 Clone the repository
 
 `$>git clone git://github.com/northern-bites/nbites.git`
