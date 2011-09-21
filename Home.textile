@@ -11,7 +11,7 @@ h2. Beginner stuff
 ** [[VirtualBox Setup]]
 ** [[Linux Setup]]
 *** [[Installing Linux]]
-*** [[Configuring Git]]
+** [[Configuring Git]]
 * [[Practical Nao]]
 * [[Learning Git]]
 
