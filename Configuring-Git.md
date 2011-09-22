@@ -20,7 +20,15 @@ Run, with your_username being your GitHub username:
 
 `$> git clone git@github.com:your_username/nbites.git`
 
-## 6. Initialize submodules. ##
+## 6. Add an nbites remote. ##
+Run the following commands in your nbites folder:  
+
+`$> git remote add nbites git@github.com:northern-bites/nbites.git`  
+`$> git remote update`  
+
+This adds the main Northern Bites master as a remote that you can pull from. You won't have push access to this remote, though.
+
+## 7. Initialize submodules. (Optional) ##
 To use the 'remote' application in our source, you also need to initialize the git submodules. To do this, run the following commands:
 
 `$> cd nbites/ #cd to the root of the nbites repository`  
@@ -29,7 +37,7 @@ To use the 'remote' application in our source, you also need to initialize the g
 
 This will download the other sources needed for compilation.
 
-## 7. Set your user options. ##
+## 8. Set your user options. ##
 Set your name:
 
 `$> git config --global user.name "Robot C. Ball"`
@@ -42,7 +50,7 @@ Git will attach your information to your commits, so be sure your set this info,
 
 If you are working on someone else's user name, or on a shared account, you will not want to set these globally. If you leave off the '--global' option, you can sent these values for each individual git repository, thus enabling multiple people to maintain separate repositories on the same computer. Keep in mind that we would like to maintain accountability for all code changes, less for blaming people when something goes wrong than for being able to find out who to talk to about a problem.
 
-## 8. Make aliases. (Optional) 
+## 9. Make aliases. (Optional) 
 
 These will provide shorter names for common git commands. For example `git branch` would be `git br` if you run the following commands:
 
@@ -53,7 +61,7 @@ These will provide shorter names for common git commands. For example `git branc
 
 Feel free to make the aliases whatever makes the most sense to you. 
 
-## 9. Other useful tweaks (Optional)
+## 10. Other useful tweaks (Optional)
 
 If you prefer to use emacs instead of vi (the default editor), run: 
 
@@ -69,8 +77,8 @@ Git-aware bash command prompt:
 
 Add these lines to your .bashrc to see the currently checked-out git branch in your command prompt:
 
-    #Git branch in the prompt
-    export PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[31m\]`git branch 2>/dev/null|cut -f2 -d\* -s`\[\033[01;34m\]$\[\033[00m\] '
+#Git branch in the prompt
+export PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[31m\]`git branch 2>/dev/null|cut -f2 -d\* -s`\[\033[01;34m\]$\[\033[00m\] '  
 
 In other words, run
 
