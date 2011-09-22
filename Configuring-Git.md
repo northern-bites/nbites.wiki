@@ -74,13 +74,13 @@ Colorize git:
 `$> git config --global color.status auto`
 
 ### Git branch in the prompt
-Add these lines to your .bashrc to see the currently checked-out git branch in your command prompt:  
-*DON'T ADD WHAT YOU SEE HERE. MARKDOWN IS DOING WEIRD THINGS TO THIS LINE.*
-export PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[31m\]`git branch 2>/dev/null|cut -f2 -d\* -s`\[\033[01;34m\]$\[\033[00m\] '  
+Go to the following website: 
+http://blog.tinucleatus.com/?p=275
+and add the line to your .bashrc to see the currently checked-out git branch in your command prompt:  
 
 In other words, run
 
-`$> pico ~/.bashrc`
+`$> nano ~/.bashrc`
 
 and paste the above lines into the file. 
 
