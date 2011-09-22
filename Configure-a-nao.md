@@ -1,5 +1,5 @@
 ## 1. Flash USB Key ##
-* Download Aldebaran image from here (requires RoboCup login). The ext3 image is compressed and should stay compressed. When you install it DO NOT EXTRACT THE FILE FROM THE gzip ARCHIVE.
+* Download Aldebaran image from [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/1.10.44/nao-system-image-robocup-1.10.44.gz) (requires RoboCup login). The ext3 image is compressed and should stay compressed. When you install it DO NOT EXTRACT THE FILE FROM THE gzip ARCHIVE.
 
 * Aldebaran includes a script to install to the key, located in a different place depending on your OS.
 ### Windows ###
