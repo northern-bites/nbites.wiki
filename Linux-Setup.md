@@ -1,4 +1,4 @@
-If you need to install Ubuntu first, start with [[Installing Linux]]. Make sure you have at least version 10.10 (Maverick Meerkat).
+If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out [[VirtualBox Setup]] to get Ubuntu running under your current OS. Make sure you have at least version 10.10 (Maverick Meerkat).
 
 # For Minimal Work #
 
