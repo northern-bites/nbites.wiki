@@ -5,13 +5,13 @@
     ### Linux###
     Use the SDK-folder/bin/flash-usbstick script to flash the stick. Or optionally, copy nbites/util/script/flash-usbkey to SDK-folder/bin (this will overwrite the old flash-usbkey that Aldebaran provides and makes the flashing faster. Either way, first unmount both partitions of the stick:  
 
-    `umount /dev/sdb1`  
-    `umount /dev/sdb2`  
+    `$> umount /dev/sdb1`  
+    `$> umount /dev/sdb2`  
     if the stick is sdb. Make sure you get this name right. 
 
     Then run the script as following
 
-    `sudo ./flash-usbstick -d <device> <path/to/nao-system-image-robocup-1.10.10.gz>`
+    `$> sudo ./flash-usbstick -d <device> <path/to/nao-system-image-robocup-1.10.10.gz>`
 
     where should be replaced with the device the usb stick is plugged into (ie. sdb, sdc, etc.) and can be replaced with the path to your image filename (without the carrots of course).
     ### Windows (if you need this for some reason) ###
@@ -31,7 +31,7 @@ Mount both partitions of the Nao's freshly flashed USB key and run the setup-usb
 
 So you should run 
  
-`./setup-usb-key <mount point> <hostname>`
+`$> ./setup-usb-key <mount point> <hostname>`
   
 where <mount point> is the mount point of the root partition given in GParted (under Linux, eg. /media/42424242-1120-1120-1120-424242424242/)
 The hostname passed to the robot should be the name of the robot in lowercase (e.g. spock).  
@@ -50,7 +50,7 @@ If the robot doesn't start talking after it boots, ssh into the robot (remember 
 
 Run, in util/scripts  
 
-`./setup-home-folder <robot IP> <username>`  
+`$> ./setup-home-folder <robot IP> <username>`  
 
 using the IP of the robot (ie [hostname].local), and its username (ie nao) to setup the necessary directories and files in /home/nao/ on the robot. Its default password should be nao.
 
