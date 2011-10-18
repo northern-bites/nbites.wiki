@@ -36,8 +36,6 @@ So you should run
 where <mount point> is the mount point of the root partition given in GParted (under Linux, eg. /media/42424242-1120-1120-1120-424242424242/)
 The hostname passed to the robot should be the name of the robot in lowercase (e.g. spock).  
 
-Currently you will get the error cp: cannot stat '../config/naoqi.nbites': No such file or directory. You can ignore this.  
-
 When this is done, unmount the stick again. 
 
 ## 5. Boot Robot with Key
