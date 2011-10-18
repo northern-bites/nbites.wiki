@@ -7,7 +7,7 @@ Extract this file and move it to nbites/lib. In other words, run, in the directo
 
 Then move the file using
 
-`$> sudo mv [extracted file] [path-to-nbites]/nbites/lib/nao-1.10.52`  
+`$> mv [extracted file] [path-to-nbites]/nbites/lib/nao-1.10.52`  
 if your version is 1.10.52.
 
 Then edit your nbites.bash (in /util/scripts) so that the line  
