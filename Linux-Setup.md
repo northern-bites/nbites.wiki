@@ -8,7 +8,7 @@ Install Git (and gitk, a useful GUI). You'll need to configure it, too.
 
 Follow steps 1-5 in [[Configuring Git]]. The script will take care of the rest.
 
-CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi, currently `1.10.44`:  
+CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi, currently `1.10.52`:  
 
 `$> ./linux_setup.sh [naoqi version]`
 
