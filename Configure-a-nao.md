@@ -6,7 +6,7 @@
     Use the SDK-folder/bin/flash-usbstick script to flash the stick. Or optionally, copy nbites/util/script/flash-usbkey to SDK-folder/bin (this will overwrite the old flash-usbkey that Aldebaran provides and makes the flashing faster. Either way, first unmount both partitions of the stick:  
 
     `umount /dev/sdb1`  
-    `umount /def/sdb2`  
+    `umount /dev/sdb2`  
     if the stick is sdb. Make sure you get this name right. 
 
     Then run the script as following
