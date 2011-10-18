@@ -42,7 +42,7 @@ When this is done, unmount the stick again.
 
 Place the USB key in the robot's head and turn the robot on. Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be [hostname].local.  
 
-If the robot doesn't start talking after it boots, ssh into the robot (remember that the password is the default still) and run naoqi. *MAKE SURE* it goes through its wake-up routine since this is important for calibration.
+If the robot doesn't start talking after it boots, ssh into the robot (remember that the password is the default still) and run naoqi (ie type `naoqi` **not** `nao restart`). *MAKE SURE* it goes through its wake-up routine since this is important for calibration.
 
 ## 6. Run setup-home-folder
 
