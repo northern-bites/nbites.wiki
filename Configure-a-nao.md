@@ -62,7 +62,7 @@ This can be done through the web interface (type the robot's IP into the address
 
 ## 8. Wireless
 
-Go to the Network page of the web interface. 
+Go to the Network page of the web interface. Put the robot on the right network. 
 
 ## 9. Double Check
 
