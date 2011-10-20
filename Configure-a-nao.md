@@ -70,22 +70,16 @@ Turn the robot off and then back on to make sure everything runs properly.
 
 These are the jobs which are completed by the scripts listed above.
 
-This following nao init setup is achieved by the script, but we keep the explanation of why we use it here for posterity.
+This following nao init setup is achieved by the setup-usb-key script, but we keep the explanation of why we use it here for posterity.
 
-With the move to the new naoqi, we have to hack things a bit to make logging occur how we like it. Use scp to put the Northern Bites-formatted naoqi init script in /etc/init.d and then move the default naoqi to naoqi.dist. Then make a symlink to our version named naoqi.
-
-`$> scp [path/to/naoqi.nbites] nao@[robot address]:~/.`  
-`$> ssh nao@[robot address]`  
-`$> su`  
-`$> mv /home/nao/naoqi.nbites /etc/init.d/.`  
-`$> cd /etc/init.d`  
-`$> mv naoqi naoqi.dist`  
-`$> ln -s naoqi.nbites naoqi`
+With the move to the new naoqi, we have to hack things a bit to make logging occur how we like it. That's why we overwrite the original nao script with our own version, and also we want to modify the default init scripts for some other daemons (like disabling the ftp server and enabling core-dumps). To see what files change look into /util/config/etc since that's the folder that we copy over the original etc folder on the robot.
   
-Add these line to your /etc/profile to get naolog to work
+We also add these line to the robot's /etc/profile to get naolog to work
 
 `$> alias naolog='tail -f /home/nao/naoqi/log/naoqi.log'`  
 `$> alias nao='/etc/init.d/naoqi'`  
+
+The setup-home-folder script then creates the folder structure we need in the /home/nao folder of the robot (which coincides with the second partition on the robot).
 
 **Done!**
 
