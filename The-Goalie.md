@@ -21,7 +21,7 @@ There are also testing saves that can be used to test the save decision.  The go
 ## Dive
 The goalie dive is a quick by safe motion for the robot which covers about half of the goal when the goalie is positioned in the center of the goal.  The goalie can dive both right and left.  Once the goalie dives it will remain on the ground for 5 seconds then do a "roll out" which just gets the goalie onto its back.  Once on its back the goalie will get up using the normal back stand up.
 
-![Goalie Diving Right](http://www.flickr.com/photos/northern_bites/6282326742/)
+<a href="http://www.flickr.com/photos/northern_bites/6282326742/" title="goalieDiving by northern_bites, on Flickr"><img src="http://farm7.static.flickr.com/6060/6282326742_9fc2ce7fea.jpg" width="478" height="150" alt="goalieDiving"></a>
 
 ## Squat
 The squat save is meant for balls that are close to the body (approximately 15 cm or less in either direction).  This save creates an M shape with the goalies legs.  This save has a special stand up that the goalie does after remaining in the squat position for 5 seconds.
