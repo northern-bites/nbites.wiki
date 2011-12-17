@@ -53,4 +53,5 @@ h2. Useful References
 * [[Configure a Nao]]
 * [[Update your SDK]]
 * [[Time Profiling]]
+* [[Ground Truth with Kinect]]
 * [[FAQ]] (Everything you ever wanted to know)
