@@ -23,10 +23,9 @@ Remember to call source ~/.bashrc for ros to index the stacks in the current ter
 rosmake austinvilla`</pre>
 
 ## 2. Setting up the Kinects
-We decided to use two Kinects to view the entire field, one for each half.  They were mounted about 3 meters above the sideline on opposite walls at around the midpoint of their respective halves. Combined, they can view all L-corners, T-corners, and field crosses (with overlap in the middle) with the exception of the L-corners closest to them (perhaps this can be improved by adjusting their positions or orientations).
+We decided it would be best to use two Kinects to view the entire field, one for each half.  We only had time, however, to set up one but another has been purchased and can be easily set up in the future.  We mounted the Kinect about 3 meters above the sideline at around the midpoint of the blue goal's half of the field.  The sensor was adjusted (by launching the  calibrate node `roslaunch ground_truth calibrate.launch`) to view the close and far side lines and well as center circle and goalie box.  The only L-corner it can't see is the one closest to it (because of how close the wall is to the field...perhaps this can be improved).
 
-You can launch the calibrate node and adjust the Kinect until you're viewing the field as desired. <br />
-`roslaunch ground_truth calibrate.launch`
+The second Kinect should be set up about 3 meters up on the opposite wall in the middle of the yellow goal's half.  The two Kinects will have some overlap in the middle.
 
 ## 3. The Color Table
 ### 3.1 Getting a bag file
@@ -65,7 +64,15 @@ You should see a 3D representation of the field with any balls and robots shown.
 ### 5.2 Obtaining coordinates of objects
 The code as it came did not print out the coordinates of the detected objects so this is where we had to add code of our own.  We modified the file ../austinvilla/ground_truth/src/nodes/detect.cc.  Download our modified version of detect.cc [here](URL) and replace the original with it.
 
-With our new code, the exact location of any robots or balls detected are written to the file ~/.ros/<filename> every X seconds in the format: <br />
+With our new code, the exact location of any robots or balls detected are written to the files ~/.ros/robot<date and time>Log.txt and ~/.ros/ball<date and time>Log.txt every second or so in the format: <br />
 <pre>`Robot/Ball <robot/ball's #> at location <x coordiate, y coordinate>
 <timestamp>`</pre> <br />
-The pointcloud views the center of the field as (0,0) yet our C++ code considers a particular corner (0,0) when the robots are localizing themselves.  Therefore, we converted the coordinate system of the Kinect (through a simple mathematical transformation) to an origin at the respective corner.  This way, it will be easy to compare the Kinect's output of a robot's location with the robot's belief of it's location.
+
+When the detect node is first run, the above files with the appropriate time and date are created and the data is written to them continuously.  Only when the node is closed and reopened are new files created with a new time and date.
+
+The pointcloud views the center of the field as (0,0) yet our C++ code considers a particular corner (0,0) when the robots are localizing themselves.  Therefore, we converted the coordinate system of the Kinect (through a simple mathematical transformation) to an origin at the blue goal's right corner.  This way, it will be easy to compare the Kinect's output of a robot's location with the robot's belief of it's location.
+
+## 6. Future Work
+At some point the second Kinect should be set up so the whole field is viewable. The paper talked of the two Kinects running independently so we don't know if it would be possible combine the pointclouds of the two Kinects to get a representation of the whole field.  This probably isn't even need.
+
+The next step to take would be to find where the robots print their localization data and determine in what units their coordinates are represented in.  Our ground truth detection system seems to use yards.  It would then just be a matter of printing side-by-side the Kinect's location data of a robot and the robot's localization data of it's own location.  This will be very beneficial towards determining how accurately our robots can calculate their exact position on the field and how that changes over time.
