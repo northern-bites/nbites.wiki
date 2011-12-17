@@ -1,0 +1,1 @@
+So yeah...the Kinect is awesome.
