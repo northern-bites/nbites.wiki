@@ -1,6 +1,6 @@
 This is a project worked on by Alex Lucyk, Eddie van der Kloot, and Johnny Coster, which uses the Kinect to view the field and determine the location (via field coordinates) of the ball and robots.  This will allow us to test the robots' localization accuracy by comparing where they believe they are (and the ball is) with what the Kinect ground truth detection system says they are.
 
-To set up this system with the Kinects we used instructions and code from the University of Texas at Austin.  Their paper on this system, [A Low Cost Ground Truth Detection System for Robocup using the Kinect](http://www.cs.utexas.edu/~pstone/Papers/bib2html-links/LNAI11-piyush.pdf), is helpful towards understanding the concepts behind this project.  We also used instructions and documentation from the [Wiki](http://www.ros.org/wiki/austinvilla).
+To set up this system with the Kinects we used instructions and code from the University of Texas at Austin.  Their paper on this system, [A Low Cost Ground Truth Detection System for Robocup using the Kinect](http://www.cs.utexas.edu/~pstone/Papers/bib2html-links/LNAI11-piyush.pdf), is helpful towards understanding the concepts behind this project.  We also used instructions and documentation from the project's [Wiki](http://www.ros.org/wiki/austinvilla).
 
 ## 1. Installation
 * Download ROS Diamondback (the desktop-full install) from [here](http://www.ros.org/wiki/diamondback/Installation/Ubuntu).
