@@ -33,14 +33,14 @@ The second Kinect should be set up about 3 meters up on the opposite wall in the
 `roslaunch openni_camera openni_node.launch`
 * Verify that the kinect is publishing an image by run the following command in a separate tab. <br />
 `rosrun image_view image_view image:=/camera/rgb/image_color`
-* Ensure that the kinect is pointing at some appropriate colors that you want to segment. Run the following command in a separate tab to record the bag file. <br />
+* Ensure that the kinect is pointing at some appropriate colors that you want to segment. Run the following command in a separate tab to record the bag file. To finish recording kill the process with a Ctrl+C.<br />
 `rosbag record /camera/rgb/image_color`
 
 ### 3.2 Constructing the color lookup table
-* Launch the tool. <br />
+* Launch the tool. In order to launch you must be in the kinect-stuff/austinvilla/color_table directory. <br />
 `rosrun color_table color_table` <br />
-NOTE: if you get a seg fault when launching the tool, just keep trying.  It'll work eventually.
-* Open a bag file (Ctrl + O).
+NOTE: if you get a seg fault when launching the tool or opening a bag file, just keep trying.  It'll work eventually.
+* Open a bag file (File, Open in the Classification Tool window).
 * The default color table will automatically load. Use the classification window to adjust the color table (similar to the qtool) then save when finished.
 
 ## 4. Calibrate the Kinect
