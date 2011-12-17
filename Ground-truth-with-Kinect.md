@@ -22,7 +22,7 @@ Remember to call source ~/.bashrc for ros to index the stacks in the current ter
 <pre>`rosdep install austinvilla
 rosmake austinvilla`</pre>
 
-## 2. Set up the Kinects
+## 2. Setting up the Kinects
 We decided to use two Kinects to view the entire field, one for each half.  They were mounted about 3 meters above the sideline on opposite walls at around the midpoint of their respective halves. Combined, they can view all L-corners, T-corners, and field crosses (with overlap in the middle) with the exception of the L-corners closest to them (perhaps this can be improved by adjusting their positions or orientations).
 
 You can launch the calibrate node and adjust the Kinect until you're viewing the field as desired. <br />
@@ -33,13 +33,14 @@ You can launch the calibrate node and adjust the Kinect until you're viewing the
 * Launch the openni_kinect driver. <br />
 `roslaunch openni_camera openni_node.launch`
 * Verify that the kinect is publishing an image by run the following command in a separate tab. <br />
-`rosrun image_view image_view image:=/camera/rgb/image_color'
+`rosrun image_view image_view image:=/camera/rgb/image_color`
 * Ensure that the kinect is pointing at some appropriate colors that you want to segment. Run the following command in a separate tab to record the bag file. <br />
 `rosbag record /camera/rgb/image_color`
 
 ### 3.2 Constructing the color lookup table
 * Launch the tool. <br />
-`rosrun color_table color_table'
+`rosrun color_table color_table` <br />
+NOTE: if you get a seg fault when launching the tool, just keep trying.  It'll work eventually.
 * Open a bag file (Ctrl + O).
 * The default color table will automatically load. Use the classification window to adjust the color table (similar to the qtool) then save when finished.
 
@@ -54,3 +55,17 @@ You can launch the calibrate node and adjust the Kinect until you're viewing the
   * Once all these landmarks have been clicked, a 3D pointcloud representation of the section of the fiend that's visible will appear (very cool).  The origin of the set of axis that appears denotes where the Kinect believes the center of the field is.  Repeat this calibration process until the origin and actual field center reasonably match up.
 
 ## 5. Robot and Ball Detection
+### 5.1 Running the detect node
+* Launch the Kinect driver. <br />
+`roslaunch openni_camera openni_node.launch`
+* Launch the detect node. <br />
+`roslaunch ground_truth detect.launch` <br />
+You should see a 3D representation of the field with any balls and robots shown. Pretty frickin cool.
+
+### 5.2 Obtaining coordinates of objects
+The code as it came did not print out the coordinates of the detected objects so this is where we had to add code of our own.  We modified the file ../austinvilla/ground_truth/src/nodes/detect.cc.  Download our modified version of detect.cc [here](URL) and replace the original with it.
+
+With our new code, the exact location of any robots or balls detected are written to the file ~/.ros/<filename> every X seconds in the format: <br />
+<pre>`Robot/Ball <robot/ball's #> at location <x coordiate, y coordinate>
+<timestamp>`</pre> <br />
+The pointcloud views the center of the field as (0,0) yet our C++ code considers a particular corner (0,0) when the robots are localizing themselves.  Therefore, we converted the coordinate system of the Kinect (through a simple mathematical transformation) to an origin at the respective corner.  This way, it will be easy to compare the Kinect's output of a robot's location with the robot's belief of it's location.
