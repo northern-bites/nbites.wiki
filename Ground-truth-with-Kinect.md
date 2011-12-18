@@ -14,7 +14,7 @@ svn co https://code.ros.org/svn/eros/tags/diamondback eros`</pre>
 * Download the source code for the austinvilla stack (this will take a while).
 <pre>`cd ~/kinect-stuff
 svn co https://utexas-ros-pkg.googlecode.com/svn/trunk/stacks/austinvilla austinvilla`</pre>
-* We modified the file /austinvilla/ground_truth/src/nodes/detect.cc.  Replace the original file with our modified file, whose code is [found here](https://github.com/northern-bites/nbites/wiki/detect.cc).
+* We modified the file /austinvilla/ground_truth/src/nodes/detect.cc.  Replace the original file with our modified file whose code is found [here](https://github.com/northern-bites/nbites/wiki/detect.cc).
 *  Update your ~/.bashrc file with the locations of these 2 stacks by adding these lines after the original line added during the ROS installation.
 <pre>`source /opt/ros/diamondback/setup.bash
 export ROS_PACKAGE_PATH=${ROS_PACKAGE_PATH}:~/kinect-stuff/eros:~/kinect-stuff/austinvilla`</pre>
