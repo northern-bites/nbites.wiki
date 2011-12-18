@@ -14,7 +14,7 @@ svn co https://code.ros.org/svn/eros/tags/diamondback eros`</pre>
 * Download the source code for the austinvilla stack (this will take a while).
 <pre>`cd ~/kinect-stuff
 svn co https://utexas-ros-pkg.googlecode.com/svn/trunk/stacks/austinvilla austinvilla`</pre>
-* We modified the file /austinvilla/ground_truth/src/nodes/detect.cc, download it [here](URL) and replace the original with it.
+* We modified the file /austinvilla/ground_truth/src/nodes/detect.cc.  Replace the original file with our modified file, whose code is [found here](https://github.com/northern-bites/nbites/wiki/detect.cc).
 *  Update your ~/.bashrc file with the locations of these 2 stacks by adding these lines after the original line added during the ROS installation.
 <pre>`source /opt/ros/diamondback/setup.bash
 export ROS_PACKAGE_PATH=${ROS_PACKAGE_PATH}:~/kinect-stuff/eros:~/kinect-stuff/austinvilla`</pre>
@@ -63,9 +63,7 @@ NOTE: if you get a seg fault when launching the tool or opening a bag file, just
 You should see a 3D representation of the field with any balls and robots shown. Pretty frickin cool.
 
 ### 5.2 Obtaining coordinates of objects
-The code as it came did not print out the coordinates of the detected objects so this is where we had to add code of our own.  We modified the file ../austinvilla/ground_truth/src/nodes/detect.cc.  Download our modified version of detect.cc [here](URL) and replace the original with it.  Call `rosmake` to update the changes.
-
-With our new code, the exact location of any robots or balls detected are written to the files ~/.ros/robot<date and time>Log.txt and ~/.ros/ball<date and time>Log.txt every second or so in the format: <br />
+The code as it came did not print out the coordinates of the detected objects so this is where we had to add code of our own.  As mentioned in the "Installation" section, we modified the file /austinvilla/ground_truth/src/nodes/detect.cc.  With our new code, the exact location of any robots or balls detected are written to the files ~/.ros/robot<date and time>Log.txt and ~/.ros/ball<date and time>Log.txt every second or so in the format: <br />
 <pre>`Robot/Ball <robot/ball's #> at location <x coordiate, y coordinate>
 <timestamp>`</pre> <br />
 
