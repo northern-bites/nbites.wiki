@@ -55,7 +55,7 @@ Some information about each of the wrapping files.
 
 * PyConstants - Allows Python to use the same constants as C++, as opposed to having to copy all of the constants into Python separately. All of these constants are collected into PyNogginConstants.h then wrapped here. Note that there's no scope-wide pointer since this doesn't wrap a C++ class, just constants. 
 
-* PyObjects - Combination objects are special objects created in C++ for Python usage through this wrapper. They connect a vision object and a loc object, so that, on the Python side, `someobject.vis.[properties]` refers to any of the object's properties acquired from the vision system, whereas `someobject.loc.[properties]` allows access to the properties acquired from the localization system. [[More about combination objects.]]
+* PyObjects - Combination objects are special objects created in C++ for Python usage through this wrapper. They connect a vision object and a loc object, so that, on the Python side, `someobject.vis.[properties]` refers to any of the object's properties acquired from the vision system, whereas `someobject.loc.[properties]` allows access to the properties acquired from the localization system. [More about combination objects.] (https://github.com/northern-bites/nbites/wiki/More-About-Combination-Objects)
 
 * PyLoc - In the header, an interface for the localization system is contained in the PyLoc class. This is specifically for Python's usage through the wrapper. This interface can access values from both the BallEKF and the self loc system. The PyLoc class is wrapped so that Python can access localization information (via lots of read-only values) or reset it (with several wrapped reset methods). 
 
