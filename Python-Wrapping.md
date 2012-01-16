@@ -19,8 +19,37 @@ Each of the wrapped systems should have its own "Py[system name].h/cpp" files, b
 * Speech - [PySpeech.h](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PySpeech.h) and [PySpeech.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/corpus/PySpeech.cpp)
 * Logging - [PyLoggingBoard.h](https://github.com/northern-bites/nbites/blob/master/src/man/memory/log/PyLoggingBoard.h) and [PyLoggingBoard.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/memory/log/PyLoggingBoard.cpp)
 * Motion - [PyMotion.h](https://github.com/northern-bites/nbites/blob/master/src/man/motion/PyMotion.h) and [PyMotion.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/motion/PyMotion.cpp)
-* Constants - [PyConstants.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyConstants.h) and [PyConstants.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyConstants.cpp)
+* Constants - [PyConstants.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyConstants.h) and [PyConstants.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyConstants.cpp)
 * Combination Objects - [PyObjects.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyObjects.h) and [PyObjects.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyObjects.cpp)
 * Localization - [PyLoc.h](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyLoc.h) and [PyLoc.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/PyLoc.cpp)
 * Vision - [PyVision.h](https://github.com/northern-bites/nbites/blob/master/src/man/vision/PyVision.h) and [PyVision.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/vision/PyVision.cpp)
 * Comm - wrapped within [Comm.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/comm/Comm.cpp) for now
+* Command Sender - someone should merge my pull request!
+
+### What These Do ###
+Some information about each of the wrapping files. 
+
+* PyLights - Allows LED colors to be set from Python. Overloads the function `setRGB` so that it can call either of two similar C++ functions. 
+
+* PyRoboGuardian - Allows Python to access fall information from C++ and to call certain other functions from the C++ RoboGuardian. 
+
+* PySensors - Wraps the main Sensors class from C++ plus three specific sensor structs: FSR, FootBumper, and Inertial. Also wraps a vector of floats for use as angle vectors. Contains many readonly values so that Python can access C++ sensor readings, but it doesn't need to change them. Also provides wrappers for methods related to capturing frames, such as `saveFrame` or `startSavingFrames`.
+
+* PySpeech - Wraps speech-control methods, including `say`, volume control methods, and enable/disable methods. 
+
+* PyLoggingBoard - Provides Python with methods to start and stop logging. 
+
+* PyMotion - Wraps several types of motion-command classes (all of which inherit from the base class PyMotionCommand) and the motion interface. See [PyMotionClasses.h](https://github.com/northern-bites/nbites/blob/master/src/man/motion/PyMotionClasses.h) because these aren't the main C++ motion classes but rather appear to make up an interface specifically for Python to use, via the wrapper. 
+
+* PyConstants - Allows Python to use the same constants as C++, as opposed to having to copy all of the constants into Python separately. All of these constants are collected into PyNogginConstants.h then wrapped here. Note that there's no scope-wide pointer since this doesn't wrap a C++ class, just constants. 
+
+* PyObjects - Combination objects are special objects created in C++ for Python usage through this wrapper. They connect a vision object and a loc object, so that, on the Python side, `someobject.vis.[properties]` refers to any of the object's properties acquired from the vision system, whereas `someobject.loc.[properties]` allows access to the properties acquired from the localization system. [[More about combination objects.]]
+
+* PyLoc - In the header, an interface for the localization system is contained in the PyLoc class. This is specifically for Python's usage through the wrapper. This interface can access values from both the BallEKF and the self loc system. The PyLoc class is wrapped so that Python can access localization information (via lots of read-only values) or reset it (with several wrapped reset methods). 
+
+* PyVision - Wraps the main Vision class and all of the specific vision objects that it contains: VisualBall, VisualFieldObject (goalposts), VisualFieldEdge, VisualRobot, VisualCrossbar (wrapped, but not actually used), FieldLines, VisualLine, and VisualCorner. Also wraps many enums required for properties of these classes. The main vision class has one or more instances of all of the above (except see below).
+*About FieldLines*: Contains a list of VisualCorners and a vector of shared pointers to VisualLines, so both of these types are wrapped. Thus, line and corner information must be accessed through this class rather than separately. Lines and corners each have a vector of IDs, so these two types of vectors are wrapped as well. 
+
+* PyComm - Currently DNE. Comm is wrapped with straight C/Python API within the main Comm files. This needs to be redone!
+
+* PyCommandSender - pull request. 
