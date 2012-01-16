@@ -10,6 +10,18 @@ To save ourselves many a headache, most of our C++ systems are "wrapped" (meanin
  
 Looking at [this example](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/tutorial/doc/html/index.html#python.quickstart), you can see that this library makes it a lot easier to wrap a C++ function than the Python/C API, although still not always a complete piece of cake. Most of the information needed to work with Boost.Python can be found in its [reference pages](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/v2/reference.html), but this library is somewhat under-documented, and the doc pages can be frustrating. The [tutorial](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/tutorial/doc/html/index.html), however, is fairly helpful, as are a few other pages ([here](http://wiki.python.org/moin/boost.python) for example).
 
+### In the NBites Context ###
+In most of wrapper headers, there are two functions that are called `c_init_[modulename]` and `set_[modulename]_pointer`.  
+The former is generally called in Noggin.cpp, [here](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Noggin.cpp#L92). This method in Noggin gets Python up and running and adds the appropriate modules, via the `c_init_[modulename]`. This is important for all our wrapper modules.   
+The latter must be called after the C++ class is initialized, and it provides Python with a pointer to the actual instance of the wrapped system, ie the Vision, Loc, or Motion that is currently running on the robot. This pointer is stored in the scope-wide wrapped pointer seen in most of the wrapper modules. Many of them are set [here](https://github.com/northern-bites/nbites/blob/master/src/man/Man.cpp#L28).
+
+### Other Misc Notes ###
+* Vectors and lists, ie std::vector<sometype> or std::list<sometime> don't have any sort of built-in converter. There are various different ones wrapped throughout this code. For vectors, see [this site](http://www.boost.org/doc/libs/1_42_0/libs/python/doc/v2/indexing.html#vector_indexing_suite). For lists, see [this limited example](https://github.com/northern-bites/nbites/blob/master/src/man/vision/PyVision.cpp#L170).
+* Many boost classes actually extend both the class and the shared pointer to it, ie   
+    `class_<CPPName, boost::shared_ptr<CPPName> >("PyName")`  
+This means that Python can access a class via its pointer, which is useful in many NBites situations. 
+* [Boost noncopyable](http://www.boost.org/doc/libs/1_41_0/libs/utility/utility.htm#Class_noncopyable) and the no_init option, which means that a class cannot be initialized from Python, are both widely used to make sure Python cannot manipulate objects on the C++ side. 
+
 ### Where to Look ###
 Each of the wrapped systems should have its own "Py[system name].h/cpp" files, but this rule varies a little. They are, in no particular order:
 
