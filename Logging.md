@@ -8,7 +8,7 @@ To take a log you must:
 
 3. Copy over the entire ~/naoqi/log folder off the robot into a local directory:
 
-           > scp -r nao@[robot address]:naoqi/log [destination path]> 
+           scp -r nao@[robot address]:naoqi/log [destination path]
 
 4. Use the qtool and browse for the directory; double clicking on it should open the log for viewing
 
