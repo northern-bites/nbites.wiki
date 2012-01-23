@@ -7,7 +7,7 @@ To take a log you must:
 2. If you want to start logging automatically when the robot starts up, then set logging to initialize to true in the constructor in the LoggingBoard class (memory/log/LoggingBoard); if you want to start logging at certain points in the player behavior, call player.brain.logger.startLogging() to start and player.brain.logger.stopLogging() to stop
 
 3. Copy over the entire ~/naoqi/log folder off the robot into a local directory:
-'scp -r nao@[robot address]:naoqi/log [destination path]'
+* scp -r nao@[robot address]:naoqi/log [destination path]
 
 4. Use the qtool and browse for the directory; double clicking on it should open the log for viewing
 
