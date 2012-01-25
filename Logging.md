@@ -10,6 +10,8 @@ To take a log you must:
 
            scp -r nao@[robot address]:naoqi/log [destination path]
 
+After copying over the logs delete them or you will run out of space on the robot next time.
+
 4. Use the qtool and browse for the directory; double clicking on it should open the log for viewing
 
 ### How it works
