@@ -84,5 +84,5 @@ In other words, run
 
 and paste the above lines into the file. 
 
-You should now be good to go! Using git is a learning process, so see our [[Git Links]] for help. 
+You should now be good to go! Using git is a learning process, so see our [[Learning Git]] for help. 
 
