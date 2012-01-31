@@ -22,6 +22,12 @@
 
 ***
 
+**Q:** My terminal keeps saying "git command not found!"
+
+**A:** You probably don't have git in your bash $PATH. Check your ~/.bash_profile (or equivalent) and make sure it adds the /usr/local/git directory (for macs).
+
+***
+
 **Q:** How do you destroy a giant Nao?
 
 **A:** Don't worry, it will segfault not before long.
