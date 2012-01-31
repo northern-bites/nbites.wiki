@@ -1,0 +1,42 @@
+* Head Tracker
+  The Head Tracker handles all head motion. It is a complete python FSA (although it should eventually be migrated to c++). The interface is entirely in HeadTracking.py, but many of its states are spread throughout the rest of /headTracking. HeadTrackingHelper.py provides most of the non-state methods.
+
+** HeadTracking.py
+
+   These are the primary interface methods in HeadTracking.py and what they do.
+
+***** performHeadMove(headMove)
+
+      Executes the given headMove, then stops.
+
+***** trackBall(), trackBallSpin()
+
+      Enters a state cycle: when ball is in view, uses vision information to stare at it. When ball is not in view, executes naive pans (trackBallSpin() uses pans in direction of spin).
+
+***** activeLoc(), activeGoaliePos()
+
+      Enters a state cycle: if ball is in view, uses vision information to stare at it. If ball is not in view, executes naive pans. Eventually, performs triangle pans. (activeGoaliePos() spends less time looking at ball).
+
+***** preKickScan(), kickDecideScan(), afterKickScan()
+
+      Respectively, executes a quick pan up and back; executes a triangle pan; looks in direction ball was kicked.
+
+***** startScan(newScan)
+
+      Repeatedly perform the given newScan.
+
+***** trackTarget(target)
+
+      Tracks given target using vision information when possible, otherwise uses naive scans.
+
+***** lookToTarget(target)
+
+      Uses localization data to look in direction of target.
+
+***** lookToPoint(x,y,z), lookToAngles(pitch, yaw)
+
+      Looks in direction of given coordinates (or angles) relative to self.
+
+***** bounceHead(), orbitPan()
+
+      Looks up, then down, repeatedly.
