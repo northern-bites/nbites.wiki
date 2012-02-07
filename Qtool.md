@@ -1,13 +1,29 @@
 ### Pre-requirements
 
-The new tool just requires you have the qt sdk installed along side all the other requirements that man necessitates (except for NaoQi - the Aldebaran SDK) and that it can find qmake in your path.
+If you set up your code using [[Linux Setup]] then you're good to go. 
 
 ### Code Layout
 
-Each module has its own namespace, folder and cmake build file. The QTool is built around different modules representing different tabs on the GUI and a central DataManager that can feed data to all the modules. 
+Everything in the QTool is under the namespace `qtool`.
+Each module has its own namespace, folder and [a cmake build file](https://github.com/northern-bites/nbites/blob/master/src/qtool/colorcreator/CMakeLists.txt) .
+The main application class is called [QTool](https://github.com/northern-bites/nbites/blob/master/src/qtool/QTool.h). This class manages the toolbar and loads all of the other modules. If a module is represented by a widget, it is added as a tab in the application.
+
+### Modules
+
+Each module is usually built around a main widget class that takes care of all the GUI or delegates it to some other helper widgets and some other helper classes. 
+
+If you want dockable widget functionality then you can have your main module widget inherit from QMainWindow (check out [MemoryViewer](https://github.com/northern-bites/nbites/blob/master/src/qtool/viewer/MemoryViewer.h) for a good example of that)
 
 ### Getting it to run
 
 By running
 `make run`
-while in the qtool folder itself in a bash shell should compile and then run the QTool.
+from the command line while in the qtool folder should compile and then run the QTool.
+Other useful commands include
+`make debug` (makes a debug version of the qtool)
+`make run_gdb` (loads the qtool in gdb)
+`make eclipse` (generates an eclipse project file for qtool and man and everything else under cmake)
+
+### The Data Manager
+
+Right now the DataManager is a glorified interface to a man::memory::Memory object. That Memory object is populated with online or offline data from a data source selected in the DataLoader module. 
