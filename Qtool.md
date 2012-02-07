@@ -26,4 +26,4 @@ Other useful commands include
 
 ### The Data Manager
 
-Right now the DataManager is a glorified interface to a man::memory::Memory object. That Memory object is populated with online or offline data from a data source selected in the DataLoader module. 
+Right now the DataManager is a glorified interface to a man::memory::Memory object. That Memory object is populated with online or offline data from a data source selected in the DataLoader tab. 
