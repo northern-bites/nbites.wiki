@@ -14,6 +14,7 @@ h2. Beginner stuff
 ** [[Configuring Git]]
 * [[Practical Nao]]
 * [[Learning Git]]
+* [[C++ Guide]]
 * [[Qt Guide]]
 
 h2. Overviews of the man major components
