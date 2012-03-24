@@ -1,21 +1,11 @@
-## 1. Flash USB Key ##
-* Download Aldebaran image from [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/1.10.52/nao-system-image-robocup-1.10.52.gz) (requires RoboCup login). The ext3 image is compressed and should stay compressed. When you install it DO NOT EXTRACT THE FILE FROM THE gzip ARCHIVE.
+## Old Naos: 1. Flash USB Key ##
+Download the nao-flasher from [here](https://robocup.bowdoin.edu/files/software/nao/). Extract it; it doesn't matter where you put it. Also download the geode-system-image from the above link. DO NOT extract it.
 
-* Aldebaran includes a script to install to the key, located in a different place depending on your OS.
-    ### Linux###
-    Use the SDK-folder/bin/flash-usbstick script to flash the stick. Or optionally, copy nbites/util/script/flash-usbkey to SDK-folder/bin (this will overwrite the old flash-usbkey that Aldebaran provides and makes the flashing faster. Either way, first unmount both partitions of the stick:  
+Insert the USB stick, then go to the folder containing the flasher and run:
 
-    `$> umount /dev/sdb1`  
-    `$> umount /dev/sdb2`  
-    if the stick is sdb. Make sure you get this name right. 
+`$> sudo ./flasher`
 
-    Then run the script as following
-
-    `$> sudo ./flash-usbstick -d <device> <path/to/nao-system-image-robocup-1.10.10.gz>`
-
-    where should be replaced with the device the usb stick is plugged into (ie. sdb, sdc, etc.) and can be replaced with the path to your image filename (without the carrots of course).
-    ### Windows (if you need this for some reason) ###
-    Locate the executable at \Program Files\Aldebaran\SDK xxx\bin\Flasher.exe. Make sure you have the stick inserted and the image file (e.g. nao-system-image-robocup-1.10.10.gz) in the same folder as the program, then run the program. Ta-dah!
+Provide the path to the system image you downloaded and to the USB stick, select "Factory reset", and run the flasher.
 
 ## 2. Fix Partitions ##
 Sometimes flashing the stick will mess up the second partition on the robot's stick. Using GParted (under Linux) or another Partition Editor, ensure that there is one ext3 and one ext2 partition on the stick. The first partition is the root, and the second one is the /home/nao/ directory. If the second is unreadable, simply reformat it to ext2.
