@@ -35,7 +35,7 @@ SSH into the robot. Run `su` to become root and then run:
 
 `$> ./setup-robot.sh <new hostname>`  
 
-This will move all of the files to their correct places, set up nbites system config, set the hostname, and give you a chance to set the password for the nao user. Please use the usual.
+This will move all of the files to their correct places, set up nbites system config, set the hostname, and give you a chance to set the password for the nao user. Please use the usual. It will tell you that you're providing a BAD PASSWORD, but this is ok. Ignore it.
 
 ## 6. Reboot
 
