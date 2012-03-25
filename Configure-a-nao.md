@@ -39,7 +39,7 @@ This will move all of the files to their correct places, set up nbites system co
 
 ## 6. Reboot
 
-Reboot the robot just to make sure everything looks good. You should now be able to log in as usual, ie ssh nao@<robot name>.local, using the normal password.
+Reboot the robot just to make sure everything looks good. You should now be able to log in as usual, ie ssh nao@<robot-name>.local, using the normal password.
 
 ## 8. Wireless
 
