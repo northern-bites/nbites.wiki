@@ -5,7 +5,7 @@ Insert the USB stick, then go to the folder containing the flasher and run:
 
 `$> sudo ./flasher`
 
-Provide the path to the system image you downloaded and to the USB stick, select "Factory reset", and run the flasher.
+Provide the path to the system image you downloaded (opennao-geode-system-image... ) and to the USB stick (probably Kingmax 2GB...), select "Factory reset," and run the flasher.
 
 ## 2. Fix Partitions ##
 Sometimes flashing the stick will mess up the second partition on the robot's stick. Using GParted (under Linux) or another Partition Editor, ensure that there is one ext3 and one ext2 partition on the stick. The first partition is the root, and the second one is the /home/nao/ directory. If the second is unreadable, simply reformat it to ext2.
