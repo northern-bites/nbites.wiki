@@ -11,7 +11,7 @@ Provide the path to the system image you downloaded (opennao-geode-system-image.
 Sometimes flashing the stick will mess up the second partition on the robot's stick. After running the flasher, open GParted (or another partition editor) and unmount the partitions of the USB stick. You may have an error relating to the second partition, Opennao-data. Reformat this partition to ext3. There should be two ext3 partitions with no errors when this process is done.
 
 ## 3. Download Files 
-Use nbites/util/scripts/download-files.sh to download the audio files and libraries needed for the Nao. It will place the libraries in nbites/lib/ and the audio files in util/audio/.
+Use nbites/util/scripts/download-files.sh to download the audio files, libraries, and autoload.ini files needed for the Nao. It will place the libraries in nbites/lib/, the audio files in util/audio/, and the autoload files in util/config.
 
 Note: You can skip downloading if you have already downloaded the files
 
