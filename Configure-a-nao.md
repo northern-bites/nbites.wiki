@@ -15,38 +15,29 @@ Use nbites/util/scripts/download-files.sh to download the audio files and librar
 
 Note: You can skip downloading if you have already downloaded the files
 
-## 4. Run setup-usb-key
+## 4. Boot Robot with Key
 
-Mount both partitions of the Nao's freshly flashed USB key and run the setup-usb-key script in scripts/. This will install some custom files and necessary libraries on the robot, tweak the hostname, and add a few bash aliases so that we may use the Nao as we always have.
+Place the USB key in the robot's head and turn the robot on. Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.  
 
-So you should run 
- 
-`$> ./setup-usb-key <mount point> <hostname>`
-  
-where <mount point> is the mount point of the root partition given in GParted (under Linux, eg. /media/42424242-1120-1120-1120-424242424242/)
-The hostname passed to the robot should be the name of the robot in lowercase (e.g. spock).  
+## 4. Run copy-files
 
-When this is done, unmount the stick again. 
+Cd into the nbites/util/scripts directory and run: 
 
-## 5. Boot Robot with Key
+`$> ./copy-files <robot IP> <username>`
 
-Place the USB key in the robot's head and turn the robot on. Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be [hostname].local.  
+This script will copy a bunch of important files into the home folder on the robot. Remember that the robot has just been flashed so its IP is nao.local (if it is plugged into ethernet). The username and password are the default at this point. 
 
-If the robot doesn't start talking after it boots, ssh into the robot (remember that the password is the default still) and run naoqi (ie type `naoqi` **not** `nao restart`). *MAKE SURE* it goes through its wake-up routine since this is important for calibration.
+## 5. Run setup-robot
 
-## 6. Run setup-home-folder
+SSH into the robot. Run `su` to become root and then run:
 
-Run, in util/scripts  
+`$> ./setup-robot.sh <new hostname>`  
 
-`$> ./setup-home-folder <robot IP> <username>`  
+This will move all of the files to their correct places, set up nbites system config, set the hostname, and give you a chance to set the password for the nao user. Please use the usual.
 
-using the IP of the robot (ie [hostname].local), and its username (ie nao) to setup the necessary directories and files in /home/nao/ on the robot. Its default password should be nao.
+## 6. Reboot
 
-## 7. Change Password
-
-This can be done through the web interface (type the robot's IP into the address bar of your browser and go to the Settings page) or by ssh-ing into the robot and running the command:
-
-`$> passwd`  
+Reboot the robot just to make sure everything looks good. You should now be able to log in as usual, ie ssh nao@<robot name>.local, using the normal password.
 
 ## 8. Wireless
 
@@ -58,23 +49,4 @@ Turn the robot off and then back on to make sure everything runs properly.
 
 ## What This Accomplishes (Northern Bites Customizations)
 
-These are the jobs which are completed by the scripts listed above.
-
-This following nao init setup is achieved by the setup-usb-key script, but we keep the explanation of why we use it here for posterity.
-
-With the move to the new naoqi, we have to hack things a bit to make logging occur how we like it. That's why we overwrite the original nao script with our own version, and also we want to modify the default init scripts for some other daemons (like disabling the ftp server and enabling core-dumps). To see what files change look into /util/config/etc since that's the folder that we copy over the original etc folder on the robot.
-  
-We also add these line to the robot's /etc/profile to get naolog to work
-
-`$> alias naolog='tail -f /home/nao/naoqi/log/naoqi.log'`  
-`$> alias nao='/etc/init.d/naoqi'`  
-
-The setup-home-folder script then creates the folder structure we need in the /home/nao folder of the robot (which coincides with the second partition on the robot).
-
-**Done!**
-
-Now you can install to the robot and run naoqi by calling
-
-`$> nao restart && naolog`  
-
-to restart naoqi and start logging it.
+TODO: Lizzie needs to explain the new scripts.
