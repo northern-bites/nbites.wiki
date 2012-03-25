@@ -15,9 +15,11 @@ Use nbites/util/scripts/download-files.sh to download the audio files and librar
 
 Note: You can skip downloading if you have already downloaded the files
 
-## 4. Boot Robot with Key
+## 4. Boot Robot (Old Naos: With New USB Key)
 
-Place the USB key in the robot's head and turn the robot on. Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.  
+Old Naos: Place the USB key in the robot's head. GOLD PRONGS ON THE STICK GO UP. 
+
+Turn the robot on. Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.  
 
 ## 4. Run copy-files
 
