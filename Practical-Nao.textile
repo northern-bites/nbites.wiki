@@ -11,7 +11,7 @@ h2. Booting a Nao
 * To turn on a Nao: Press the front chest button.
 * To connect from the terminal via ssh:
 
-<pre><code>$ssh nao@<robot IP></code></pre>
+<pre><code>$> ssh nao@<robot IP></code></pre>
 
 p. We use aliases for our robots for convenience. Usually, you can use <robot's name> (if you are connecting via wireless) or <robot's name>.local (if you are connecting via ethernet).
 
@@ -19,7 +19,7 @@ h2. Shutting down a Nao
 
 p. Preferably, you should shut down the Nao via the command line. ssh into the robot and type:
 
-<pre><code>$sudo shutdown -h now</code></pre>
+<pre><code>$> sudo shutdown -h now</code></pre>
 
 p. If this doesn't work, you can perform a hard shutdown by pressing and holding the front chest button.
 
@@ -29,7 +29,7 @@ h2. Stopping a Nao
 
 p. To stop the naoqi program without shutting down the robot, ssh into the robot and type:
 
-<pre><code>$nao stop</code></pre>
+<pre><code>$> nao stop</code></pre>
 
 p. IMPORTANT: Follow the same safety guidelines for turning off the robot. Stopping naoqi will cause stiff robots to fall over and hurt themselves.
 
@@ -39,8 +39,8 @@ p. This section assumes that you have all of the needed software already on your
 
 p. Once you're all set up, open a terminal and cd into the nbites/src/man/ directory. Run the following commands:
 
-<pre><code>$make clean
-$make cross</code></pre>
+<pre><code>$> make clean
+$> make cross</code></pre>
 
 p. "make" is the compiling command. "clean" resets everything to defaults, which tends to solve a lot of problems. If you're having problems compiling, or you've just upgrade/updated something (like the SDK), make sure to run "make clean". "make cross" brings up a setup page for the compiler. At first, there are only a couple fields you need to worry about here.
 
@@ -54,7 +54,7 @@ p. "make" is the compiling command. "clean" resets everything to defaults, which
 
 p. Unless you have a very good reason to and you know what you're doing, don't change any of the other settings. Remember that running "make clean" will reset all the defaults. Once you've set your behavior and robot IP, press the 'c' key to configure, then the 'g' key to generate the files. Finally, make sure the robot is on and run the command:
 
-<pre><code>$make install -j4</code></pre>
+<pre><code>$> make install -j4</code></pre>
 
 p. This will install the code onto the robot. It will take a few minutes the first time, but it's faster the next time, I swear. As long as you didn't change too much. If you have a multicore computer, make sure you have the "-j4" at the end, as this will make it 4 times faster. If your computer doesn't have 4 cores, or you don't know, use it anyway, since it won't slow you down. Anyway, if you want to know more about how this entire system actually works, check out [[The Build System]].
 
@@ -62,7 +62,7 @@ h2. Running our Code on the Nao
 
 p. Once you've turned on a robot and installed the behavior you want, you'll want to restart the robot. This ensures that it's now running the code you just installed. ssh into the robot and run the following command:
 
-<pre><code>$nao restart && naolog</code></pre>
+<pre><code>$> nao restart && naolog</code></pre>
 
 p. The first part will restart naoqi, which will take a few minutes. The second part means that all output from the behavior you run will show up in your terminal. This lets you catch compiler errors, behavior crashes, and all sorts of useful debugging information. Once the robot starts up, you'll see a lot of color coded stuff, part of which should tell you which behavior is loaded. The robot automatically starts in "initial" mode, so use [[Button Presses]] to get it in "playing". Don't forget to turn the stiffnesses off before shutting the robot down!
 
