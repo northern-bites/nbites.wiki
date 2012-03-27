@@ -19,7 +19,7 @@ h2. Shutting down a Nao
 
 p. Preferably, you should shut down the Nao via the command line. ssh into the robot and type:
 
-<pre><code>$shutdown -hf now</code></pre>
+<pre><code>$sudo shutdown -h now</code></pre>
 
 p. If this doesn't work, you can perform a hard shutdown by pressing and holding the front chest button.
 
