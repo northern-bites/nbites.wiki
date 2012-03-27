@@ -23,7 +23,7 @@ Place the USB key in the robot's head. GOLD PRONGS ON THE STICK GO UP.
 
 Nao V3: Turn the robot on as usual.
 
-Nao V4: Hold the chest button down for 5 seconds (it will turn blue) rather than the usual one push to turn the robot on. This signals that it should update. The update will occur during the boot. See [here](http://www.aldebaran-robotics.com/documentation/nao/led_messages.html#nao-manual-ears-on-upgrade) for an explanation of the ear lights.
+Nao V4: Hold the chest button down for 5 seconds (it will turn blue) rather than the usual one push to turn the robot on. This signals that it should update. The update will occur during the boot. See [here](http://www.aldebaran-robotics.com/documentation/nao/led_messages.html#nao-manual-ears-on-upgrade) for an explanation of the ear lights. *This takes forever.*
 
 Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.  
 
