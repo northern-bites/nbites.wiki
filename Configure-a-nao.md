@@ -56,7 +56,7 @@ Reboot the robot just to make sure everything looks good. You should now be able
 
 ## 7. Wireless (if necessary)
 
-Go to the Network page of the web interface (ie type <robot-name>.local into the address bar of your browser). Put the robot on the right network. 
+Go to the Network page of the web interface (ie type \<robot-name\>.local into the address bar of your browser). Put the robot on the right network. 
 
 
 
