@@ -55,4 +55,21 @@ Go to the Network page of the web interface (ie type <robot-name>.local into the
 
 ## What This Accomplishes (Northern Bites Customizations)
 
-TODO: Lizzie needs to explain the new scripts.
+The copy-files.sh script just copies all of the necessary robot files into the home folder.
+
+setup-robot.sh does all of the real work. It needs to be run as root on the robot so that it can get into the robot's system files and also access the nao user's files... these are on separate partitions. 
+
+First it makes an ~/nbites directory, with subdirectories audio, frames, and log, which will hold our libraries and python code, audio files, and logs. When we do `make install`, the code is configured to copy files into nbites/lib on the robot, so we need these folders set up. Also, some unnecessary folders that come on the robot are removed.
+
+Audio files go into the nbites/audio directory. Note that we sometimes use these audio files, sometimes the files that come with Nao, and sometimes the Speech functionality. It would be nice to clean this up.
+
+Some libraries that we need are not included on the robot; these include boost python and protobufs. We copy these into /usr/lib, and on Nao V3, we also put the improved camera driver into place. It's not needed on V4.
+
+After moving these files, the script updates the hostname (saved in /etc/hostname) and adds some lines to the /etc/profile. These lines alias `naolog`  to `tail -f /home/nao/nbites/log/nblog` so that the output of our log file is displayed as the robot runs. We also unlimit the maximum size of core files here.
+
+We have our own versions of some of the services scripts (for naoqi especially), so those get copied into /etc/init.d.
+
+The autoload.ini files specify which modules are loaded by naoqi; we replace the given system one (/etc/naoqi/autoload.ini) and user one (~/naoqi/preferences/autoload.ini) so that Aldebaran modules that aren't needed or that interfere with our code aren't loaded and our own module is. See [this](http://www.aldebaran-robotics.com/documentation/dev/cpp/tutos/create_module.html#how-to-start-a-local-module). 
+
+Finally, the script gives the user a chance to set the password for the robot.
+
