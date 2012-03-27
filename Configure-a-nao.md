@@ -5,7 +5,12 @@ Insert the USB stick, then go to the folder containing the flasher and run:
 
 `$> sudo ./flasher`
 
-Provide the path to the system image you downloaded (opennao-<geode/atom>-system-image... ) and to the USB stick (probably Kingmax 2GB...), select "Factory reset," and click "Write" to run the flasher.
+Provide the path to the system image you downloaded (opennao-<geode/atom>-system-image... ) and to the USB stick (probably Kingmax 2GB...).
+
+Nao V3: Select "Factory reset." 
+Nao V4: DO NOT select "Factory reset." Not necessary and just takes a lot longer.
+
+Click "Write" to run the flasher.
 
 ## Nao V3 ONLY: 2. Fix Partitions ##
 Sometimes flashing the stick will mess up the second partition on the robot's stick. After running the flasher, open GParted (or another partition editor) and unmount the partitions of the USB stick. You may have an error relating to the second partition, Opennao-data. Reformat this partition to ext3. There should be two ext3 partitions with no errors when this process is done.
@@ -23,9 +28,11 @@ Place the USB key in the robot's head. GOLD PRONGS ON THE STICK GO UP.
 
 Nao V3: Turn the robot on as usual.
 
-Nao V4: Hold the chest button down for 5 seconds (it will turn blue) rather than the usual one push to turn the robot on. This signals that it should update. The update will occur during the boot. See [here](http://www.aldebaran-robotics.com/documentation/nao/led_messages.html#nao-manual-ears-on-upgrade) for an explanation of the ear lights. *This takes forever.*
+Nao V4: Hold the chest button down for 5 seconds (it will turn blue) rather than the usual one push to turn the robot on. This signals that it should update. The update will occur during the boot. See [here](http://www.aldebaran-robotics.com/documentation/nao/led_messages.html#nao-manual-ears-on-upgrade) for an explanation of the ear lights.
 
 Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.  
+
+Nao V4: You can take the USB stick out after the robot has booted and says that the update was completed successfully. 
 
 ## 4. Run copy-files
 
