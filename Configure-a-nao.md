@@ -12,17 +12,14 @@ Nao V4: DO NOT select "Factory reset." Not necessary and just takes a lot longer
 
 Click "Write" to run the flasher.
 
-## Nao V3 ONLY: 2. Fix Partitions ##
-Sometimes flashing the stick will mess up the second partition on the robot's stick. After running the flasher, open GParted (or another partition editor) and unmount the partitions of the USB stick. You may have an error relating to the second partition, Opennao-data. Reformat this partition to ext3. There should be two ext3 partitions with no errors when this process is done.
-
 Note: The USB key won't mount if you've flashed a Nao v4 image to it. It will look empty... this is ok.
 
-## 3. Download Files 
+## 2. Download Files 
 Use nbites/util/scripts/download-files.sh to download the audio files, libraries, and autoload.ini files needed for the Nao. It will place the libraries in nbites/lib/, the audio files in util/audio/, and the autoload files in util/config.
 
 Note: You can skip downloading if you have already downloaded the files.
 
-## 4. Boot Robot WITH USB KEY
+## 3. Boot Robot WITH USB KEY
 
 Place the USB key in the robot's head. GOLD PRONGS ON THE STICK GO UP. 
 
