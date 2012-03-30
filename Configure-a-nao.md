@@ -35,7 +35,7 @@ Nao V4: You can take the USB stick out after the robot has booted and says that 
 
 Cd into the nbites/util/scripts directory and run: 
 
-`$> ./copy-files <robot IP> <username>`
+`$> ./copy-files.sh <robot IP> <username>`
 
 This script will copy a bunch of important files into the home folder on the robot. Remember that the robot has just been flashed so its IP is nao.local (if it is plugged into ethernet). The username and password are the default at this point. 
 
