@@ -43,7 +43,9 @@ This script will copy a bunch of important files into the home folder on the rob
 
 SSH into the robot. Run `su` to become root (check the docs or ask about the password) and then run:
 
-`$> ./setup-robot.sh <new hostname>`  
+`$> ./setup-robot.sh <new hostname> <new-or-old>`  
+
+(The second argument is new for V4 Naos and old for V3 Naos.)
 
 This will move all of the files to their correct places, set up nbites system config, set the hostname, and give you a chance to set the password for the nao user. Please use the usual. It will tell you that you're providing a BAD PASSWORD, but this is ok. Ignore it.
 
