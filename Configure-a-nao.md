@@ -14,12 +14,8 @@ Click "Write" to run the flasher.
 
 Note: The USB key won't mount if you've flashed a Nao v4 image to it. It will look empty... this is ok.
 
-## 2. Download Files 
-Use nbites/util/scripts/download-files.sh to download the audio files, libraries, and autoload.ini files needed for the Nao. It will place the libraries in nbites/lib/, the audio files in util/audio/, and the autoload files in util/config.
 
-Note: You can skip downloading if you have already downloaded the files.
-
-## 3. Boot Robot WITH USB KEY
+## 2. Boot Robot WITH USB KEY
 
 Place the USB key in the robot's head. GOLD PRONGS ON THE STICK GO UP. 
 
@@ -30,6 +26,11 @@ Nao V4: Hold the chest button down for 5 seconds (it will turn blue) rather than
 Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.  
 
 Nao V4: You can take the USB stick out after the robot has booted and says that the update was completed successfully. 
+
+## 3. Download Files 
+Use nbites/util/scripts/download-files.sh to download the audio files, libraries, and autoload.ini files needed for the Nao. It will place the libraries in nbites/lib/, the audio files in util/audio/, and the autoload files in util/config.
+
+Note: You can skip downloading if you have already downloaded the files.
 
 ## 4. Run copy-files
 
