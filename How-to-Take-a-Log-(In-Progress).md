@@ -42,6 +42,3 @@ As soon as the robot enters the playing state, it will begin taking a log. Turn 
 
 ### 9. Stop the robot
 `nao stop` will stop the log. Any time the robot is sitting idle, remember to turn its stiffness's (?) off by hitting the chest button twice quickly.
-
-### 10. Download the log file off the robot (?)
-To transfer the log file to your computer, open a new terminal and run `scp -r nao@<robot IP>:naoqi/log <your logs folder>`. `scp` stands for secure copy, and the `-r` is the recursive option, meaning it will copy all files and folders included in the source folder. 
