@@ -4,6 +4,8 @@ Calling the strategize() method sets the process in motion and, after some heuri
 
 This system should probably be moved to C++ for speed. 
 
-There is a perl script contained in noggin/util/ called mapPB.pl similar to mapFSA.pl script. You can run it by 
-    $ perl mapPB.pl <path/to/Strategies.py>
+There is a perl script contained in noggin/util/ called mapPB.pl similar to mapFSA.pl script. You can run it by:
+
+`$ perl mapPB.pl <path/to/Strategies.py>`
+
 You can run it on Strategies, Formations, or Roles. However, most useful is probably Strategies. This script can be nice to visualize the different connections.
