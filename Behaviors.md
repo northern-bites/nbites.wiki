@@ -26,7 +26,7 @@ No, this will not be a review of PEMDAS. This section will explain what actually
     - [time.time()](http://docs.python.org/library/time.html#time.time) = updates the current time
     - [sonar.updateSensors()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/typeDefs/Sonar.py#L16) = updates the sonar sensors
     - [updateComm()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Brain.py#L259) = updates any new information from comm
-    - [update()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Brain.py#L274) = updates visual/localization information for ball, posts, self (should rename this)
+    - [updateObjects()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Brain.py#L274) = updates visual/localization information for ball, posts, self (should rename this)
     - [leds.processLeds()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/Leds.py#L91) = sends color update to LEDs (should move this toward the end)
     - [gameController.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/GameController.py#L50) = runs the python interface for the gameController (FSA)
     - [fallController.run()](https://github.com/northern-bites/nbites/blob/master/src/man/noggin/FallController.py#L26) = runs the submodule to ensure we fall safely and get back up (FSA)
