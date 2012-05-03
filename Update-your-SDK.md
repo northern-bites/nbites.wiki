@@ -7,14 +7,14 @@ Extract this file and move it to nbites/lib. In other words, run, in the directo
 
 Then move the file using
 
-`$> mv [extracted file] [path-to-nbites]/nbites/lib/nao-1.10.52`  
+`$> mv [extracted file] [path-to-nbites]/nbites/lib`  
 if your version is 1.10.52.
 
 Then edit your nbites.bash (in /util/scripts) so that the line  
 
 ` export AL_DIR=[some_path]/nbites/lib/naoqi-sdk-1.10.52-linux`  
 
-contains the right version number (1.10.XX is the version number).
+contains the right version number (X.XX.XX is the version number).
 
 ###If you have the old-school setup:
 Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/1.10.52/naoqi-sdk-1.10.52-linux-nbites.tar.gz/).
