@@ -51,6 +51,7 @@ h2. And what makes it tick (well, besides the CPU clock :) )
 * [[Python Wrapping]]
 * [[Sensor monitoring]]
 * [[QTool]]
+* [[Overseer]]
 * [[Threads]]
 
 h2. Useful References
