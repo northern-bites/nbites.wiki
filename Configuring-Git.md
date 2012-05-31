@@ -16,7 +16,11 @@ Our main repository is called nbites. You should create your own fork of this re
 Go to the [project link](https://github.com/northern-bites/nbites) and click 'Fork.' You'll wind up with a project in your repositories list that is connected to the main repository under the northern-bites account. You may also want to 'follow' the northern-bites account and the accounts of other members of the team.
 
 ## 5. Download the code. ##
-Run, with your_username being your GitHub username:
+Navigate to where you want our code to live on your machine. We recommend your home directory. Open a terminal and use the command:
+
+`$> cd ~`
+
+Then run the following, with your_username being your GitHub username:
 
 `$> git clone git@github.com:your_username/nbites.git`
 
