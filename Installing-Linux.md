@@ -1,5 +1,8 @@
 If you would like to install Ubuntu, see [this page](https://help.ubuntu.com/community/Installation). You will most likely need an installation LiveCD, from which you can install the operating system. If it's going to be the only OS on your computer, the process is fairly straightforward. However, most team members are loath to part with OSX or Windows, and thus run [VirtualBox](https://github.com/northern-bites/nbites/wiki/VirtualBox-Setup) or dual-boot. 
 
+### BEWARE OF 64-BIT###
+It is possible to get out system up and running with a 64-bit distribution of Linux, but it is not recommended. You'll have to manually find 32-bit libraries and stuff, which is really just a big pain in the butt. You can run a 32-bit operating system on any hardware so trust us, as long as the robots we use are 32-bit, you should use a 32-bit system as well.
+
 ## OSX + Ubuntu ##
 If you're going to dual-boot a Mac, see [this page](https://help.ubuntu.com/community/MactelSupportTeam/AppleIntelInstallation#Dual-Boot: Mac OSX and Ubuntu), which describes one way to dual-boot OSX and Ubuntu. This method will definitely work for a Snow Leopard/Maverick Meerkat dual boot. A few tips, mostly reiterating things that are already in the linked instructions :
 
