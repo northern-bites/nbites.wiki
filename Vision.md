@@ -9,6 +9,8 @@ The Northern Bites vision system consists of a variety of steps.  The individual
 7.  Scan down vertically from the convex hull to find [[The Ball]], [[Field Crosses]], and [[Robots]] (and [[Other Vision Stuff]]) - note: plan to switch to horizontal scan  
 8.  Perform [[Object Recognition]]   
 9.  Determine localization information for each object (distance, bearing, etc.)  
+     Distance - The distance in cm to the vision object
+     Bearing  - The relative angle in radians to the vision object. (NEED TO KNOW SIGN)
 
 ## Limitations and ideas for improvement
 1  Instead of slow vertical scans, scan the field horizontally.  We can also take advantage of the fact that items nearer to us are larger (and therefore our scan resolution can be coarser).  
