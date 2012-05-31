@@ -1,4 +1,4 @@
-[Git](http://git-scm.com/about) is an extremely useful tool for keeping track of changes to code over time, especially when you have many people working on one code base. In order to get the Northern Bites' code, you first need to get git. See [this page](http://help.github.com/linux-set-up-git/) for info about setting up. NBites-specific instructions follow.
+[Git](http://git-scm.com/about) is a version-control and software-management system. It is an extremely useful tool for keeping track of changes to code over time, especially when you have many people working on one code base. In order to get the Northern Bites' code, you first need to get git. See [this page](http://help.github.com/linux-set-up-git/) for info about setting up. NBites-specific instructions follow.
 
 ## 1. Make sure git is installed. ##
 
