@@ -16,7 +16,7 @@ If you're going to dual-boot a Mac, see [this page](https://help.ubuntu.com/comm
 * You may not need to fix the partition tables like it says in the last step. 
 
 ## Windows + Ubuntu ##
-If you're going to dual-boot with Windows, check [this](https://help.ubuntu.com/community/WindowsDualBoot) out. Add some tips and tricks here if you actually do this. 
+If you're going to dual-boot with Windows, check [this](https://help.ubuntu.com/community/WindowsDualBoot) out. The instructions are good and straight forward. You can also ensure that you're PC will support Ubuntu with a little googling. If you can't find anything, you can feel free to try it anyway. It might just work out.
 
 ## Ubuntu Tips ##
 If this is your first experience with Ubuntu, explore a little! There are some fun tools out there. Try gnome-do:
