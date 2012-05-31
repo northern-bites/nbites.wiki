@@ -34,16 +34,7 @@ This adds the main Northern Bites master as a remote that you can pull from. You
 
 `git@github.com:northern-bites/nbites.git`
 
-## 7. Initialize submodules. (Optional) ##
-To use the 'remote' application in our source, you also need to initialize the git submodules. To do this, run the following commands:
-
-`$> cd nbites/ #cd to the root of the nbites repository` 
-`$> git submodule init`  
-`$> git submodule update`  
-
-This will download the other sources needed for compilation.
-
-## 8. Set your user options. ##
+## 7. Set your user options. ##
 Set your name:
 
 `$> git config --global user.name "Robot C. Ball"`
@@ -55,6 +46,15 @@ Set your email:
 Git will attach your information to your commits, so be sure your set this info, or you will confuse people as to who it doing what work.
 
 If you are working on someone else's user name, or on a shared account, you will not want to set these globally. If you leave off the '--global' option, you can sent these values for each individual git repository, thus enabling multiple people to maintain separate repositories on the same computer. Keep in mind that we would like to maintain accountability for all code changes, less for blaming people when something goes wrong than for being able to find out who to talk to about a problem.
+
+## 8. Initialize submodules. (Optional) ##
+To use the 'remote' application in our source, you also need to initialize the git submodules. To do this, run the following commands:
+
+`$> cd nbites/ #cd to the root of the nbites repository` 
+`$> git submodule init`  
+`$> git submodule update`  
+
+This will download the other sources needed for compilation.
 
 ## 9. Make aliases. (Optional) 
 
