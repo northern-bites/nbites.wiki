@@ -1,5 +1,35 @@
 h1. Learning Git
 
+h2. Basic Understanding
+
+p. Git is a distributed revision control and software-management package. So that's a lot of words. Git is basically a piece of software that allows you to manage changes to code, papers, or other documents. We use Git to manage our code, but there are also people that use Git to write papers more efficiently among other things. What Git allows you to do is make a bunch of changes to some code to experiment with it, and then "commit" those changes if it works, or revert back to the previous working version if it didn't. It's like going back in time. But the great things is that you don't have to manually dig through and change everything back to the way it was from your memory. We let Git remember for us because we are programmers and programmers are lazy. A cool thing about Git is that once you commit some changes, you can decide afterwards that they don't work after all and revert back to before you made those changes too. And it's uber fast. We have around 120,000 lines of code as of Summer 2012 and Git takes no more than a few seconds to run its commands.
+
+p. So we've covered most of the terms in that first sentence. Software-management package: Git is just a piece of software for managing code and documents; revision control: Git lets you apply and cut out your changes at will; but what about distributed. What does that mean? Git is only one of many version-control systems. The Northern-Bites used to use a very popular system called Subversion or SVN for short. It is similar to Git in a lot of ways, but lacks many of Git's most powerful features. First off SVN is centralized rather than distributed. This means that the "repository" (everything that SVN is told to keep track of) is centralized somewhere on a server. For users to access the code and make changes, the user has to connect to the server and check out the most recent version then connect again when they are done. With a distributed system, every user has a copy of the full repository and even has the option of keeping copies of what other users are changing. This allows for a much more flexible development environment. In addition to this, Git provides better "branching" capabilities. With one branch, a developer can be working on one part of the code, say Vision, while simultaneously working on Motion in another branch. This is especially useful when development areas overlap and you want to keep your changes for each area separate. Git has fantastic merging algorithms to handle conflicting changes so there's no need to worry about that.
+
+h2. Key Terms
+
+h4. Repository
+
+A repository is where all of the code is located and kept. This is also the base directory. Our repository is called <code>nbites</code>. A repository can be "local" (on your own machine) or "remote" (on a server like Github).
+
+h4. Commit
+
+A commit is a group of changes (typically with a message) that serve a common function. For example, I might add debug print lines to a file and commit that with a message <pre><code>adds debug prints</code></pre> And I may add another commit that adds a new function, and another that adds comments to a file. It is generally a good thing to commit a small number of things often, rather than large number of things infrequently.
+
+h4. Branch
+
+A branch is a collection of commits usually with a common purpose. For example, I might create a branch called <code>betterBall</code> and commit a bunch of little things with the greater purpose of seeing the ball better.
+
+h4. Staged vs Unstaged vs Untracked
+
+Changes that you make in Git can be either untracked, unstaged, or staged.
+
+h4. Checkout
+
+"To checkout" is an action that can mean a couple different things in Git.
+
+h2. External Resources
+
 p. This page has some links to guides that will help you learn how to use git.
 
 * The "Git Reference":http://gitref.org/ page is a good, basic look at git. The sidebar reference is great if you need to double check something.
