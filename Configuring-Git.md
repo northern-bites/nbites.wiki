@@ -2,7 +2,7 @@
 
 ## 1. Make sure git is installed. ##
 
-See [[Linux Setup]]. 
+`$> sudo apt-get install git-core git-gui git-doc`
 
 ## 2. Create a GitHub account. 
 
@@ -85,4 +85,3 @@ In other words, run
 and paste the above lines into the file. 
 
 You should now be good to go! Using git is a learning process, so see our [[Learning Git]] for help. 
-
