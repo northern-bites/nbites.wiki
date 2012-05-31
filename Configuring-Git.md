@@ -25,17 +25,19 @@ Then run the following, with your_username being your GitHub username:
 `$> git clone git@github.com:your_username/nbites.git`
 
 ## 6. Add an nbites remote. ##
-Run the following commands in your nbites folder:  
+Now `cd` into `nbites` and run the following commands:  
 
-`$> git remote add nbites git@github.com:northern-bites/nbites.git`  
+`$> git remote add nbites git://github.com/northern-bites/nbites.git`  
 `$> git remote update`  
 
-This adds the main Northern Bites master as a remote that you can pull from. You won't have push access to this remote, though.
+This adds the main Northern Bites master as a remote that you can pull from. You won't have push access to this remote, though. If you're a member of the team who needs push access and are on the push list on github, use this url instead of the one above:
+
+`git@github.com:northern-bites/nbites.git`
 
 ## 7. Initialize submodules. (Optional) ##
 To use the 'remote' application in our source, you also need to initialize the git submodules. To do this, run the following commands:
 
-`$> cd nbites/ #cd to the root of the nbites repository`  
+`$> cd nbites/ #cd to the root of the nbites repository` 
 `$> git submodule init`  
 `$> git submodule update`  
 
