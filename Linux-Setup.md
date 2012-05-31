@@ -2,9 +2,7 @@ If you need to install Ubuntu first, start with [[Installing Linux]] to see how 
 
 # For Minimal Work #
 
-Install Git (and gitk, a useful GUI). You'll need to configure it, too.
-
-Follow steps 1-5 in [[Configuring Git]]. The script will take care of the rest.
+Install Git (and gitk, a useful GUI). You'll need to configure it, too: [[Configuring Git]].
 
 CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (ex. 1.12.3)
 
