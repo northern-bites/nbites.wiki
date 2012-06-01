@@ -54,7 +54,7 @@ $> git merge [northern-bites]/master</code></pre>
 Where [northern-bites] is the name of the northern-bites/nbites repository. If you followed the instructions in [[Configuring Git]], it should be <code>northern-bites</code>. If you don't know what it is, you can run this command: <code>$> git remote show</code> and that will give you a list of all the remotes that you are tracking just find the appropriate one (origin is your personal remote by the way).
 
 p. Now that you're all merged there you need to create a new branch to work on your new kick. So run the command
-<pre><code>$> git checkout -b newKick</pre></code>
+<pre><code>$> git checkout -b newKick</code></pre>
 which will create a new branch called <code>newKick</code> and check it out for you all in one step. Since you were in your master before, it will use your master as a base for the new branch.
 
 p. Now you can change things all you want. There are many parts to a kick so perhaps you will commit each part of the kick (the windup, the kick, the follow-through, ...). So lets say you have the windup tested and ready to commit. The files are probably unstaged, so you run
