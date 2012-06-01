@@ -39,7 +39,7 @@ Also make sure you kill stiffnesses by tapping the chest button twice.
 
 ### 7. Connect to robot in QTool
 cd into `nbites/src/qtool` and `make run -j` 
-Click on the Data Sources tab, and click on the robot you want to stream from. Then click on Log Viewer to verify it is working. Then go back to Data Sources and click on `Rec` on the top bar. It will open a window that shows your `data/logs` folder. Click on `Create Folder`, name it, then click `Open`. The QTool will then be recording.
+Click on the Data Loader tab, and click on the robot you want to stream from. Then click on Log Viewer to verify it is working. Then go back to Data Loader and click on `Rec` on the top bar. It will open a window that shows your `data/logs` folder. Click on `Create Folder`, name it, then click `Open`. The QTool will then be recording.
 
 ### 8. Take Pictures
 Aim the camera around to capture what you want. After you are done, click on the `Stop` button that replaced `Rec`. 
