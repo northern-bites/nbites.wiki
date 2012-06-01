@@ -1,7 +1,5 @@
 h1. Learning Git
 
-h2. Background
-
 p. Git is a distributed revision control and software-management package. So that's a lot of words. Git is basically a piece of software that allows you to manage changes to code, papers, or other documents. We use Git to manage our code, but there are also people that use Git to write papers more efficiently among other things. What Git allows you to do is make a bunch of changes to some code to experiment with it, and then "commit" those changes if it works, or revert back to the previous working version if it didn't. It's like going back in time. But the great things is that you don't have to manually dig through and change everything back to the way it was from your memory. We let Git remember for us because we are programmers and programmers are lazy. A cool thing about Git is that once you commit some changes, you can decide afterwards that they don't work after all and revert back to before you made those changes too. And it's uber fast. We have around 120,000 lines of code as of Summer 2012 and Git takes no more than a few seconds to run its commands.
 
 p. So we've covered most of the terms in that first sentence. Software-management package: Git is just a piece of software for managing code and documents; revision control: Git lets you apply and cut out your changes at will; but what about distributed. What does that mean? Git is only one of many version-control systems. The Northern-Bites used to use a very popular system called Subversion or SVN for short. It is similar to Git in a lot of ways, but lacks many of Git's most powerful features. First off SVN is centralized rather than distributed. This means that the "repository" (everything that SVN is told to keep track of) is centralized somewhere on a server. For users to access the code and make changes, the user has to connect to the server and check out the most recent version then connect again when they are done. With a distributed system, every user has a copy of the full repository and even has the option of keeping copies of what other users are changing. This allows for a much more flexible development environment. In addition to this, Git provides better "branching" capabilities. With one branch, a developer can be working on one part of the code, say Vision, while simultaneously working on Motion in another branch. This is especially useful when development areas overlap and you want to keep your changes for each area separate. Git has fantastic merging algorithms to handle conflicting changes so there's no need to worry about that.
@@ -48,7 +46,14 @@ h2. Learn by Example
 
 p. Now we are going to learn the every day commands through an example. There are plenty of places you can find a list of the commands and their uses, but hopefully this example will provide a different insight.
 
-p. So let's suppose we are working on a new kick for our robots. The first thing we want to do is make sure we have the latest master.
+p. So let's suppose we want to work on a new kick for our robots. The first thing we want to do is make sure we have the latest master. To do this we must update our remotes (of which the northern-bites/nbites repository is one if you followed the instructions in [[Configuring Git]]) by running the command
+<pre><code>$> git remote update</code></pre>
+This will update all of the branches on all of your remotes. Next you need to merge your master with The Master. To do this, you run
+<pre><code>$> git checkout master
+$> git merge [northern-bites]/master
+</code></pre
+Where [northern-bites] is the name of the northern-bites/nbites repository. If you followed the instructions in [[Configuring Git]], it should be <code>northern-bites</code>.
+
 
 h2. External Resources
 
