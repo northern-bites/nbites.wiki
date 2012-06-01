@@ -1,5 +1,7 @@
+## If you are having trouble streaming from a robot, make sure `USE_MEMORY` is `ON`, run `make clean` in `nbites/src/qtool` and do a hard restart of the robot. If all else fails, also try restarting your computer.
+
 ### 1. Turn the robot on
-Make sure it is connected to the internet by doing `ping <robot name>.local` (.campus if your computer is on wi-fi)
+Make sure it is connected to the internet by doing `ping <robot name>.local` (without the .local if both the robot and your computer are on Robotics)
 
 ### 2. Compile your code
 cd into `nbites/src/man` and type `make atom`. 
@@ -7,7 +9,7 @@ Most of the fields are correct already, but some need to be changed. Specificall
 
 @PYTHON_PLAYER@: `pBrunswick`
 
-@REMOTE_ADDRESS@: \<robot name\>.local (/.campus) (e.g. mal.local)
+@REMOTE_ADDRESS@: \<robot name\>.local (e.g. mal.local)
 
 @ROBOT_NAME@: \<robot name\>
 
@@ -19,26 +21,31 @@ USE_MEMORY: `ON`
 
 
 ### 3. Install on to the robot
-Run `make install -j4` replacing 4 with the number of threads you want to have it create.
+Run `make install`. Usually you will want to add `-j` to make it go faster (or `-j<number of threads>).
 This will take a while the first time you run it, but subsequent installs will be faster.
 If you are experiencing problems, try running `make clean` to delete the saved settings.
 
-### 4. Open the QTool to allow it to stream the log
-cd into `nbites/src/qtool` and run `make run -j4`
-
-### 5. SSH into the robot
+### 4. SSH into the robot
 Open a secure shell on the robot by running `ssh nao@<robot address>` (e.g. `ssh nao@mal.local`).
 
-### 6. Restart the robot to run the code
+### 5. Restart the robot to run the code
 In the shell, run `nao restart && naolog` (`naolog` will have the robot print output from behavior)
 Once it has stopped printing, you know it is done restarting.
 
-### 7. Switch the robot into playing state
+### 6. Switch the robot into playing state
 The robot needs to switch states from initial → ready → set → playing, so press the chest button three times.
 It should say "Chase normal" when it is in the correct state.
+Also make sure you kill stiffnesses by tapping the chest button twice. 
 
-### 8. Take pictures
-As soon as the robot enters the playing state, it will begin taking a log. Turn its head around to capture the desired area. Keep in mind the camera we are using (as of now) is the one on its chin. You should be able to see the log being streamed in the QTool.
+### 7. Connect to robot in QTool
+cd into `nbites/src/qtool` and `make run -j` 
+Click on the Data Sources tab, and click on the robot you want to stream from. Then click on Log Viewer to verify it is working. Then go back to Data Sources and click on `Rec` on the top bar. It will open a window that shows your `data/logs` folder. Click on `Create Folder`, name it, then click `Open`. The QTool will then be recording.
 
-### 9. Stop the robot
-`nao stop` will stop the log. Any time the robot is sitting idle, remember to turn its stiffness's (?) off by hitting the chest button twice quickly.
+### 8. Take Pictures
+Aim the camera around to capture what you want. After you are done, click on the `Stop` button that replaced `Rec`. 
+
+### 9. Upload to our server
+If you want to make the log available to the team, copy it to our server by running `scp -r <path to folder>/<folder name> <Bowdoin username>@robocup:/mnt/research/robocup/logs/` (for example, `scp -r ~/nbites/data/logs/sample-log nterman@robocup:/mnt/research/robocup/logs`)
+It will prompt you for your Bowdoin password.
+
+### 10. Done!
