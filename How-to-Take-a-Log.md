@@ -7,7 +7,7 @@ Make sure it is connected to the internet by doing `ping <robot name>.local` (wi
 cd into `nbites/src/man` and type `make atom`. 
 Most of the fields are correct already, but some need to be changed. Specifically, 
 
-@PYTHON_PLAYER@: `pBrunswick` or 'pSnapshot' or whichever behavior behavior you want
+@PYTHON_PLAYER@: `pBrunswick` or `pSnapshot` or whichever behavior behavior you want
 
 @REMOTE_ADDRESS@: \<robot name\>.local (e.g. mal.local)
 
