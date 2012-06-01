@@ -35,7 +35,7 @@ p. IMPORTANT: Follow the same safety guidelines for turning off the robot. Stopp
 
 h2. Installing our Code on the Nao
 
-p. This section assumes that you have all of the needed software already on your machine. If you don't, check out the [[Installing Software]] and [[Getting our Code]] pages.
+p. This section assumes that you have all of the needed software already on your machine. If you don't, check out the [[Linux Setup]] page.
 
 p. Once you're all set up, open a terminal and cd into the nbites/src/man/ directory. Run the following commands:
 
