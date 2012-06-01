@@ -12,7 +12,7 @@ This script sets up a Linux machine with all necessary software and files. Make 
 
 # Otherwise #
 
-a.k.a a more detailed walkthrough
+A more detailed walkthrough... (may be severely out of date, we recommend the set-up script).
 
 ## 1. Install Necessary Packages ##
 
