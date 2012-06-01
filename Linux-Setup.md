@@ -117,8 +117,3 @@ Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-li
 or whatever the path is to your nbites folder.
 
 **Note:** If you're using 64 bit Linux, you also need the [64-bit cross tool chain](https://robocup.bowdoin.edu/files/software/nao/cross_compiler_stuff/linux-x64-crosstoolchain.tar.gz).
-
-
-## 4. Setup Git and Get the Source##
-
-Move on to [[Configuring Git]] so you can get our source code and start working! 
