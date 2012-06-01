@@ -32,6 +32,24 @@ h4. Checkout
 
 "To checkout" is an action that can mean a couple different things in Git. The first and most common is to checkout a branch. This allows you to move from branch to branch as you please. Note you can only change branches if you have no outstanding changes, so you either have to commit the changes or use the <code>stash</code> command to store them away and then the <code>stash pop</code> command to bring them back. The other meaning of "checkout" relates to unstaged changes; You can checkout unstaged changes to revert back to the state they were in before you changed them.
 
+h4. Master
+
+In the Northern Bites world this can be a fairly ambiguous word. Every repository, remote or local, has a <code>master</code> branch. This, for our team, is the branch used for the most stable software. In your local repository's master branch (referred to as "your master"), you should try to keep as up to date with the Northern-Bites master (referred to as "the master"), which is in the remote repository on Github, as possible. Your master should be where you keep the code that you think is ready for The Master. The master on your personal remote repository on Github (also referred to as "your master") should stay in line with your local master. Generally, we like to keep the remote repository and the local repository more or less the same.
+
+h2. Structure of Repositories
+
+p. In our system, we have a remote nbites repository under the northern-bites user on Github. This is the repository that you forked to your own user. This means that you now have an independent copy of this repository, so it's your job to keep it up to date. In fact, everyone on the team has a similar copy. Then you cloned that repository to your local machine creating a local copy of your own remote copy of the northern-bites nbites repository. Following this?
+
+p. It is this local repository that you will create your branches on and commit and change things. You can even copy those local branches to your remote repository if you want (in fact we recommend it).
+
+p. Once you have a branch that you think is ready, you need to "merge" it in with the latest changes in the northern-bites nbites repository and then put these merged changes in your remote repository so that a veteran of the team can officially put them into The Master. So many things to do... have no fear, an example is here!
+
+h2. Learn by Example
+
+p. Now we are going to learn the every day commands through an example. There are plenty of places you can find a list of the commands and their uses, but hopefully this example will provide a different insight.
+
+p. So let's suppose we are working on a new kick for our robots. The first thing we want to do is make sure we have the latest master.
+
 h2. External Resources
 
 p. This page has some links to guides that will help you learn how to use git.
