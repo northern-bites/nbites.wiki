@@ -21,7 +21,7 @@ USE_MEMORY: `ON`
 
 
 ### 3. Install on to the robot
-Run `make install`. Usually you will want to add `-j` to make it go faster (or `-j<number of threads>).
+Run `make install`. Usually you will want to add `-j` to make it go faster (or `-j<number of threads>`).
 This will take a while the first time you run it, but subsequent installs will be faster.
 If you are experiencing problems, try running `make clean` to delete the saved settings.
 
