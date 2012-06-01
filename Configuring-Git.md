@@ -27,7 +27,7 @@ Then run the following, with your_username being your GitHub username:
 ## 6. Add an nbites remote. ##
 Now `cd` into `nbites` and run the following commands:  
 
-`$> git remote add nbites git://github.com/northern-bites/nbites.git`  
+`$> git remote add northern-bites git://github.com/northern-bites/nbites.git`  
 `$> git remote update`  
 
 This adds the main Northern Bites master as a remote that you can pull from. You won't have push access to this remote, though. If you're a member of the team who needs push access and are on the push list on github, use this url instead of the one above:
