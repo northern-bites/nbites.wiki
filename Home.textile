@@ -61,4 +61,5 @@ h2. Useful References
 * [[Time Profiling]]
 * [[Ground Truth with Kinect]]
 * [[Field Constants]]
+* [[Video Footage]]
 * [[FAQ]] (Everything you ever wanted to know)
