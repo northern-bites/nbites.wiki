@@ -1,12 +1,16 @@
 If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out [[VirtualBox Setup]] to get Ubuntu running under your current OS. Make sure you have at least version 10.10 (Maverick Meerkat).
 
-__NOTE__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. (It is possible to run our code on a 64-bit machine... Good luck with that.)
+__NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. (It is possible to run our code on a 64-bit machine... Good luck with that.)
 
 # For Minimal Work #
 
-Install Git (and gitk, a useful GUI). You'll need to configure it, too: [[Configuring Git]].
+Install Git (and gitk, a useful GUI):
 
-CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (ex. 1.12.3)
+`$> sudo apt-get install git-core gitk`
+
+You'll need to configure it, too: [[Configuring Git]].
+
+Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (ex. 1.12.3)
 
 `$> ./linux_setup.sh [naoqi version]`
 
@@ -14,7 +18,7 @@ This script sets up a Linux machine with all necessary software and files. Make 
 
 # Otherwise #
 
-A more detailed walkthrough... (may be severely out of date, we recommend the set-up script).
+A more detailed walkthrough... (no guarantees; we recommend the set-up script).
 
 ## 1. Install Necessary Packages ##
 
@@ -26,7 +30,7 @@ A more detailed walkthrough... (may be severely out of date, we recommend the se
 
 `$> sudo apt-get install cmake`
 
-* Install curl.
+* Install curl. (?)
 
 `$> sudo apt-get install curl`  
 
@@ -38,7 +42,7 @@ A more detailed walkthrough... (may be severely out of date, we recommend the se
 
 `$> sudo apt-get install git-core gitk`
 
-* Install Sun Java. 
+* Optional: Install Sun Java. We no longer use our Java TOOL, but it is still around in our code base.
 
 `$> sudo add-apt-repository ppa:sun-java-community-team/sun-java6`  
 `$> sudo apt-get update`  
@@ -47,7 +51,7 @@ A more detailed walkthrough... (may be severely out of date, we recommend the se
 
 Tab through the agreement and accept.
 
-* Install python2.6-dev (you already get the non-dev one from build-essential)
+* Install python2.6-dev (?)
 
 `$> sudo apt-get install python2.6-dev`  
 
@@ -63,11 +67,11 @@ Tab through the agreement and accept.
 
 `$> sudo apt-get install zlib1g-dev`  
 
-* Install ant so that you can build the tool.  
+* Optional: Install ant so that you can build the tool. (The old TOOL)
 
 `$> sudo apt-get install ant`  
 
-**Optional:** Install ccache
+* Install ccache
 
 `$> sudo apt-get install ccache`
 
@@ -79,37 +83,34 @@ and replace all `apt-get`s above with `aptitude`
 
 ## 2. Setup Your .bashrc ##
 
-Add the following lines to ~/.bashrc:
+Add the following line to ~/.bashrc:
  
-`export AL_DIR=/usr/local/nao`  
-`export NBITES_DIR=/home/[your_username]/nbites`  
-`export LD_LIBRARY_PATH=/home/[your_username]/nbites/ext/lib:$LD_LIBRARY_PATH`  
-`export PATH=/home/[your_username]/nbites/ext/bin:$PATH`  
-
-Assuming that your nbites folder is located in your user directory. Change the path if it is located somewhere else. 
+`source /home/ecat/nbites/lib/nbites.bash`
 
 In other words, run
 
 `$> pico ~/.bashrc`
 
-Then paste the lines above into the file. You can add a comment, prefaced with a `#`, to remind yourself that those lines are for RoboCup. 
+Then paste the lines above into the file. You can add a comment, prefaced with a `#`, to remind yourself that those lines are for RoboCup.
+
+Then, create a file in nbites/lib called "nbites.bash" which should contain the following lines:
+
+`export NBITES_DIR=<path-to-nbites-dir>`  
+`export AL_DIR=<path-to-naoqi-sdk>`  
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-nbites-dir>/ext/lib`  
+`export PATH=$nbites_dir/ext/bin:$PATH`  
 
 ## 3. Install NaoQi ##
 
-Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/1.10.44/).
+Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/).
 
-Extract this file and move it to a suitable place, usually /usr/local/nao-[version]. This location may change based on personal preference. In other words, run, in the directory where you downloaded the file
+Extract this file and move it to a suitable place, usually nbites/lib/naoqi-sdk-[version]-linux. This location may change based on personal preference. In other words, run, in the directory where you downloaded the file
 
 `$> tar -xvzf [filename].tar.gz`
 
 Then move the file using
 
-`$> sudo mv [extracted file] /usr/local/nao-1.10.44`  
-if your version is 1.10.44.
-
-Finally, create a symlink for the directory. This connects it to the AL_DIR variable you set in .bashrc.
-
-`$> sudo ln -s /usr/local/nao-1.10.44/ /usr/local/nao`  
+`$> mv [extracted file] <path-to-nbites-dir>/lib/naoqi-sdk-[version]-linux`  
 
 Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-linux.tar.gz) and place it in your nbites folder. So find the .tar.gz file you just downloaded and run:
 
@@ -117,5 +118,3 @@ Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-li
 `$> mv ext ~/nbites/ext`  
 
 or whatever the path is to your nbites folder.
-
-**Note:** If you're using 64 bit Linux, you also need the [64-bit cross tool chain](https://robocup.bowdoin.edu/files/software/nao/cross_compiler_stuff/linux-x64-crosstoolchain.tar.gz).
