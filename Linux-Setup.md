@@ -91,9 +91,9 @@ In other words, run
 
 `$> pico ~/.bashrc`
 
-Then paste the lines above into the file. You can add a comment, prefaced with a `#`, to remind yourself that those lines are for RoboCup.
+Then paste the line above into the file. You can add a comment, prefaced with a `#`, to remind yourself that that line is for RoboCup. It creates a link to the file we're about to create...
 
-Then, create a file in nbites/lib called "nbites.bash" which should contain the following lines:
+So create a file in nbites/lib called "nbites.bash" which should contain the following lines:
 
 `export NBITES_DIR=<path-to-nbites-dir>`  
 `export AL_DIR=<path-to-naoqi-sdk>`  
