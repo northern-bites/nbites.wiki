@@ -27,3 +27,7 @@ Other useful commands include
 ### The Data Manager
 
 Right now the DataManager is a glorified interface to a man::memory::Memory object. That Memory object is populated with online or offline data from a data source selected in the DataLoader tab. 
+
+### Window sizing
+
+The QTool saves whatever window configuration you have (screen position, width and height) on close to the file src/qtool/.geometry and restores that information on its next open. If your screen resolution is smaller than the QTool's size and you can't reach the window corner to resize it, you can manually change window settings in this file (they are in the order corner X position, corner Y position, window width, window height).
