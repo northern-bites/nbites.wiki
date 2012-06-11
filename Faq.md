@@ -22,6 +22,12 @@
 
 ***
 
+**Q:** I made a new class and now everything is broken!
+
+**A:** Was it a c++ class? Make sure you added it to the correct cmake file. Ask a veteran to help you out if you don't know what a cmake file is.
+
+***
+
 **Q:** My terminal keeps saying "git command not found!"
 
 **A:** You probably don't have git in your bash $PATH. Check your ~/.bash_profile (or equivalent) and make sure it adds the /usr/local/git directory (for macs).
