@@ -61,8 +61,8 @@ h2. Useful References
 * [[Configure a Nao]]
 * [[Update your SDK]]
 * [[Time Profiling]]
+* [[Using Monitor for Camera Parameters]]
 * [[Ground Truth with Kinect]]
 * [[Field Constants]]
 * [[Video Footage]]
 * [[FAQ]] (Everything you ever wanted to know)
-* [[Using Monitor for Camera Parameters]]
