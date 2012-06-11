@@ -1,4 +1,4 @@
-## For Online C++ Code ##  
+## For Online C++ Code
 When you run `make atom`, set the USE_TIME_PROFILING option to ON. Once our code has run for the number of frames specified in [Man.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/Man.cpp#L46), it will automatically print all of the data it gathered into the nblog. If you ran `nao restart && naolog`, you will see it automatically. Easy!
 
 ## For Python ##
