@@ -7,12 +7,11 @@ Extract this file and move it to nbites/lib. In other words, run, in the directo
 
 Then move the file using
 
-`$> mv [extracted file] [path-to-nbites]/nbites/lib`  
-if your version is 1.10.52.
+`$> mv [extracted file] [path-to-nbites]/nbites/lib/`  
 
 Then edit your nbites.bash (in /util/scripts) so that the line  
 
-` export AL_DIR=[some_path]/nbites/lib/naoqi-sdk-1.10.52-linux`  
+` export AL_DIR=[some_path]/nbites/lib/naoqi-sdk-X.XX.XX-linux`  
 
 contains the right version number (X.XX.XX is the version number).
 
