@@ -28,7 +28,9 @@ Make sure to have the Nao plugged into the ethernet so that it will come up on t
 Nao V4: You can take the USB stick out after the robot has booted and says that the update was completed successfully. 
 
 ## 3. Download Files 
-Use nbites/util/scripts/download-files.sh to download the audio files, libraries, and autoload.ini files needed for the Nao. It will place the libraries in nbites/lib/, the audio files in util/audio/, and the autoload files in util/config.
+Use nbites/util/scripts/download-files.sh to download the audio files, libraries, and autoload.ini files needed for the Nao. It will place the libraries in nbites/lib/, the audio files in util/audio/, and the autoload files in util/config. Aka:
+
+`$> ./download-files.sh <bowdoin-username>`
 
 Note: You can skip downloading if you have already downloaded the files.
 
