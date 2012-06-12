@@ -1,4 +1,4 @@
-Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/1.10.52/naoqi-sdk-1.12.3-linux-nbites.tar.gz).
+Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/).
 
 Extract this file and move it to nbites/lib. In other words, run, in the directory where you downloaded the file
 
