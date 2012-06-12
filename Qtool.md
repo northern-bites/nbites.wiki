@@ -36,16 +36,8 @@ The QTool saves whatever window configuration you have (screen position, width a
 
 Once a log is viewed, the images in it can be browsed by clicking on the </> buttons on the top toolbar (which advance or reverse one frame) or the <<</>>> buttons (which fast forward and rewind ten frames at a time).
 The following keys are bound to these functions:
-## Binding Set 1  
-* A: Rewind
-* S: Previous
-* D: Next
-* F: Fast Forward
-## Binding Set 2
-* L: Rewind
-* K: Previous
-* J: Next
-* H: Fast Forward
-## Binding Set 3
-* N: Next
-* P: Previous
+
+* A, L: Rewind
+* S, K, P: Previous
+* D, J, N: Next
+* F, H: Fast Forward
