@@ -31,3 +31,21 @@ Right now the DataManager is a glorified interface to a man::memory::Memory obje
 ### Window sizing
 
 The QTool saves whatever window configuration you have (screen position, width and height) on close to the file src/qtool/.geometry and restores that information on its next open. If your screen resolution is smaller than the QTool's size and you can't reach the window corner to resize it, you can manually change window settings in this file (they are in the order corner X position, corner Y position, window width, window height).
+
+### Log Viewing
+
+Once a log is viewed, the images in it can be browsed by clicking on the </> buttons on the top toolbar (which advance or reverse one frame) or the <<</>>> buttons (which fast forward and rewind ten frames at a time).
+The following keys are bound to these functions:
+## Binding Set 1  
+* A: Rewind
+* S: Previous
+* D: Next
+* F: Fast Forward
+## Binding Set 2
+* L: Rewind
+* K: Previous
+* J: Next
+* H: Fast Forward
+## Binding Set 3
+* N: Next
+* P: Previous
