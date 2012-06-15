@@ -45,7 +45,6 @@ Click on the Data Loader tab, and click on the robot you want to stream from. Th
 Aim the camera around to capture what you want. After you are done, click on the `Stop` button that replaced `Rec`. 
 
 ### 9. Upload to our server
-If you want to make the log available to the team, copy it to our server by running `scp -r <path to folder>/<folder name> <Bowdoin username>@robocup:/mnt/research/robocup/logs/` (for example, `scp -r ~/nbites/data/logs/sample-log nterman@robocup:/mnt/research/robocup/logs`)
-It will prompt you for your Bowdoin password.
+If you want to make the log available to the team, cd into the data/logs/ directory. Run `./sync up folderName/` and the script will take care of the rest. In order to get someone's logs, run the script `./sync down folderName/`. Both scripts will prompt you for your Bowdoin username and password.
 
 ### 10. Done!
