@@ -20,6 +20,12 @@ h2. Beginner stuff
 * [[How to Take a Log]]
 * [[How to Make a Color Table]]
 
+h2. At a venue
+** [[Link-Local on Linux]]
+** [[Static IP]]
+** [[Port Configuration]]
+** [[Broadcast Configuration]]
+
 h2. Overviews of the man major components
 * [[Vision]]
 ** [[Line Detection]]
