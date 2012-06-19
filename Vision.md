@@ -11,6 +11,8 @@ The Northern Bites vision system consists of a variety of steps.  The individual
 9.  Determine localization information for each object (distance, bearing, etc.)  
      Distance - The distance in cm to the vision object.
      Bearing  - The relative angle in radians to the vision object. (NEED TO KNOW SIGN)
+10. If we have not seen a ball in the top image we then scan the bottom image to find [[The Ball]]
+11. If we have seen a goal and it is cut off by the bottom of the screen in the top camera, we reset the goal information and instead look for it in the bottom camera (we do not do this if we see a 2nd goal).  The reason is that by seeing the bottom of the goal we can get a reasonable distance estimate using pix estimate distances.
 
 ## Limitations and ideas for improvement
 1  Instead of slow vertical scans, scan the field horizontally.  We can also take advantage of the fact that items nearer to us are larger (and therefore our scan resolution can be coarser).  
@@ -19,3 +21,4 @@ The Northern Bites vision system consists of a variety of steps.  The individual
 4  [[Color Segmentation]], while useful, has lots of problems - it is imprecise, takes laborious calibration, etc.  We are trying to move increasingly to edge-based approaches  
 5  We are purely sensor driven.  Which is to say we don't use any memory or any knowledge to help.  This has many advantages, but ultimately it slows things down and makes us less precise than we could be.  
 6  Our distance estimates are either based on size in the image (e.g. the width of a post) or on pose information (the position and geometry of the camera).  Both have their problems.  Pose works better, but small errors in pose lead to increasingly large errors as the distance gets further.  We can help by using the nearest objects to estimate distance to further objects.  
+7  We should switch over entirely to a resolution-pyramid scheme.
