@@ -118,3 +118,22 @@ Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-li
 `$> mv ext ~/nbites/ext`  
 
 or whatever the path is to your nbites folder.
+
+
+## 4. Install other optional packages ##
+
+Installing some of these optional packages will make other team members much happier when they use your machine to work on a project with you. You can install as many as you want at once by stringing their names together:
+
+`sudo apt-get install package1 package2 package3`
+
+Good things to have on your machine include:
+
+* `emacs23`: The team's favorite text editor
+* `gnome-do`: Application launcher similar to OSX's Spotlight
+* `compizconfig-settings-manager`: Complete control over the graphical appearance of the Ubuntu desktop
+* `wireshark`: A network packet capture tool, the Swiss Army knife of solving network issues
+* `google-chrome-stable`: A more efficient browser than Ubuntu's default Firefox
+
+
+
+
