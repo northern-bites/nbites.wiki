@@ -22,7 +22,7 @@ h2. Beginner stuff
 
 h2. At a venue
 ** [[Link-Local on Linux]]
-** [[Static IP]]
+** [[Wireless Config]]
 ** [[Port Configuration]]
 ** [[Broadcast Configuration]]
 
