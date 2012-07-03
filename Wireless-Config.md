@@ -6,7 +6,7 @@ Most of the configuration of wpa_supplicant is done by three files on the robot:
 * `utwireless` (found in `/etc/init.d/`) handles wireless connection details, such as netmask, gateway, and static IP.
 * `utwired` (found in `/etc/init.d`) handles the same stuff as `utwireless`, but for wired connections.
 
-To change network settings on the robot, you'll need to `ssh` in, become root and edit these files. If editing the preferred wireless network, make your changes to the SSID/password in `wpa_supplicant.conf` and save - you shouldn't have to restart the robot. If editing settings in utwired/utwireless, you'll need to either restart the robot (not just naoqi) or run one of `/etc/init.d/utwire[d/less] restart` to restart the daemon.
+To change network settings on the robot, you'll need to `ssh` in, become root and edit these files. If editing the preferred wireless network, make your changes to the SSID/password in `wpa_supplicant.conf` and save - you shouldn't have to restart the robot. If editing settings in utwired/utwireless, you'll need to either restart the robot (not just naoqi) or run one of `/etc/init.d/utwire[d/less] restart` to restart the daemon (root is required to do this).
 
 
 To get all the robots on a new wireless network (at a competition venue, for example), pull the wpa_supplicant.conf off a robot, edit it on your computer instead of on the robot, then `scp` the edited file to each of the other robots - this will be much faster than changing it on each one.
