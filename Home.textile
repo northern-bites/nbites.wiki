@@ -21,7 +21,7 @@ h2. Beginner stuff
 * [[How to Make a Color Table]]
 
 h2. At a venue
-** [[Link-Local on Linux]]
+** [[Wired Connections on Linux]]
 ** [[Wireless Config]]
 ** [[Port Configuration]]
 ** [[Broadcast Configuration]]
