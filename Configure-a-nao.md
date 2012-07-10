@@ -56,19 +56,6 @@ This will move all of the files to their correct places, set up nbites system co
 
 Reboot the robot just to make sure everything looks good. You should now be able to log in as usual, ie ssh nao@\<robot-name\> .local, using the normal password.
 
-## 7. Networking
-
-Because we no longer use the Nao's default `connman` networking manager, you will have to remove this service and add our own. While SSHed into the robot, become root with `su`. Remove the default service `connman` from the boot script by executing `rc-update delete connman boot`.
-
-Now add these services to the boot order:
-
-`cd /etc/init.d/` 
-
-`rc-update add utwireless boot` 
-
-`rc-update add utwired boot` 
-
-Now reboot the robot!
 
 ## What This Accomplishes (Northern Bites Customizations)
 
