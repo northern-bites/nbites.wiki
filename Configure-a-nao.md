@@ -60,21 +60,8 @@ Reboot the robot just to make sure everything looks good. You should now be able
 
 Because we no longer use the Nao's default `connman` networking manager, you will have to remove this service and add our own. While SSHed into the robot, become root with `su`. Remove the default service `connman` from the boot script by executing `rc-update delete connman boot`.
 
-On your machine, `cd` to `/nbites/util/config`. You need to copy three files to the robot. Run the following:
-`scp init.d/utwireless nao@<robotname>.local:/home/nao`
-
-`scp init.d/utwired nao@<robotname>.local:/home/nao`
-
-`scp wpa_supplicant.conf nao@<robotname>.local:/home/nao`
-
-Back on the robot (while still root) cd to `/home/nao`, and put the three files we just copied in their proper, externally write-protected places:
-`mv utwireless /etc/init.d/` 
-
-`mv utwired /etd/init.d/` 
-
-`mv wpa_supplicant.conf /etc/wpa_supplicant/` 
-
 Now add these services to the boot order:
+
 `cd /etc/init.d/` 
 
 `rc-update add utwireless boot` 
