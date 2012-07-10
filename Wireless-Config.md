@@ -17,7 +17,7 @@ If you need to use static IPs, configure the lines after `sleep 1` to look like 
 
 `route add -net default gw "<gateway>"`
 
-where <IP> is your static IP, <netmask> is usually either 255.255.255.0 or 255.255.0.0, and <gateway> is the IP of the default gateway (make sure to keep the quotes on this one).
+where `<IP>` is your static IP, `<netmask>` is usually either 255.255.255.0 or 255.255.0.0, and `<gateway>` is the IP of the default gateway (make sure to keep the quotes on this one).
 
 Once done making your changes, you will need to restart the wireless daemon for you changes to take effect. Either restart the robot (not just naoqi), or become root and run `/etc/init.d/utwireless restart`. If you messed something up on a previous try, the system may be unable to restart the daemon, so delete the suggested file in `/var/run` and try again.
 
