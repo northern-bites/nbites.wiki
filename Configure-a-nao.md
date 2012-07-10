@@ -23,7 +23,7 @@ Nao V3: Turn the robot on as usual.
 
 Nao V4: Hold the chest button down for 5 seconds (it will turn blue) rather than the usual one push to turn the robot on. This signals that it should update. The update will occur during the boot. See [here](http://www.aldebaran-robotics.com/documentation/nao/led_messages.html#nao-manual-ears-on-upgrade) for an explanation of the ear lights.
 
-Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.  
+Make sure to have the Nao plugged into the ethernet (using a link-local only connection) so that it will come up on the wired interface. Its IP should be nao.local.  
 
 Nao V4: You can take the USB stick out after the robot has booted and says that the update was completed successfully. 
 
@@ -44,7 +44,7 @@ This script will copy a bunch of important files into the home folder on the rob
 
 ## 5. Run setup-robot
 
-SSH into the robot. Run `su` to become root (check the docs or ask about the password) and then run:
+SSH into the robot (still using the link-local only connection). Run `su` to become root (check the docs or ask about the password) and then run:
 
 `$> ./setup-robot.sh <new hostname> <new-or-old>`  
 
@@ -56,11 +56,32 @@ This will move all of the files to their correct places, set up nbites system co
 
 Reboot the robot just to make sure everything looks good. You should now be able to log in as usual, ie ssh nao@\<robot-name\> .local, using the normal password.
 
-## 7. Wireless (if necessary)
+## 7. Networking
 
-Go to the Network page of the web interface (ie type \<robot-name\>.local into the address bar of your browser). Put the robot on the right network. 
+Because we no longer use the Nao's default `connman` networking manager, you will have to remove this service and add our own. While SSHed into the robot, become root with `su`. Remove the default service `connman` from the boot script by executing `rc-update delete connman boot`.
 
+On your machine, `cd` to `/nbites/util/config`. You need to copy three files to the robot. Run the following:
+`scp init.d/utwireless nao@<robotname>.local:/home/nao`
 
+`scp init.d/utwired nao@<robotname>.local:/home/nao`
+
+`scp wpa_supplicant.conf nao@<robotname>.local:/home/nao`
+
+Back on the robot (while still root) cd to `/home/nao`, and put the three files we just copied in their proper, externally write-protected places:
+`mv utwireless /etc/init.d/` 
+
+`mv utwired /etd/init.d/` 
+
+`mv wpa_supplicant.conf /etc/wpa_supplicant/` 
+
+Now add these services to the boot order:
+`cd /etc/init.d/` 
+
+`rc-update add utwireless boot` 
+
+`rc-update add utwired boot` 
+
+Now reboot the robot!
 
 ## What This Accomplishes (Northern Bites Customizations)
 
@@ -81,4 +102,3 @@ We have our own versions of some of the services scripts (for naoqi especially),
 The autoload.ini files specify which modules are loaded by naoqi; we replace the given system one (/etc/naoqi/autoload.ini) and user one (~/naoqi/preferences/autoload.ini) so that Aldebaran modules that aren't needed or that interfere with our code aren't loaded and our own module is. See [this](http://www.aldebaran-robotics.com/documentation/dev/cpp/tutos/create_module.html#how-to-start-a-local-module). 
 
 Finally, the script gives the user a chance to set the password for the robot.
-
