@@ -133,7 +133,7 @@ Good things to have on your machine include:
 * `guake`: A persistent, Quake-style drop-down terminal window
 * `compizconfig-settings-manager`: Complete control over the graphical appearance of the Ubuntu desktop
 * `wireshark`: A network packet capture tool, the Swiss Army knife of solving network issues
-* `[Google Chrome](https://www.google.com/chrome/eula.html?platform=linux)`: A more efficient browser than Ubuntu's default Firefox
+* [Google Chrome](https://www.google.com/chrome/eula.html?platform=linux): A more efficient browser than Ubuntu's default Firefox
 
 
 
