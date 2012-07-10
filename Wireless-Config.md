@@ -6,7 +6,29 @@ Most of the configuration of wpa_supplicant is done by three files on the robot:
 * `utwireless` (found in `/etc/init.d/`) handles wireless connection details, such as netmask, gateway, and static IP.
 * `utwired` (found in `/etc/init.d`) handles the same stuff as `utwireless`, but for wired connections.
 
-To change network settings on the robot, you'll need to `ssh` in, become root and edit these files. If editing the preferred wireless network, make your changes to the SSID/password in `wpa_supplicant.conf` and save - you shouldn't have to restart the robot. If editing settings in utwired/utwireless, you'll need to either restart the robot (not just naoqi) or run one of `/etc/init.d/utwire[d/less] restart` to restart the daemon (root is required to do this).
 
+## utwireless
 
-To get all the robots on a new wireless network (at a competition venue, for example), pull the wpa_supplicant.conf off a robot, edit it on your computer instead of on the robot, then `scp` the edited file to each of the other robots - this will be much faster than changing it on each one.
+If the venue you're at uses DHCP, you won't need to mess with any IPs, netmasks or gateways. After the line `sleep 1` in the `start()` method, utwireless needs only to have the line `dhclient wlan0` - this will tell the wireless daemon to accept a dynamically assigned IP.
+
+If you need to use static IPs, configure the lines after `sleep 1` to look like this:
+
+`ifconfig wlan0 <IP> netmask <netmask>`
+`route add -net default gw "<gateway>"`
+
+where <IP> is your static IP, <netmask> is usually either 255.255.255.0 or 255.255.0.0, and <gateway> is the IP of the default gateway (make sure to keep the quotes on this one).
+
+Once done making your changes, you will need to restart the wireless daemon for you changes to take effect. Either restart the robot (not just naoqi), or become root and run `/etc/init.d/utwireless restart`. If you messed something up on a previous try, the system may be unable to restart the daemon, so delete the suggested file in `/var/run` and try again.
+
+## utwired
+
+It should be unnecessary to ever change this file.
+
+##wpa_supplicant.conf
+
+It is now unnecessary to change this file manually, simply use the script `change_ssid.sh` in `/util/scripts`. The script takes the arguments of the robot you wish to change the wireless networks settings of (or `all` for every connected robot the script can find), the SSID to set as preferred, and optionally the password for that network.
+
+Example:
+`./change_ssid.sh mal ROBOTICS roboticspassword`
+
+A robot restart is unnecessary, the changes should take place in under 30 seconds automatically.
