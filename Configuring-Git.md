@@ -9,7 +9,7 @@
 Go to [GitHub](http://www.github.com/) and create an account (it's free!). If you're here, you probably already did this, seeing as this wiki is part of GitHub. Your username should be the same as your Bowdoin username, for simplicity's sake. 
 
 ## 3. Add your ssh-key. ##
-There are very clear instructions [here](http://help.github.com/linux-set-up-git/); see Set Up SSH Keys. If this doesn't work, you should also add the private key, which they don't tell you in the guide.
+There are very clear instructions [here](https://help.github.com/articles/generating-ssh-keys); see Set Up SSH Keys. If this doesn't work, you should also add the private key, which they don't tell you in the guide.
 
 ## 4. Fork the code. ##
 Our main repository is called nbites. You should create your own fork of this repository.
