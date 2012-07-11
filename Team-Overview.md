@@ -15,3 +15,5 @@ In 2009 the Northern Bites finished 2nd in the Standard Platform League in Graz,
 In 2010 the Northern Bites made the quarterfinals in Singapore, but lost to eventual 2nd place finisher rUNSWift.
 
 In 2011 the Northern Bites made the round of 16, but failed to advance to the quarterfinals for the first time since 2006.
+
+In 2012 the Northern Bites won their pool in Mexico City and made it to the round of 16, scoring an impressive 11 goals before being eliminated.
