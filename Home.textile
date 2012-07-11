@@ -27,6 +27,7 @@ h2. At a venue
 ** [[Broadcast Configuration]]
 
 h2. Overviews of the man major components
+* [[System Design]]
 * [[Vision]]
 ** [[Line Detection]]
 ** [[Field Horizon and Convex Hull]]  
