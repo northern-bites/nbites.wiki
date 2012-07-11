@@ -20,12 +20,6 @@ h2. Beginner stuff
 * [[How to Take a Log]]
 * [[How to Make a Color Table]]
 
-h2. At a venue
-** [[Wired Connections on Linux]]
-** [[Wireless Config]]
-** [[Port Configuration]]
-** [[Broadcast Configuration]]
-
 h2. Overviews of the man major components
 * [[System Design]]
 * [[Vision]]
@@ -54,11 +48,9 @@ h2. Overviews of the man major components
 * [[Memory]]
 ** [[Logging]]
 
-h2. And what makes it tick (well, besides the CPU clock :) )
+h2. Support Systems
 * [[The Build System]]
-* [[About Virtual Box]]
 * [[Python Wrapping]]
-* [[Sensor monitoring]]
 * [[QTool]]
 ** [[How to Take a Log]]
 * [[Overseer]]
@@ -73,3 +65,9 @@ h2. Useful References
 * [[Field Constants]]
 * [[Video Footage]]
 * [[FAQ]] (Everything you ever wanted to know)
+
+h2. For Competition Setup
+** [[Wired Connections on Linux]]
+** [[Wireless Config]]
+** [[Port Configuration]]
+** [[Broadcast Configuration]]
