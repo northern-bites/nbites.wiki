@@ -9,34 +9,38 @@
 
       Executes the given headMove, then stops.
 
-***** trackBall(), trackBallSpin()
+***** repeatHeadMove(headMove)
 
-      Enters a state cycle: when ball is in view, uses vision information to stare at it. When ball is not in view, executes naive pans (trackBallSpin() uses pans in direction of spin).
+      Executes the given headMove, then executes it again, forever. Note that this method is safe to call every frame; if the head move is already executing, it will not be interrupted.
 
-***** activeLoc(), activeGoaliePos()
+***** trackBall()
 
-      Enters a state cycle: if ball is in view, uses vision information to stare at it. If ball is not in view, executes naive pans. Eventually, performs triangle pans. (activeGoaliePos() spends less time looking at ball).
+      Enters a state cycle: when ball is in view, uses vision information to stare at it. When ball is not in view, executes naive pans.
 
-***** preKickScan(), kickDecideScan(), afterKickScan()
+***** spinPan()
 
-      Respectively, executes a quick pan up and back; executes a triangle pan; looks in direction ball was kicked.
+      Stares straight ahead. This reduces motion blur while the robot spins, and given the slight lag in seeing the ball and stopping spinning (thresholds and finishing current steps) this tends to result in the robot actually facing the ball when it stops.
+
+***** repeatBasicPan(), repeatWidePan(), repeatNarrowPan()
+
+      Repeats the named pan. Convenient to call from classes that don't import headMoves.py
+
+***** performKickPan()
+
+      Performs the standard pre-kick pan once.
 
 ***** startScan(newScan)
 
-      Repeatedly perform the given newScan.
+      Repeatedly perform the given newScan. Note that this doesn't preserve fixed pitch, so it should probably not be called anymore (summer 2012).
 
 ***** trackTarget(target)
 
       Tracks given target using vision information when possible, otherwise uses naive scans.
 
-***** lookToTarget(target)
+***** lookStraightThenTrack()
 
-      Uses localization data to look in direction of target.
+      Re-centers the head, then begins tracking the ball via trackBall().
 
-***** lookToPoint(x,y,z), lookToAngles(pitch, yaw)
+***** lookToAngle(yaw)
 
-      Looks in direction of given coordinates (or angles) relative to self.
-
-***** bounceHead(), orbitPan()
-
-      Looks up, then down, repeatedly.
+      Looks in the direction of the "yaw" parameter. Sets pitch to avoid shoulder collisions as per fixed pitch guidelines.
