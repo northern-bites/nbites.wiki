@@ -112,7 +112,7 @@ Then move the file using
 
 `$> mv [extracted file] <path-to-nbites-dir>/lib/naoqi-sdk-[version]-linux`  
 
-Also download the [ext](https://robocup.bowdoin.edu/files/software/ext-nbites-linux.tar.gz) and place it in your nbites folder. So find the .tar.gz file you just downloaded and run:
+Also download the ext ([32-bit](https://robocup.bowdoin.edu/files/software/ext-nbites-linux32.tar.gz)/[64-bit](https://robocup.bowdoin.edu/files/software/ext-nbites-linux64.tar.gz)) and place it in your nbites folder. So find the .tar.gz file you just downloaded and run:
 
 `$> tar -xvzf ext-nbites-linux-tar.gz`  
 `$> mv ext ~/nbites/ext`  
@@ -134,7 +134,6 @@ Good things to have on your machine include:
 * `compizconfig-settings-manager`: Complete control over the graphical appearance of the Ubuntu desktop
 * `wireshark`: A network packet capture tool, the Swiss Army knife of solving network issues
 * [Google Chrome](https://www.google.com/chrome/eula.html?platform=linux): A more efficient browser than Ubuntu's default Firefox
-
 
 
 
