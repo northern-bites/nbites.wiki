@@ -59,6 +59,7 @@ h2. Support Systems
 h2. Useful References
 * [[Configure a Nao]]
 * [[Update your SDK]]
+* [[VPN Access]]
 * [[Time Profiling]]
 * [[Using Monitor for Camera Parameters]]
 * [[Ground Truth with Kinect]]
