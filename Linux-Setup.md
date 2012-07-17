@@ -130,6 +130,7 @@ Good things to have on your machine include:
 
 * `emacs23`: The team's favorite text editor
 * `gnome-do`: Application launcher similar to OSX's Spotlight
+* `openssh-server`: Allows your computer to accept SSH clients (some security risk involved)
 * `guake`: A persistent, Quake-style drop-down terminal window
 * `compizconfig-settings-manager`: Complete control over the graphical appearance of the Ubuntu desktop
 * `wireshark`: A network packet capture tool, the Swiss Army knife of solving network issues
