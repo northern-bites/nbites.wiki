@@ -21,7 +21,9 @@ Instead, use the open-source VPN alternative [vpnc](http://www.unix-ag.uni-kl.de
     `Xauth password [your-bowdoin-password]`  
     `Enable Single DES` 
 
-If you feel uncomfortable leaving your password in clear text (which you probably should), you can just leave it out. vpnc will prompt you for it. -Octavian
+If you feel uncomfortable leaving your password in clear text (which you probably should), you can just leave it out. vpnc will prompt you for it. 
+
+-Octavian
 
 6. Start the VPN service.  
 `sudo vpnc bowdoin`
