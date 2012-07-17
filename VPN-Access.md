@@ -14,16 +14,17 @@ Instead, use the open-source VPN alternative [vpnc](http://www.unix-ag.uni-kl.de
 `gksu gedit /etc/vpnc/bowdoin.conf`
 
 5. Make it look like this:  
-    `IPSec gateway vpn.bowdoin.edu`  
-    `IPSec ID Bowdoin`  
-    `IPSec secret Hawthorne`  
-    `Xauth username [your-bowdoin-username]`  
-    `Xauth password [your-bowdoin-password]`  
-    `Enable Single DES` 
+```
+IPSec gateway vpn.bowdoin.edu  
+IPSec ID Bowdoin  
+IPSec secret Hawthorne  
+Xauth username [your-bowdoin-username]  
+Xauth password [your-bowdoin-password]  
+Enable Single DES
+``` 
+If you feel uncomfortable leaving your password in clear text (which you probably should), just leave it out. vpnc will prompt you for it. 
 
-If you feel uncomfortable leaving your password in clear text (which you probably should), you can just leave it out. vpnc will prompt you for it. 
-
--Octavian
+    -Octavian
 
 6. Start the VPN service.  
 `sudo vpnc bowdoin`
