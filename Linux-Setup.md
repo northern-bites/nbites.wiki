@@ -8,7 +8,7 @@ Install Git (and gitk, a useful GUI):
 
 `$> sudo apt-get install git-core gitk`
 
-You'll need to configure it, too: [[Configuring Git]].
+The following script will take care of the name/email section of configuring git, but if you want further customization (and you do) see: [[Configuring Git]].
 
 Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (ex. 1.12.3)
 
