@@ -82,13 +82,14 @@ Colorize git:
 ### Git branch in the prompt
 Go to the following website: 
 http://blog.tinucleatus.com/?p=275
-and add the line to your .bashrc to see the currently checked-out git branch in your command prompt:  
+and add the line to your .bashrc to see the currently checked-out git branch in your command prompt. You should take the line from the comments rather than the actual article (that one causes errors). Also, you need to install ruby first.
 
 In other words, run
 
+`$> sudo apt-get install ruby1.9.1` or whatever the latest version is.  Then, 
 `$> nano ~/.bashrc`
 
-and paste the above lines into the file. 
+and paste the lines from the site into the file. 
 
 You should now be good to go! Using git is a learning process, so see our [[Learning Git]] for help. 
 
