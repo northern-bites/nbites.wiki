@@ -80,16 +80,8 @@ Colorize git:
 `$> git config --global color.status auto`
 
 ### Git branch in the prompt
-Go to the following website: 
-http://blog.tinucleatus.com/?p=275
-and add the line to your .bashrc to see the currently checked-out git branch in your command prompt. You should take the line from the comments rather than the actual article (that one causes errors). Also, you need to install ruby first.
-
-In other words, run
-
-`$> sudo apt-get install ruby1.9.1` or whatever the latest version is.  Then, 
-`$> nano ~/.bashrc`
-
-and paste the lines from the site into the file. 
+Check out [this gist](https://gist.github.com/3209638). This will colorize your prompt and put the current
+git branch in the prompt if you're in a git repository. See [this](https://wiki.archlinux.org/index.php/Color_Bash_Prompt) if you're interested in changing the colors.
 
 You should now be good to go! Using git is a learning process, so see our [[Learning Git]] for help. 
 
