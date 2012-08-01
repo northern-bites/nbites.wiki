@@ -21,8 +21,9 @@ where `<IP>` is your static IP, `<netmask>` is usually either 255.255.255.0 or 2
 
 Once done making your changes, you will need to restart the wireless daemon for you changes to take effect. Either restart the robot (not just naoqi), or become root and run `/etc/init.d/utwireless restart`. If you messed something up on a previous try, the system may be unable to restart the daemon, so delete the suggested file in `/var/run` and try again.
 
-## utwired
+## utwired-FIXME
 
+Not right:
 It should be unnecessary to ever change this file.
 
 ##wpa_supplicant.conf
