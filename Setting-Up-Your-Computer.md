@@ -5,7 +5,7 @@ If you want to work with the Northern Bites' code, you need to set up your compu
     + cons: can be slow, may not have access to all your hardware
 * Using [Parallels](http://www.parallels.com) on OS X.
     + pros: easy to use, you don't have to reboot to use your mac normally
-    + cons: some things are trickier (e.g. compiling may not work as you expect)
+    + cons: some things are trickier (e.g. compiling may not work as you expect), we don't have a team license
 * Installing Linux instead of or along with another OS, aka dual-booting.
     + pros: has full access to your computer
     + cons: time-consuming installation and setup process with potential for mistakes
