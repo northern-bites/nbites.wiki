@@ -52,7 +52,6 @@ h2. Support Systems
 * [[The Build System]]
 * [[Python Wrapping]]
 * [[QTool]]
-** [[How to Take a Log]]
 * [[Overseer]]
 * [[Threads]]
 
