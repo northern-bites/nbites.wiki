@@ -8,11 +8,13 @@ p. The Bowdoin robocup wiki is "here":https://github.com/northern-bites/nbites/w
 
 p. The number to the lab is 798-7125 or x7125. If you don't have card access, call before coming down to see if someone is around to let you in, or call to be let in because we can't always hear you knock. After you join, we'll get you card access to the door.
 
-h2. A Machine Just For You
+h2. Getting Started
 
 p. The team only supports Linux as a development platform. If you have a linux machine already, great; if you don't, not to worry. We have several machines in the lab for you to borrow or you can install linux on your own machine (and even still keep Mac/Windows) if you want. More on that later.
 
-h2. Terminal
+p. Learning everything you need to know can be tricky so there are 11 tutorials/lessons/projects to help you learn about our team! Whenever you complete one let one of us know, we track progress on one of the whiteboards! The assignments range from taking 30 minutes to a few hours so don't feel like you need to get everything done at once! Each assignment is a section below. Good luck! And don't hesitate to ask a team member any questions you have!
+
+h2. Learning to use the Terminal
 
 p. The terminal is the cool black and white screen with the white blinking cursor that you see in any movie, and it helps us to easily do most everything that we do. Using the terminal you can do everything you could do through the graphical interface, and much more.
 
@@ -27,10 +29,10 @@ p. Some useful commands for the terminal are:
 * **help** - tells you what other commands are available, e.g. "mkdir --help"
 * **grep** - the fastest way to find anything, e.g. "grep Robot *.java" would find all instances of "Robot" in every file ending in ".java"
 
-p. Try these out to familiarize yourself with them. Note that windows has different names for some commands. These commands will work on a Mac, but not on Windows. So if you have a Mac you can start practicing now by opening the Terminal application.
+p. The best way to learn these is to try them out yourself! There are great tutorials and walkthroughs to help you first use the terminal HERE. Tutorials 1-4 should be more than enough to get you started and only take a few minutes apiece. Once again, let a team member know when you complete the exercises / if you have any questions while you're working. Note that windows has different names for some commands. These commands will work on a Mac, but not on Windows. So if you have a Mac you can start practicing now by opening the Terminal application. Otherwise come into the lab to get a linux machine!
 
-p. Check out the [[Useful Unix]] page to learn more about the Unix environment (that's Mac and Linux among others).
+p. If you want to learn more check out the [[Useful Unix]] page to learn more about the Unix environment (that's Mac and Linux among others).
 
-h2. What Now?
+h2. Setting up your Computer
 
-p. Continue on to the [[Setting Up Your Computer]] page to get a machine set up for you whether you borrowed a machine or want to set up your own.
+p. The [[Setting Up Your Computer]] page will walk you through how to get a machine set up for you whether you borrowed a machine or want to set up your own.
