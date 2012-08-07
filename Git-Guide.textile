@@ -17,7 +17,6 @@ h2. Guides
 p. You'll probably want to check out a few git guides to get you more acquainted with the software.
 
 * "GitMagic":http://www-cs-students.stanford.edu/~blynn/gitmagic/ch02.html for a quick tutorial.
-* "Git Server Setup":http://blog.commonthread.com/2008/4/14/setting-up-a-git-server
 * "Git Reference":http://gitref.org/ very simple layout, great resource.
 * "ProGit":http://progit.org/ a great a free (online) book on effective git use.
 * "Git for the Lazy":http://www.spheredev.org/wiki/Git_for_the_lazy a simple reference for beginners.
