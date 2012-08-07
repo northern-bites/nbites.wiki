@@ -3,13 +3,13 @@ The terminal is the cool black and white screen with the white blinking cursor t
 ### Some useful commands for the terminal are:
 
 * **cd** - change directory(or folder) in the file structure
-* **man** - manual: this will give you a long description of a command, e.g. "man cd"
+* **man** - manual: this will give you a long description of a command, e.g. `man cd`
 * **mkdir** - make directory: this actually creates a new directory
 * **ls** - list: shows you all of the files, scripts, and directories where you are
 * **pwd** - print working directory: tells you where you are in the file structure
 * **./scriptname** - runs the script that is named "scriptname"
-* **help** - tells you what other commands are available, e.g. "mkdir --help"
-* **grep** - the fastest way to find anything, e.g. "grep Robot *.java" would find all instances of "Robot" in every file ending in ".java"
+* **help** - tells you what other commands are available, e.g. `mkdir --help`
+* **grep** - the fastest way to find anything, e.g. `grep Robot *.java` would find all instances of "Robot" in every file ending in ".java"
 
 If you want to learn more check out the [[Useful Unix]] page to learn more about the Unix environment (that's Mac and Linux among others).
 
