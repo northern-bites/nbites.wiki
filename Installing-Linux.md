@@ -32,4 +32,6 @@ And, of course, install emacs for coding:
 
 Furthermore, make sure to customize everything so that you're comfortable. If you use emacs and are particularly attached to your control key, make caps lock an extra control via System->Preferences->Keyboard->Layouts->Ctrl key position. Check out the mouse settings in System->Preferences->Mouse. 
 
+### Upon Completion
+
 Once you're acquainted with your new operating system, head over to [[Linux Setup]] to get software specific to our system.
