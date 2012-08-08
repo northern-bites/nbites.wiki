@@ -22,6 +22,10 @@ h2. Beginner stuff
 * [[How to Make a Color Table]]
 * [[Color Table Tutorial]]
 
+h2. Knowledge Base
+* [[Other teams]]
+* [[Useful articles]]
+
 h2. Overviews of the man major components
 * [[System Design]]
 * [[Vision]]
