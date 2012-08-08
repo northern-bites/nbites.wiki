@@ -12,6 +12,7 @@ h2. Beginner stuff
 ** [[Installing Linux]]
 ** [[Linux Setup]]
 ** [[Configuring Git]]
+** [[Configuring Emacs]]
 ** [[Wired Connections on Linux]]
 * [[Practical Nao]]
 * [[Learning Git]]
