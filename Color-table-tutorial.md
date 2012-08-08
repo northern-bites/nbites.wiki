@@ -4,7 +4,7 @@ The process of creating a color table is sometimes referred to as **painting** i
 
 In principle the goal in making a color table is pretty simple: yellow things should be classified as YELLOW, green things as GREEN, etc.  In practice it is often much more difficult than that, mainly due to the limitations of the camera, lighting, etc. The actual goal is a little more subtle.  What we want out of our color table is that it will enable the vision system to correctly recognize the objects on the field (goals, robots, etc.), but also that it will not falsely see objects that are not actually there. So in the process of making a color table one thing that you normally want to do is check out what the vision system actually sees (as opposed to how it looks to your own eyes).
 
-For another view on color tables look [here](https://github.com/UPenn-RoboCup/UPennalizers/wiki/Colortable-%28LUT%29)
+For another view on color tables look [at the UPennalizer page](https://github.com/UPenn-RoboCup/UPennalizers/wiki/Colortable-%28LUT%29)
 
 The first thing you need to make a color table is data. We keep such data as logs.  You can navigate to data/logs and find the sync script there to grab existing logs from our server.  You can use them to practice.  But it would be better to get the data yourself. This is described in our wiki in [[How to Take a Log]].  During the act of making a color table you will learn a lot about good logs and bad. But suffice it to say that good logs contain lots of images of the various field stuff (goals, lines, balls, robots) at lots of different angles and from lots of different distances.
 
