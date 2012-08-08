@@ -1,4 +1,4 @@
-You are part of a large team now so all of the bad habits you have developed in writing code for yourself have to disappear. It simply is not ok to write bad code anymore (unless we are in the middle of competition and desperately need a quick hack). You can find all kinds of writing on the net about writing good code. Go read them all . . . good.
+You are part of a large team now so all of the bad habits you have developed in writing code for yourself have to disappear. It simply is not ok to write bad code anymore (unless we are in the middle of competition and desperately need a quick hack). You can find all kinds of writing on the net about writing good code (e.g "linux kernel style":http://lxr.linux.no/linux/Documentation/CodingStyle ) Go read them all . . . good.
 
 Among the things that we require is that you write according to the Northern Bites style.
 
