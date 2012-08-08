@@ -18,7 +18,7 @@ h2. Newbie Course!
 
 # [[Learning the Terminal]]
 # [[Setup a Computer and Compile Our Code]]
-* [[The big picture]]
 # [[Learning Git]]
 # [[How to Take a log]]
 # [[Color Table Tutorial]]
+# "Go learn Python":http://docs.python.org/tutorial/
