@@ -19,5 +19,5 @@ h2. Newbie Course!
 # [[Learning the Terminal]]
 # [[Setup a Computer and Compile Our Code]]
 # [[Learning Git]]
-# [[Take Frames]]
+# [[Take a log]]
 # [[Color Table Tutorial]]
