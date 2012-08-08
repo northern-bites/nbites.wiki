@@ -19,6 +19,7 @@ h2. Beginner stuff
 * [[Qt Guide]]
 * [[How to Take a Log]]
 * [[How to Make a Color Table]]
+* [[Color Table Tutorial]]
 
 h2. Overviews of the man major components
 * [[System Design]]
