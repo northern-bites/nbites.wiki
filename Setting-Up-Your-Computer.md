@@ -1,8 +1,5 @@
 If you want to work with the Northern Bites' code, you need to set up your computer with the various software and files that support it. Linux is the team's only supported operating system, and since the team is most familiar with [Ubuntu](http://www.ubuntu.com/), we use that distribution in particular. You do have several options as to how you'll actually work in a Linux environment, however. They are:
 
-* Using a [VirtualBox](http://www.virtualbox.org/) on a machine that runs another OS. (Not recommended)
-    + pros: very easy to set up
-    + cons: can be slow, may not have access to all your hardware
 * Using [Parallels](http://www.parallels.com) on OS X.
     + pros: easy to use, you don't have to reboot to use your mac normally
     + cons: some things are trickier (e.g. compiling may not work as you expect), we don't have a team license
