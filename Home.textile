@@ -8,7 +8,6 @@ h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
 * [[Setting Up Your Computer]]
-** [[VirtualBox Setup]]
 ** [[Installing Linux]]
 ** [[Linux Setup]]
 ** [[Configuring Git]]
