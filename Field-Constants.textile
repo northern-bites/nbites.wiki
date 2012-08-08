@@ -1,5 +1,5 @@
 h1. Field Constants
 
-There are quite a few important constants on the field. This page is an attempt to show all of them in one place in an easily readable way. The image is modified from the SPL rules for 2012. It currently includes distances, our global coordinate origin, and robot starting positions. Note that our goal is on the left here.
+There are quite a few important constants on the field. This page is an attempt to show all of them in one place in an easily readable way. The image is modified from the SPL rules for 2012. It currently includes distances, our global coordinate origin, and robot starting positions. All distances are in centimeters. Note that our goal is on the left here.
 
 !http://farm8.staticflickr.com/7084/7281343950_58f732bd41_b.jpg(The Field!)!
