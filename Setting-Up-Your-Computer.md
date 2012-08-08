@@ -12,5 +12,5 @@ If you want to work with the Northern Bites' code, you need to set up your compu
 
 We recommend one of the later two options.
 
-If you know how you'd like to set up, move on to [[VirtualBox Setup]] or [[Installing Linux]]. 
+If you know how you'd like to set up, move on to [[Installing Linux]]. 
 
