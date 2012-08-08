@@ -1,4 +1,4 @@
-## Setting up a link
+### Setting up a link
 Connecting to a robot from your computer is very important. As of now we are only able to connect by plugging directly into the robot. To do that we need to create a new Network Connection. 
 
 * Click on the wifi/ethernet symbol on the top bar and select Edit Connections
