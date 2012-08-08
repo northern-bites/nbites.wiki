@@ -8,7 +8,7 @@ The first thing you need to make a color table is data. We keep such data as log
 
 Color tables are now made in the QTool.  To run the QTool you should first navigate to src/qtool.  Once there you'll need to:
  
-**make run**
+`$> make run`
  
 This will bring up the tool.  Next you'll need to load some data.  If you pick the **Data Loader** tab of the QTool it will go to your **logs** directory and display whatever logs you have collected/downloaded.  Double-click one to load it.  
 
@@ -18,7 +18,7 @@ Now that we have two cameras on the left you will see a tab for selecting betwee
 
 It helps to visualize colors as a three-dimensional space. If you are having trouble it is always best to start with [XKCD](http://blog.xkcd.com/2010/05/03/color-survey-results/). We are going to use the sliders to carve up the color space into chunks.  Ideally the sliders for ORANGE, for example, will carve out the orange part of the color space without getting too much into other colors.
 
-The sliders represent what part of the color cube we are defining as that particular color.  Our goal is to find the minimum space in the cube that actually correctly colors our field objects. A good place to start is to load up some starter values for the sliders.  If you have gone to the data/sliders directory of your code, you can **./sync up** to get our saved sliders.  One of these is named **starter.sld** this is what you want.  You'll notice that the values it loads look odd - e.g. the min values are set to high numbers while the max values are set to low numbers. The reasons for this will become clear as you read on. One exception to this are the H sliders - they get default values based on past experience (and inspired by the XKCD post).
+The sliders represent what part of the color cube we are defining as that particular color.  Our goal is to find the minimum space in the cube that actually correctly colors our field objects. A good place to start is to load up some starter values for the sliders.  If you have gone to the data/sliders directory of your code, you can run `./sync down` to get our saved sliders.  One of these is named **starter.sld** this is what you want.  You'll notice that the values it loads look odd - e.g. the min values are set to high numbers while the max values are set to low numbers. The reasons for this will become clear as you read on. One exception to this are the H sliders - they get default values based on past experience (and inspired by the XKCD post).
  
 Obviously you can set the sliders manually, but these days we rarely do that (with the exception of the **H** sliders).  The best way to set the sliders is to pick a good example of the color (i.e. a nice yellow goal post) and **right-click** it in the raw image. Unfortunately due to some changes in the tool what you click on in the image doesn't exactly correspond to what the qtool thinks you clicked on.  This is an issue that really needs to be fixed.  When you click the qtool will also mirror the click on the thresholded image to the right. This is a form of supervised learning.  Essentially what you are doing is informing the color creator system that this is a good example of one of the colors.  It will then use that example to alter its definition of the color if necessary. We are starting with a definition of the color that is basically empty and then your job as the person making the color table is to grow the definition by showing the tool good examples.  With each new example the tool will grow the definition just enough to include the new example. Save the sliders you are working on pretty often.  A stray click can muck up your table.  If you save then you can reload your earlier work.
 
@@ -30,4 +30,4 @@ With the latest version of the Naos we now have two cameras. Ideally we would ju
  
 Once you have got everything the way you like it you can go on to save your color tables.  If they then need to go into the repository, navigate to data/tables in the terminal and
  
-**./sync up**
+`$> ./sync up`
