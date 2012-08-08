@@ -1,0 +1,7 @@
+* "The Standard Platform League":http://www.tzi.de/spl/bin/view/Website/WebHome
+* "B-Human":http://www.b-human.de
+* "Nao-Team HTWK":http://robocup.imn.htwk-leipzig.de
+* "Nao Devils":http://nao-devils.de
+* "rUNSWift":http://www.cse.unsw.edu.au/help/students/robocup/
+* "Austin Villa":http://www.cs.utexas.edu/~AustinVilla/?p=nao
+* "UPennalizers":https://fling.seas.upenn.edu/~robocup/wiki/
