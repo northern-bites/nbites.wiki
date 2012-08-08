@@ -17,4 +17,6 @@ In terms of _man_, it too has a bunch of subdirectories and files.  Among the im
 * comm - houses the communication system
 * include - contains common include files used all over the system
 
+In terms of _qtool_ the subdirectories roughly map onto the different modules you'll find when you run the qtool. For instance the _colorcreator_ directory houses the code having to do with making color tables. There are some general directories too, such as the _image_ directory which has code pertaining to image processing that is used in numerous modules.
+
 Our code is written in two languages: C++ and Python. Essentially anything that needs to be fast (vision, motion, localization) is written in C++ while the behaviors are written in Python. You can find most of the behavior code in _noggin/players_.
