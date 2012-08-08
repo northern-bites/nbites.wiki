@@ -1,4 +1,4 @@
-If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out [[VirtualBox Setup]] to get Ubuntu running under your current OS. Make sure you have at least version 10.10 (Maverick Meerkat).
+If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out virtual solutions such as Parallels to get Ubuntu running under your current OS. Make sure you have at least version 10.10 (Maverick Meerkat).
 
 __NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. (It is possible to run our code on a 64-bit machine... Good luck with that.)
 
