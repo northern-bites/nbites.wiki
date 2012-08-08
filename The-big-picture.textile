@@ -1,0 +1,20 @@
+When you first go into our codebase you'll notice that there are three major directories:
+# data
+# src
+# util
+
+The _data_ directory is where our data lives naturally.  Here you'll find our log files, our color tables, our sliders (used for generating color tables) and more. Most of this data lives on the microwave server in the robocup directory.  You can generally pull stuff from the server by cd'ing into the appropriate directory and issuing the command <pre><code>./sync down</code></pre>  In some cases you'll want to add the specific bit you want to pull.  Conversely, if you have just generated some data you can <pre><code>./sync up</code></pre> to push it to the server.
+
+The _src_ directory is where our source code lives. There are a bunch of subdirectories in there but for most people the only two that truly matter are *man* and *qtool*.  *man* is where all of the code lives that actually goes on the robot. *qtool* is the home of our development tool.  Basically you run the *qtool* in order to figure out how to modify the code in *man*.
+
+The _util_ directory is, as its name implies, our utility directory.  You'll find things here like our scripts.  But you probably knew this if you have installed our code base.
+
+In terms of _man_, it too has a bunch of subdirectories and files.  Among the important ones are 
+* vision - houses the vision system
+* noggin - houses the behavior system and the localization system
+* corpus - houses things that pertain to the robot's body (like its lights)
+* motion - houses the motion system
+* comm - houses the communication system
+* include - contains common include files used all over the system
+
+Our code is written in two languages: C++ and Python. Essentially anything that needs to be fast (vision, motion, localization) is written in C++ while the behaviors are written in Python. You can find most of the behavior code in _noggin/players_.
