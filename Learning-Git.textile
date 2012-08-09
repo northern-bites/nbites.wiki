@@ -80,7 +80,52 @@ which will push your changes to your origin repository's master branch. You coul
 
 p. Then you go to your Github page and click on the "Pull Request" to create a pull request so that the leaders will know about your changes.
 
-p. Helpful tip: To delete a local branch, be in a different branch and type <code>$> git branch -d [branch-name]</code> and to delete a remote branch, type <code>$> git push [repository] :[branch-name]</code> which actually pushes nothing into that remote branch (which has the same effect as deleting it on Github. So handy!
+h2. Advanced Commands
+
+p. This section provides some detail on some more advanced commands, ones you won't run everyday. If you find a cool command or option, feel free to add it!
+
+h4. Deleting Branches (local and remote)
+
+p. To delete a local branch, be in a different branch and type <code>$> git branch -d [branch-name]</code> and to delete a remote branch, type <code>$> git push [repository] :[branch-name]</code> which actually pushes nothing into that remote branch (which has the same effect as deleting it on Github. So handy!
+
+h4. Rebase
+
+p. *CAUTION!* Rebasing can cause more harm than good. Make sure you know what you are doing.
+
+p. You should attempt to keep your branches up to date with the nbites/master. The easiest way to do this is to have a github remote called nbites, and regularly run these commands:
+
+<pre><code>$> git remote update
+$> git checkout master
+$> git rebase nbites/master</code></pre>
+
+p. Rebasing will take all of the commits you have made in your master branch and put them on top of all the ones in the nbites/master (i.e. it's as if you made all the commits after all of the ones in nbites/master). This is dangerous if your commits generate conflicts with the ones in the nbites/master. Rebasing will not generate merge conflicts since your changes will effectively come after the ones in the nbites/master. If you are worried about conflicts, you can always merge instead, which will create it's own commit with any conflict resolutions (possibly 0). If merge conflicts occur, you should talk to whoever wrote the code that is causing conflicts before you try to resolve them. That way, you can ensure that the resulting code will still function as intended. You should rebase your working branches from your own master now and again as well.
+
+h4. Resetting Your Master
+
+p. Your master branch should always be the same as the nbites master, unless you have a pull request open. If, for some reason, you have extra commits in your master that you don't want to put in a pull request, there is a way to reset your master back to the nbites master. Assuming you have a remote repo called nbites, run these commands:
+
+<pre><code>$> git remote update
+$> git checkout master
+$> git reset --hard nbites/master
+$> git push -f</code></pre>
+
+p. Notice that the -f option is needed when pushing to your remote if you have pushed extraneous commits to it. Be careful when resetting your master! Unless you have them saved in some other branch, the commits that are deleted are gone forever (which is a very long time).
+
+h4. Commit Parts of Files
+
+p. Sometimes you realize you want to commit only some of the changes you've made to a file. Good! because Git can work with lines of code instead of a whole file. Use 
+<pre><code>$> git add -p file</code></pre>
+to "patch" in part of a file interactively!
+
+h4. Commit All Files
+
+p. If you've edited lots of files, it can be a pain to add each one. There's a few options for you:
+
+<code>$> git add file1 file2 ...</code> will add all the files that you chain together in one command
+
+<code>$> git commit -a</code> will commit every file you've changed, moved, deleted, or created.
+
+<code>$> git commit -u</code> will commit every file you've changed, moved, or deleted, but won't add any untracked files to the commit.
 
 h2. External Resources
 
@@ -96,4 +141,4 @@ This page has some links to guides that will help you learn how to use git.
 
 h2. Git Tweaks
 
-p. You should also check out the [[Git Tweaks]] page for some very useful personalizations. They will make your life much easier, trust me.
+p. You should also check out the bottom of the [[Configuring Git]] page for some very useful personalizations. They will make your life much easier, trust me.
