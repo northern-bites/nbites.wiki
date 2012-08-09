@@ -14,19 +14,19 @@ Color tables are now made in the QTool.  To run the QTool you should first navig
  
 This will bring up the tool.  Next you'll need to load some data.  If you pick the **Data Loader** tab of the QTool it will go to your **logs** directory and display whatever logs you have collected/downloaded.  Double-click one to load it.  
 
-![Loading Data](qtool.tiff)
+![Loading Data](qtool.png)
 
 Now switch over to the **Color Calibrate** tab of the tool.
  
 Now that we have two cameras on the left you will see a tab for selecting between the top and the bottom image. For now, neither of these will display anything until you select a new frame (a good issue for anyone reading this to resolve).  On the bottom you'll see a series of sliders and a few buttons.  At the left of all of this you can select any of our colors to work on. The default is **Orange**. On the bottom right there is a check box controlling whether you just see things that are painted orange, or whether you see all of the current colors. Meanwhile, you can choose to view the image on the left in its raw form (the kind of image you expect to see) which is labeled _RGB_ or you can view individual _channels_ by selecting them from the menu under the image.  For example, you can view the Y channel of the image to get a sense of which colors have high or low Y values.
 
-![Starting the Color Creator](startqtool.tiff)
+![Starting the Color Creator](startqtool.png)
 
 It helps to visualize colors as a three-dimensional space. If you are having trouble it is always best to start with [XKCD](http://blog.xkcd.com/2010/05/03/color-survey-results/). We are going to use the sliders to carve up the color space into chunks.  Ideally the sliders for ORANGE, for example, will carve out the orange part of the color space without getting too much into other colors.
 
 The sliders represent what part of the color cube we are defining as that particular color.  Our goal is to find the minimum space in the cube that actually correctly colors our field objects. A good place to start is to load up some starter values for the sliders.  If you have gone to the data/sliders directory of your code, you can run `./sync down` to get our saved sliders.  One of these is named **starter.sld** this is what you want.  You'll notice that the values it loads look odd - e.g. the min values are set to high numbers while the max values are set to low numbers. The reasons for this will become clear as you read on. One exception to this are the H sliders - they get default values based on past experience (and inspired by the XKCD post).
 
-![Starting Sliders](starters.tiff)
+![Starting Sliders](starters.png)
  
 Obviously you can set the sliders manually, but these days we rarely do that (with the exception of the **H** sliders).  The best way to set the sliders is to pick a good example of the color (i.e. a nice yellow goal post) and **right-click** it in the raw image. Unfortunately due to some changes in the tool what you click on in the image doesn't exactly correspond to what the qtool thinks you clicked on.  This is an issue that really needs to be fixed.  When you click the qtool will also mirror the click on the thresholded image to the right. This is a form of supervised learning.  Essentially what you are doing is informing the color creator system that this is a good example of one of the colors.  It will then use that example to alter its definition of the color if necessary. We are starting with a definition of the color that is basically empty and then your job as the person making the color table is to grow the definition by showing the tool good examples.  With each new example the tool will grow the definition just enough to include the new example. Save the sliders you are working on pretty often.  A stray click can muck up your table.  If you save then you can reload your earlier work.
 
@@ -36,7 +36,7 @@ Keep in mind that your goal is to find the **minimum** space in the color cube. 
 
 Here is an example.  The GREEN here is fine for most environments.  Turns out that in the lab we can make it better, but at competition we often don't want it much greener than this.
 
-![Calibrating](qtgreen.tiff)
+![Calibrating](qtgreen.png)
 
 With the latest version of the Naos we now have two cameras. Ideally we would just make one color table that would work for each.  In practice the cameras are a little different and they see the world a little differently (i.e. the bottom camera is looking down and generally gets a darker image and sees lots of shadows). For now we create two color tables. Our current strategy is to first build a color table for the upper camera.  In general you should do this only using images from the upper camera. The one exception is with the ball.  The ball is so important that it is useful to have as many orange examples as possible. Once you are happy with the upper table save it. It is reasonable from here to use your sliders for the upper table as sliders to start work on the lower table (but give them a new name). With the lower camera we're really only looking for balls and the bottoms of goal posts so it is ok to overdo your colors a bit more than for the upper camera (you won't see crowds on the sidelines with the lower camera for example). Your main goal is really to make sure that the ball is always seen and that you can see the bottom of goalposts when the robot is right next to them.  So be sure that you have logs where the ball is very close to the robot, and ideally where the ball is as shadowed as possible.  Also you'll need images where the posts are literally right next to the robot (again shadowing is a good thing here).
  
