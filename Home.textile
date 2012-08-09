@@ -7,6 +7,12 @@ Without further ado, links!
 h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
+** [[Learning the Terminal]]
+** [[Setup a Computer and Compile Our Code]]
+** [[Learning Git]]
+** [[How to Take a log]]
+** [[Color Table Tutorial]]
+** "Go learn Python":http://docs.python.org/tutorial/
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
 ** [[Linux Setup]]
@@ -16,12 +22,8 @@ h2. Beginner stuff
 * [[The Big Picture]]
 * [[Writing Code]]
 * [[Practical Nao]]
-* [[Learning Git]]
 * [[C++ Guide]]
 * [[Qt Guide]]
-* [[How to Take a Log]]
-* [[How to Make a Color Table]]
-* [[Color Table Tutorial]]
 
 h2. Knowledge Base
 * [[Other teams]]
