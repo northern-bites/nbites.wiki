@@ -24,10 +24,6 @@ h2. Beginner stuff
 * [[C++ Guide]]
 * [[Qt Guide]]
 
-h2. Knowledge Base
-* [[Other teams]]
-* [[Useful articles]]
-
 h2. Overviews of the man major components
 * [[System Design]]
 * [[The Big Picture]]
@@ -73,6 +69,8 @@ h2. Useful References
 * [[Ground Truth with Kinect]]
 * [[Field Constants]]
 * [[Video Footage]]
+* [[Other teams]]
+* [[Useful articles]]
 * [[FAQ]] (Everything you ever wanted to know)
 
 h2. For Competition Setup
