@@ -19,7 +19,6 @@ h2. Beginner stuff
 ** [[Configuring Git]]
 ** [[Configuring Emacs]]
 ** [[Wired Connections on Linux]]
-* [[The Big Picture]]
 * [[Writing Code]]
 * [[Practical Nao]]
 * [[C++ Guide]]
@@ -31,6 +30,7 @@ h2. Knowledge Base
 
 h2. Overviews of the man major components
 * [[System Design]]
+* [[The Big Picture]]
 * [[Vision]]
 ** [[Line Detection]]
 ** [[Field Horizon and Convex Hull]]  
