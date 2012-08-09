@@ -1,7 +1,7 @@
 If you are having trouble streaming from a robot, make sure `USE_MEMORY` is `ON`, run `make clean` in `nbites/src/qtool` and do a hard restart of the robot. If all else fails, also try restarting your computer.
 
-### 1. Turn the robot on
-Make sure it is connected to the internet by doing `ping <robot name>.local` (without the `.local` if both the robot and your computer are on Robotics)
+### 1. Connect to a Robot
+Turn on the robot you want to use and make sure you are connected to it. See [[Connecting to a Robot]]
 
 ### 2. Compile your code
 cd into `nbites/src/man` and type `make atom`. 
