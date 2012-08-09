@@ -1,4 +1,3 @@
-
 ### If you don't have any programming experience
 You should take CS 101 in the near future to get some programming experience, and then go to the next step. Alternately, there are dozens of tutorials and books out there (and in the lab) that can help you get a grasp of C++.
 
@@ -8,7 +7,7 @@ Go to [the cplusplus language tutorial](http://www.cplusplus.com/doc/tutorial/) 
 and see if it makes sense to you.
 
 ### Coding style
-We try to abide to the K&R standard more or less with one **VERY IMPORTANT** exception:
+We try to abide to the [K&R](http://en.wikipedia.org/wiki/1_true_brace_style#K.26R_style) standard more or less with one **VERY IMPORTANT** exception:
 
 **We use 4 spaces instead of a tab**
 
