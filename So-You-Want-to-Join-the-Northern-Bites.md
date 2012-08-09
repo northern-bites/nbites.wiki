@@ -12,3 +12,5 @@ So you want to join the Northern Bites?  Good choice.  Here are some things to t
 
 **Are there other rules I should know?**  We're pretty serious about software engineering and management because we have found we have to be.  We have lots of strongly enforced guidelines regarding writing comments, how to get your code into what we will use on the robots, etc.  You'll find them in the wiki.  But be aware, an important part of being part of this team is that we are consistent about the good practices learned by everyone before us.
 
+
+SO! If you're ready to get started see [[Beginner's Guide]]
