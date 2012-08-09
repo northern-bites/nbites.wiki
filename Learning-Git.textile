@@ -86,6 +86,7 @@ h2. External Resources
 
 This page has some links to guides that will help you learn how to use git.
 
+* "Github training":https://github.com/training/free is a great site for new users and experienced users alike.
 * "Git Immersion":http://gitimmersion.com/index.html is a long walkthough. It guides you through several labs, teaching you commands as you go. It focuses on a lot of commands that aren't super useful, and leaves off some of the important ones, so it isn't a good reference once you have a sense of how to use git.
 * "Git Magic":http://www-cs-students.stanford.edu/~blynn/gitmagic/ch02.html is an overview of git.
 * "ProGit":http://progit.org/ is a free online book on "Effective Git Use."
