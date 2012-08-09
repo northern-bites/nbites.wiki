@@ -79,6 +79,11 @@ Colorize git:
 
 `$> git config --global color.status auto`
 
+On mac OS X, to be able to tab complete names of branches, remotes, and other names in git, download [this](https://robocup.bowdoin.edu/files/git/git-completion.sh) file and rename it (use the 'mv' command in the terminal) to ~/.git-completion.sh
+Then, add this line to your .bash_rc, .profile, .bash_profile, or equivalent:
+
+`source .git-completion.sh`
+
 ### Git branch in the prompt
 Check out [this gist](https://gist.github.com/3209638). This will colorize your prompt and put the current
 git branch in the prompt if you're in a git repository. See [this](https://wiki.archlinux.org/index.php/Color_Bash_Prompt) if you're interested in changing the colors.
