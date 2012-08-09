@@ -13,7 +13,9 @@ Some useful commands for the terminal are:
 * **grep** - the fastest way to find anything, e.g. `grep Robot *.java` would find all instances of "Robot" in every file ending in ".java"
 
 
-The best way to learn these is to try them out yourself! There are great tutorials and walkthroughs to help you first use the terminal [HERE](http://www.ee.surrey.ac.uk/Teaching/Unix/) . Tutorials 1-4 should be more than enough to get you started and only take a few minutes apiece. Once again, let a team member know when you complete the exercises / if you have any questions while you're working. Note that windows has different names for some commands. These commands will work on a Mac, but not on Windows. So if you have a Mac you can start practicing now by opening the Terminal application. Otherwise come into the lab to get a linux machine!
+The best way to learn these is to try them out yourself! There are great tutorials and walkthroughs to help you first use the terminal [HERE](http://www.ee.surrey.ac.uk/Teaching/Unix/) . Tutorials 1-4 should be more than enough to get you started and only take a few minutes apiece. The University of Surrey (that provide the tutorial) use a different system than is on Ubuntu. While almost all of the commands are the same, a few are slightly different, so if something doesn't do what you expect, talk to a team member about it.
+
+Once again, let a team member know when you complete the exercises / if you have any questions while you're working. Note that windows has different names for some commands. These commands will work on a Mac, but not on Windows. So if you have a Mac you can start practicing now by opening the Terminal application. Otherwise come into the lab to get a linux machine!
 
 
 If you want to learn more check out the [[Useful Unix]] page to learn more about the Unix environment (that's Mac and Linux among others).
