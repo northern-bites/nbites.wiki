@@ -11,7 +11,7 @@ A [linker](http://en.wikipedia.org/wiki/Linker_(computing)) is a program that ta
 Here's a pretty good short intro to gcc:
 http://www.cs.cf.ac.uk/Dave/C/node3.html
 
-The short story is that our build system uses the system's gcc for compiling and either the Aldebaran provided geode cross-compiler or a cross-compiler that we use ourselves (which is just a variant of i586-linux-gcc with -march-geode on), but we've ran code on the robot that's just been compiled natively on i686-linux before.
+The short story is that our build system uses the system's gcc for compiling and either the Aldebaran provided geode cross-compiler or a cross-compiler that we use ourselves (which is just a variant of i586-linux-gcc), but we've ran code on the robot that's just been compiled natively on i686-linux before.
 
 ### GCC flags
 CMake will generate most of the flags it passes to GCC automatically (like -I and -l flags), but allows the user to specify some flags manually as well. 
