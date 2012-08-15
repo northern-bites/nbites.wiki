@@ -71,6 +71,7 @@ h2. Useful References
 * [[Video Footage]]
 * [[Other teams]]
 * [[Useful articles]]
+* [[Adding Images to the Wiki]]
 * [[FAQ]] (Everything you ever wanted to know)
 
 h2. For Competition Setup
