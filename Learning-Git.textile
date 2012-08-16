@@ -46,7 +46,7 @@ p. A more in depth explanation of our rules is at [[Git Rules]]
 
 h2. Learn by Example
 
-p. Now we are going to learn the every day commands through an example. There are plenty of places you can find a list of the commands and their uses, but hopefully this example will provide a different insight.
+p. Now we are going to learn the every day commands through an example. There are plenty of places you can find a list of the commands and their uses (see below), but hopefully this example will provide a different insight.
 
 p. So let's suppose we want to work on a new kick for our robots. First CD into the nbites directory(repository). The first thing we want to do is make sure we have the latest master. To do this we must update our remotes (of which the northern-bites/nbites repository is one if you followed the instructions in [[Configuring Git]]) by running the command
 <pre><code>$> git remote update</code></pre>
