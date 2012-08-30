@@ -4,8 +4,9 @@ Once you have set up the computer go into the nbites/src/man directory and type
 `% make -j4`  
 The -j flag denotes how many threads to use. Depending on your processor you may want -j2 or -j7.
 
-This should compile the code. Ideally the code will compile correctly the first time! If it does then you can try to run the QTool! Try both 
+This should compile the code. Ideally the code will compile correctly the first time! If it does then you can try to run the QTool! Go into nbites/src/qtool (rather than man) and try both 
 
 `% make connect -j4` and
 `% make run -j4`     
+
 To run the main tool and the tool for connecting to a robot. Feel free to play around with them!
