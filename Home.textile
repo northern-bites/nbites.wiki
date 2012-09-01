@@ -13,6 +13,7 @@ h2. Beginner stuff
 ** [[How to Take a log]]
 ** [[Color Table Tutorial]]
 ** "Go learn Python":http://docs.python.org/tutorial/
+** "Go learn C++":http://www.cplusplus.com/doc/tutorial/introduction/
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
 ** [[Linux Setup]]
