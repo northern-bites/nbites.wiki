@@ -7,5 +7,4 @@ Write a program that asks the user to input information about one or more studen
 
 [This tutorial](http://www.cplusplus.com/doc/tutorial/basic_io/) should help you along your way. Once you have a working program, compare it to your Python program and think about the differences!
 
-@TODO: attach an answer.
-
+See [one answer](https://github.com/northern-bites/nbites/wiki/Students.cpp). Of course, there are many ways to write this!
