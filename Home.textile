@@ -15,13 +15,15 @@ h2. Beginner stuff
 ** "Go learn Python":http://docs.python.org/tutorial/
 ** "Go learn C++":http://www.cplusplus.com/doc/tutorial/introduction/
 ** [[Practice Python]]
-** [Practice C++](https://github.com/northern-bites/nbites/wiki/Practice-C-plus-plus)
+** "Practice C++":https://github.com/northern-bites/nbites/wiki/Practice-C-plus-plus
+
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
 ** [[Linux Setup]]
 ** [[Configuring Git]]
 ** [[Configuring Emacs]]
 ** [[Wired Connections on Linux]]
+
 * [[Writing Code]]
 * [[Practical Nao]]
 * [[C++ Guide]]
