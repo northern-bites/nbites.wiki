@@ -8,8 +8,8 @@ interpolation_time, interpolation, stiffness)
 
 Some tips:
 * Look at the [Aldebaran documentation](http://www.aldebaran-robotics.com/documentation/nao/hardware/kinematics/nao-joints-40.html) for joint angles. All of the angles specified above should make sense. If you don't know the login for this site, ask.
-* Interpolation time specifies how long the motors can take to get the robot to this specified position. Short motions can take less than a second, while longer or unsteady motions could take a couple of seconds.
-* Interpolation can be 1 (smoothed) or 0 (linear). Test them out to see what they do.
+* Interpolation time specifies how long the motors can take to get the robot to this specified position. Short motions can take less than a second, while longer or careful motions could take a couple of seconds.
+* Interpolation can be 1 (smoothed) or 0 (linear). Test these out to see what they do.
 * Stiffness specifies how much "give" the joints should have. Normal is usually okay.
 
 ## Your Assignment
