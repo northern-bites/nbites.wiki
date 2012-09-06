@@ -16,6 +16,7 @@ h2. Beginner stuff
 ** "Go learn C++":http://www.cplusplus.com/doc/tutorial/introduction/
 ** [[Practice Python]]
 ** "Practice C++":https://github.com/northern-bites/nbites/wiki/Practice-C-plus-plus
+** [[Make a Motion]]
 
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
