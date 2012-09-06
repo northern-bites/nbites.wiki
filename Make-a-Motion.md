@@ -15,4 +15,6 @@ Some tips:
 ## Your Assignment
 Make the robot dance! [This](https://raw.github.com/wiki/northern-bites/nbites/dance.mp4) is an example of a robotic interpretation of the macarena. Either create your own version of the macarena or find another fun dance and implement it with joint angles.
 
+See the joint angles for the dance in the video [here](https://raw.github.com/wiki/northern-bites/nbites/Macarena.py).
+
 *Caveat: Weird joint angles are a very good way to break robots. Please be careful that the joint angles you choose are possible without straining the Nao's motors.*
