@@ -21,11 +21,24 @@ where `<IP>` is your static IP, `<netmask>` is usually either 255.255.255.0 or 2
 
 Once done making your changes, you will need to restart the wireless daemon for you changes to take effect. Either restart the robot (not just naoqi), or become root and run `/etc/init.d/utwireless restart`. If you messed something up on a previous try, the system may be unable to restart the daemon, so delete the suggested file in `/var/run` and try again.
 
-## utwired-FIXME
+## utwired
 
-Not right:
-It should be unnecessary to ever change this file.
+If we are at competition and want to use direct computer-to-head connections, the start function should be:
 
+`start() {`  
+  `ifconfig eth0 11.0.1.5 netmask 255.255.255.0`  
+  `route add -net default gw 11.0.1.1`  
+  `ifconfig eth0 up`  
+`}`
+
+If we are in the lab and want to use DHCP, the start function should be:
+
+`start() {`
+  `dhclient eth0`		
+  `ifconfig eth0 up`
+`}`
+
+The rest of the file should be ok!
 ##wpa_supplicant.conf
 
 It is now unnecessary to change this file manually, simply use the script `change_ssid.sh` in `/util/scripts`. The script takes the arguments of the robot you wish to change the wireless networks settings of (or `all` for every connected robot the script can find), the SSID to set as preferred, and optionally the password for that network.
