@@ -26,7 +26,7 @@ Once done making your changes, you will need to restart the wireless daemon for 
 If we are at competition and want to use direct computer-to-head connections, the start function should be:
 
 `start() {`  
-  `ifconfig eth0 <this-robot's-ip> netmask 255.255.255.0`  
+  `ifconfig eth0 11.0.1.5 netmask 255.255.255.0`  
   `route add -net default gw 11.0.1.1`  
   `ifconfig eth0 up`  
 `}`
