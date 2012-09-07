@@ -1,17 +1,9 @@
 ### Setting up a link
-Connecting to a robot from your computer is very important. As of now we are only able to connect by plugging directly into the robot. To do that we need to create a new Network Connection. 
-
-* Click on the wifi/ethernet symbol on the top bar and select Edit Connections
-* Select the Wired tab and select add
-* Type a Connection name (ie RoboLink etc)
-* Select IPv4 Settings and change the method to Manual
-* Select add and set the values as follows: Address - 11.0.1._ where _ is from 1-255, Netmask 255.255.255.0 and Gateway is 0.0.0.0
-* Save and then select that connection
+Connecting to a robot from your computer is very important. See [[Wired Connections on Linux]] for information about the ways we connect to the robots. If you're in the lab, see "Usually."
 
 To test if the connection is working try pinging the robot
 
-`ping wash.local`
-
+`ping <robot-name>.local`
 
 If that works then you're good to try and connect.
 
