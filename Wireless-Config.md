@@ -33,9 +33,9 @@ If we are at competition and want to use direct computer-to-head connections, th
 
 If we are in the lab and want to use DHCP, the start function should be:
 
-`start() {`
-  `dhclient eth0`		
-  `ifconfig eth0 up`
+`start() {`  
+  `dhclient eth0`  		
+  `ifconfig eth0 up`  
 `}`
 
 The rest of the file should be ok!
