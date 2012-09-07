@@ -17,5 +17,5 @@ SSH or Secure SHell is a network protocol which allows data to be exchanged betw
 
 To load the tools go to ~/nbites/src/qtool and type `make connect` or `make run`
 
-Go to the Data Loader tab after loading the Connect Tool or Normal Tool. You need to find out the IP Address of the robot that you want to connect to, so while ssh'd into the robot use the `ifconfig` command to find its IP. Then enter the IP where it says 'Enter dotted IPv4 address' and then press Connect! It now should be streaming from the robot if you go to other tabs.
+Go to the Data Loader tab after loading the Connect Tool or Normal Tool. If you're using a normal connection, it may list your robot's name here. You can click on it. Otherwise, you need to find out the IP Address of the robot that you want to connect to, so while ssh'd into the robot use the `ifconfig` command to find its IP. Then enter the IP where it says 'Enter dotted IPv4 address' and then press Connect! It now should be streaming from the robot if you go to other tabs.
 
