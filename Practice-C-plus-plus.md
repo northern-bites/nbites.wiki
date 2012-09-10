@@ -1,4 +1,4 @@
-C++ is a very powerful language with a lot of syntax and features. This assignment introduces you to some of the core functionality. You can ask any team member if you are having trouble or just want to learn more about C++.
+C++ is a very powerful language with a lot of syntax and features. This assignment introduces you to some of the core functionality. You can ask any team member if you are having trouble or just want to learn more about C++. See [this C resource](http://cslibrary.stanford.edu/101/) if you want to learn more about some of C++'s features; since C++ was built on top of C, they share a lot of syntax.
 
 ##Your Assignment
 You will re-implement the same program as the [[Practice Python]] assignment. That is: 
