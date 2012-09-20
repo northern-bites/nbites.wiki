@@ -24,7 +24,7 @@ Have a look around and get an idea of the kinds of things the QTool is used for 
 ###Your Assignment
 As you've seen, most of the functions in the QTool involve loading, viewing and manipulating captured data. You'll be creating a new, basic module that includes some of this functionality. 
 
-Your assignment is to create a new QTool tab which, after loading a log in the Data Loader, will allow you to display what the robot sees and scan through the images in the vision log using the forward and back buttons. This functionality is already in the Log Viewer and Memory Viewer, but those classes include MANY things which you won't need. It may be still be instructional to start by looking at those classes.
+Your assignment is to create a new QTool tab which, after loading a log in the Data Loader, will allow you to display what the robot sees and scan through the images in the vision log using the forward and back buttons. This functionality is already in the Log Viewer and Vision Viewer, but those classes include MANY things which you won't need. It may be still be instructional to start by looking at those classes.
 
 You can find an example of a successfully completed assignment in the attached files at the end of this page.
 
