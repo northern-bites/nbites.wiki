@@ -26,12 +26,11 @@ As you've seen, most of the functions in the QTool involve loading, viewing and 
 
 Your assignment is to create a new QTool tab which, after loading a log in the Data Loader, will allow you to display what the robot sees and scan through the images in the vision log using the forward and back buttons. This functionality is similar to that in MemoryViewer, but that class includes many things which you won't need. Still, it may be instructional to start there.
 
-You can find an example of a successfully completed assignment by adding a Git remote to 
-
+You can find an example of a successfully completed assignment in the attached files at the end of this page.
 
 
 ###Tips
 * You'll need to add your module to QTool.cpp
-* You'll need to add your source code to the proper CMakeLists.txt
-* You'll need to become familiar with several useful QTool classes written by Bites of yore, including BMPImageViewer.
+* You'll need to add your source code and headers to the proper CMakeLists.txt
+* You'll need to become familiar with several useful QTool classes written by Bites of yore, including BMPImageViewer
 * You'll need some data, if you want to view it. Cd to `~/nbites/data/logs`. There's a script there for downloading data from our server. Run `./sync down 120-2012`, which will download plenty of data to get you started.
