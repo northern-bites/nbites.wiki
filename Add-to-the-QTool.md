@@ -22,3 +22,11 @@ and then run `make -j[that number]`
 Have a look around and get an idea of the kinds of things the QTool is used for - mostly offline data viewing and manipulation. You'll also want to get an idea of what modules in the QTool look like in code. Pick a tab in the QTool, then open up src/qtool/QTool.cpp. You'll find an indication of what the source file  behind that module is, and what "namespace" (folder) to find it in. For example, the "Field Viewer" tab is an object of type `FieldViewer`, and is located in namespace `viewer`. Find the source for a tab of your choice there, and explore a functioning Qt module. You can even try changing some things in the source file (make a new git branch first!) and compiling to see how your changes affect the GUI.
 
 ###Your Assignment
+As you've seen, most of the functions in the QTool involve loading, viewing and manipulating captured data. You'll be creating a new, basic module that includes some of this functionality.
+
+
+
+###Tips
+* You'll need to add your module to QTool.cpp
+* You'll need to add your source code to the proper CMakeLists.txt
+* You'll need some data, if you want to view it. Cd to `~/nbites/data/logs`. There's a script there for downloading data from our server. Run `./sync down 120-2012`, which will download plenty of data to get you started.
