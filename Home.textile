@@ -7,6 +7,7 @@ Without further ado, links!
 h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
+** [[Newbie Exercises]]
 ** [[Learning the Terminal]]
 ** [[Setup a Computer and Compile Our Code]]
 ** [[Learning Git]]
