@@ -8,17 +8,6 @@ h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
 ** [[Newbie Exercises]]
-** [[Learning the Terminal]]
-** [[Setup a Computer and Compile Our Code]]
-** [[Learning Git]]
-** [[How to Take a log]]
-** [[Color Table Tutorial]]
-** "Go learn Python":http://docs.python.org/tutorial/
-** "Go learn C++":http://www.cplusplus.com/doc/tutorial/introduction/
-** [[Practice Python]]
-** "Practice C++":https://github.com/northern-bites/nbites/wiki/Practice-C-plus-plus
-** [[Make a Motion]]
-** [[Add to the QTool]]
 
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
