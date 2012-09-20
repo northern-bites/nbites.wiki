@@ -7,8 +7,8 @@ The QTool utilizes Qt, a graphical application framework from the friendly folks
 
 Qt is covered more in-depth on or [Qt guide] page, so before you get started with the QTool, read up on Qt and its capabilities there. Consider doing the linked Qt tutorial if this is your first time using a graphical C++ library.
 
-### Explore the QTool
-You're now ready to have a look around the QTool, see what it does and what you can add to it. To start the QTool, `cd` to `nbites/src/qtool` and then execute the following:
+### Compile the QTool
+You're now ready to have a look around the QTool, see what it does and what you can add to it. To start the QTool, `cd` to `~/nbites/src/qtool` and then execute the following:
 
 `make run`
 
@@ -16,4 +16,9 @@ This tells the C++ compiler to build and run all of the QTool code. If this is t
 
 `cat /proc/cpuinfo | grep processor | wc -l`
 
-and then run `make -j[that number]`.
+and then run `make -j[that number]`
+
+###Exploring the QTool
+Have a look around and get an idea of the kinds of things the QTool is used for - mostly offline data viewing and manipulation. You'll also want to get an idea of what modules in the QTool look like in code. Pick a tab in the QTool, then open up src/qtool/QTool.cpp. You'll find an indication of what the source file  behind that module is, and what "namespace" (folder) to find it in. For example, the "Field Viewer" tab is an object of type `FieldViewer`, and is located in namespace `viewer`. Find the source for a tab of your choice there, and explore a functioning Qt module. You can even try changing some things in the source file (make a new git branch first!) and compiling to see how your changes affect the GUI.
+
+###Your Assignment
