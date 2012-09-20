@@ -9,7 +9,7 @@ A good intro to Qt and its capabilities can be found [here](http://www.digitalfa
 Chapter 1, 2 and 3 are a must. For a tutorial exercise, check out Chapter 6. Chapters 8 to 14 cover more advanced really cool functionality.
 
 If you ever need help with the Qt API, just google for the class name you want to find out about
-(e.g. QSlider) and the first page is usually it.
+(e.g. QSlider) and the first page is usually it. Tons of useful information can also be found on the [Qt Docs](http://qt-project.org/doc/qt-4.8/).
 
 Check out [[Qt Tips]] for some tips for using Qt.
 Also check out our page on the [[QTool]] to dive into things.
