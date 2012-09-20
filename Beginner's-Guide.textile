@@ -16,12 +16,4 @@ p. Learning everything you need to know can be tricky so there are 6 tutorials/l
 
 h2. Newbie Course!
 
-# [[Learning the Terminal]]
-# [[Setup a Computer and Compile Our Code]]
-# [[Learning Git]]
-# [[How to Take a log]]
-# [[Color Table Tutorial]]
-# "Go learn Python":http://docs.python.org/tutorial/
-# "Go learn C++":http://www.cplusplus.com/doc/tutorial/introduction/
-# [[Practice Python]]
-# [[Practice C++]]
+p. We have developed a "course", really just a bunch of exercises and tasks, to help you get started with our system and the robots. The goal is to teach you the basics of what you need to know to start doing some cool work. Head on over to [[Newbie Exercises]] and get started when you're ready.
