@@ -11,3 +11,4 @@ Welcome to the exercises page! Here we will link you to all the useful things we
 * [Practice C++](https://github.com/northern-bites/nbites/wiki/Practice-C-plus-plus)
 * [[Make a Motion]]
 * [[Add to the QTool]]
+* [[Make a Behavior]]
