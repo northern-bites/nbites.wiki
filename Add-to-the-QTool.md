@@ -34,3 +34,15 @@ You can find an example of a successfully completed assignment in the attached f
 * You'll need to add your source code and headers to the proper CMakeLists.txt
 * You'll need to become familiar with several useful QTool classes written by Bites of yore, including BMPImageViewer
 * You'll need some data, if you want to view it. Cd to `~/nbites/data/logs`. There's a script there for downloading data from our server. Run `./sync down 120-2012`, which will download plenty of data to get you started.
+
+
+###Answers
+[~/nbites/src/qtool/QTool.cpp](https://raw.github.com/wiki/northern-bites/nbites/QtDemo/QTool.cpp) 
+
+[~/nbites/src/qtool/QTool.h](https://raw.github.com/wiki/northern-bites/nbites/QtDemo/QTool.h) 
+
+[~/nbites/src/qtool/viewer/CMakeLists.txt](https://raw.github.com/wiki/northern-bites/nbites/QtDemo/CMakeLists.txt) 
+
+[~/nbites/src/qtool/viewer/QtDemo.cpp](https://raw.github.com/wiki/northern-bites/nbites/QtDemo/viewer/QtDemo.cpp) 
+
+[~/nbites/src/qtool/viewer/QtDemo.h](https://raw.github.com/wiki/northern-bites/nbites/QtDemo/viewer/QtDemo.h) 
