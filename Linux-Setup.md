@@ -2,7 +2,7 @@ If you need to install Ubuntu first, start with [[Installing Linux]] to see how 
 
 __NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. (It is possible to run our code on a 64-bit machine... See [[Tips for 64-Bit Linux]] and good luck.)
 
-# For Minimal Work #
+# How To Set Up#
 
 Install Git (and gitk, a useful GUI):
 
@@ -16,9 +16,7 @@ Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [na
 
 This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
 
-# Otherwise #
-
-A more detailed walkthrough... (no guarantees; we recommend the set-up script).
+# A (slightly out of date) Description of The Above Script: #
 
 ## 1. Install Necessary Packages ##
 
