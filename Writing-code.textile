@@ -8,6 +8,7 @@ Among the things that we require is that you write according to the Northern Bit
 ** Smart indent, using 4 spaces
 ** NOTE: many editors (i.e. emacs) will pretend that tabs are spaces.
 ** Highlight trailing whitespace.  When you see this, delete it!
+** DON'T INDENT NAMESPACES. Please.
 * We have an emacs configuration file set up for this already "here":nbites.emacs . Save this file in your home folder as .emacs and everything should be taken care of.
 * Compound statements should **always** be bracketed, even one liners. It saves debugging errors later, especially by someone that didn't write the original code.
 * Stick to one statement per line.
