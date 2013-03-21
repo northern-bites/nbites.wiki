@@ -1,5 +1,5 @@
 ## 1. Flash USB Key ##
-Download the nao-flasher from [here](https://robocup.bowdoin.edu/files/software/nao/). Extract it; it doesn't matter where you put it. From [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/), choose the latest version of Naoqi and download the correct system image from that version's folder. If you are updating an old (V3) Nao, choose the geode-system-image. The V4 Naos require the atom-system-image. DO NOT extract this file; leave it archived.
+Download the nao-flasher from [Aldebaran's site](http://users.aldebaran-robotics.com/index.php?option=com_docman). Extract it; it doesn't matter where you put it. From [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/), choose the latest version of Naoqi and download the correct system image from that version's folder. If you are updating an old (V3) Nao, choose the geode-system-image. The V4 Naos require the atom-system-image. DO NOT extract this file; leave it archived.
 
 Insert the USB stick, then go to the folder containing the flasher and run:
 
