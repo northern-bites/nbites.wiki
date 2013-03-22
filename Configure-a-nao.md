@@ -37,7 +37,7 @@ Cd into the nbites/util/scripts directory and run:
 
 `$> ./copy-files.sh <robot IP> <username>`
 
-This script will copy a bunch of important files into the home folder on the robot. *If you're setting up a brand-new Nao or doing a factory reset:* remember that the robot has just been flashed so its IP is nao.local (if it is plugged into ethernet). If you're just updating, then the hostname does not get overridden, so the IP will be `<robot-name>.local`. The username and password are the default at this point. 
+This script will copy a bunch of important files into the home folder on the robot. *If you're setting up a brand-new Nao or doing a factory reset:* remember that the robot has just been flashed so its IP is nao.local (if it is plugged into ethernet). If you're just updating, then the hostname does not get overridden, so the IP will be `<robot-name>.local`. The username and password are the default at this point (nao for both). 
 
 ## 5. Run setup-robot
 
