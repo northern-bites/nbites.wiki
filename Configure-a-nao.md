@@ -41,7 +41,7 @@ This script will copy a bunch of important files into the home folder on the rob
 
 ## 5. Run setup-robot
 
-SSH into the robot (still using the link-local only connection). Run `su` to become root (check the docs or ask about the password) and then run:
+SSH into the robot (still using the link-local only connection). Run `su` to become root (check the docs, ask about the password, or look on the password sheet in the lab) and then run:
 
 `$> ./setup-robot.sh <new hostname>`  
 
