@@ -15,7 +15,7 @@ To maintain consistency in our codebase, you should create a tests folder in eac
 3. Link the libraries with target_link_libraries(). This should take in the modules library name, the executable, pthread (required for google tests), and googletest library aka ${GTEST_LIBRARY}
 4. Next add a test with add_test(). This should take two arguments, the name of the test and the executable. It's ok to use the same name for both since one is a string and one is an executable, and cmake is whicked smaht. So an example would be `add_test(some_module_test   \n   some_module_test)`
 5. Finally add the custom target for your test using add_custom_target() this should take in the custom target and your test, ie `add_custom_target(mytarget   \n   DEPENDS some_module_test)`
-6. Now you're done with the modules CMakeList, and you just need the Makefile to run your target. There is probably a better way to do this, but for now we'll assume you only want to run 1 test at a time. To run that test, go to src/man/Makefile and change two things. One, under the .PHONY: test decleration, where it says $(MAKE) ____ -C, change whatever is in the _____ to your custom target. 
+6. Now you're done with the modules CMakeList, and you just need the Makefile to run your target. There is probably a better way to do this, but for now we'll assume you only want to run 1 test at a time. To run that test, go to src/man/Makefile and change two things. Search for 'check' and replace check with your custom target.
 
 7. You're done!!
 
