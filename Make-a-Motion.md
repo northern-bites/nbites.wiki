@@ -1,4 +1,4 @@
-All of our kicks and the two standups are "SweetMoves," the Northern Bites name for scripted motions. What this means is that they are simply tuples of tuples of joint angles. That is, we specify exactly what angle each joint should have for every important stage of a complex motion. These lists can be found in [motion/SweetMoves.py](https://github.com/northern-bites/nbites/blob/master/src/man/motion/SweetMoves.py). They take the following form:
+All of our kicks and the two standups are "SweetMoves," the Northern Bites name for scripted motions. What this means is that they are simply tuples of tuples of joint angles. That is, we specify exactly what angle each joint should have for every important stage of a complex motion. These lists can be found in [behavior/SweetMoves.py](https://github.com/northern-bites/nbites/blob/master/src/man/behaviors/SweetMoves.py). They take the following form:
 
 ((LShoulderPitch, LShoulderRoll, LElbowYaw, LElbowRoll),  
 (LHipYawPitch, LHipRoll, LHipPitch, LKneePitch, LAnklePitch, LAnkleRoll),  
