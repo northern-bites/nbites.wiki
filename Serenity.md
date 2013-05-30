@@ -1,0 +1,3 @@
+Serenity is the team's Continuous Integration Framework. It automates several tools that we use when building and testing code so that developers can be confident that Pull Requests have code that works.
+
+Serenity runs on the Dell tower in the lab and continuously monitors GitHub for new Pull Requests. When it finds a new one, i.e. one that doesn't have anything other than a pending status on it, Serenity will run several scripts to test the Pull Request. It only tests the commit at the Head of the Pull request and will post a success or failure on that commit only. The GitHub API only allows statuses to be posted to commits and the Head is the only commit we care about.
