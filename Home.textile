@@ -57,6 +57,7 @@ h2. Support Systems
 * [[Overseer]]
 * [[Threads]]
 * [[Testing]]
+* [[Serenity]]
 
 h2. Useful References
 * [[Configure a Nao]]
