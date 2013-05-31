@@ -5,9 +5,7 @@ Insert the USB stick, then go to the folder containing the flasher and run:
 
 `$> sudo ./flasher`
 
-Provide the path to the system image you downloaded (opennao-atom-system-image... ) and to the USB stick (probably Kingmax 2GB...).
-
-DO NOT select "Factory reset." Not necessary and just takes a lot longer.
+Provide the path to the system image you downloaded (opennao-atom-system-image... ) and to the USB stick (probably Kingmax 2GB...). Select "Factory reset."
 
 Click "Write" to run the flasher.
 
