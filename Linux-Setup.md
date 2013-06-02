@@ -14,7 +14,7 @@ The following script will take care of the name/email section of configuring git
 
 `$> git clone <your-github-remote>`  
 
-Where <your-github-remote> is git://github.com/<your-github-username>/nbites.git if you've forked this repository.
+Where <your-github-remote> is git://github.com/<your-github-username>/nbites.git if you've forked this repository; see [[Configuring Git]] to get this all set up.
 
 ### 3. Run linux_setup.sh ###
 
