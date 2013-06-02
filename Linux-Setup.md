@@ -1,6 +1,6 @@
-If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out virtual solutions such as Parallels to get Ubuntu running under your current OS. Make sure you have at least version 10.10 (Maverick Meerkat).
+If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out virtual solutions such as Parallels to get Ubuntu running under your current OS. Make sure you have at least version 11.10.
 
-__NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. (It is possible to run our code on a 64-bit machine... See [[Tips for 64-Bit Linux]] and good luck.)
+__NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. (It is possible to run our code on a 64-bit machine, but you're on your own. Good luck!)
 
 # How To Set Up#
 
@@ -10,13 +10,16 @@ Install Git (and gitk, a useful GUI):
 
 The following script will take care of the name/email section of configuring git, but if you want further customization (and you do) see: [[Configuring Git]].
 
-Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (ex. 1.12.3)
+Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of June 2013, 1.14.3)
 
 `$> ./linux_setup.sh [naoqi version]`
 
 This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
 
-# A (slightly out of date) Description of The Above Script: #
+# A Description of The Above Script: #
+
+We wrote the linux_setup script to make the rather complicated setup process automated. The steps below
+describe what it actually does to your computer. You can also check out the code itself.
 
 ## 1. Install Necessary Packages ##
 
