@@ -22,22 +22,15 @@ Make sure to have the Nao plugged into the ethernet so that it will come up on t
 
 You can take the USB stick out after the robot has booted and says that the update was completed successfully. 
 
-## 3. Download Files 
-Use nbites/util/scripts/download-files.sh to download the audio files, libraries, and autoload.ini files needed for the Nao. It will place the libraries in nbites/lib/, the audio files in util/audio/, and other config files in util/config. Aka:
-
-`$> ./download-files.sh <bowdoin-username>`
-
-Note: You can skip downloading if you have already downloaded the files.
-
-## 4. Run copy-files
+## 3. Run copy-files
 
 Cd into the nbites/util/scripts directory and run: 
 
 `$> ./copy-files.sh <robot IP> <username>`
 
-This script will copy a bunch of important files into the home folder on the robot. *If you're setting up a brand-new Nao or doing a factory reset:* remember that the robot has just been flashed so its IP is nao.local (if it is plugged into ethernet). If you're just updating, then the hostname does not get overridden, so the IP will be `<robot-name>.local`. The username and password are the default at this point (nao for both). 
+This script will download a bunch of important files from the Robocup server then copy them into the home folder on the robot. *If you're setting up a brand-new Nao or doing a factory reset:* remember that the robot has just been flashed so its IP is nao.local (if it is plugged into ethernet). If you're just updating, then the hostname does not get overridden, so the IP will be `<robot-name>.local`. The username and password are the default at this point (nao for both). 
 
-## 5. Run setup-robot
+## 4. Run setup-robot
 
 SSH into the robot (still using the link-local only connection). Run `su` to become root (check the docs, ask about the password, or look on the password sheet in the lab) and then run:
 
