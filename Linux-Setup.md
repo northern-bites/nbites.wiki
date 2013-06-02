@@ -4,17 +4,27 @@ __NOTE:__ We do not support 64-bit Linux! The setup process described below will
 
 # How To Set Up#
 
-Install Git (and gitk, a useful GUI):
+### 1. Install Git ###
 
 `$> sudo apt-get install git-core gitk`
 
 The following script will take care of the name/email section of configuring git, but if you want further customization (and you do) see: [[Configuring Git]].
+
+### 2. Clone Our Code ###
+
+`$> git clone <your-github-remote>`  
+
+Where <your-github-remote> is git://github.com/<your-github-username>/nbites.git if you've forked this repository.
+
+### 3. Run linux_setup.sh ###
 
 Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of June 2013, 1.14.3)
 
 `$> ./linux_setup.sh [naoqi version]`
 
 This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
+
+### 4. Build protobuf dependencies ###
 
 Once the script has run, you can attempt to compile our robot code and offline tools. Do the following:
 
@@ -118,5 +128,4 @@ So create a file in nbites/lib called "nbites.bash" which should contain the fol
 `export AL_DIR=<path-to-naoqi-sdk>`  
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-nbites-dir>/ext/lib`  
 `export PATH=$nbites_dir/ext/bin:$PATH`  
-
 
