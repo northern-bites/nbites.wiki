@@ -49,9 +49,36 @@ The script installs all of these en masse, but you can get any of them individua
 
 `$> sudo apt-get install <package-name>`
 
-## 2. Setup Your .bashrc ##
+## 2. Get the NaoQi SDK ##
 
-Add the following line to ~/.bashrc:
+Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/).
+It will be in a folder by version number, and you want the file named naoqi-sdk-...-tar.gz.
+
+Extract this file and move it to a suitable place, usually nbites/lib/naoqi-sdk-[version]-linux. This location may change based on personal preference. In other words, run, in the directory where you downloaded the file
+
+`$> tar -xvzf [filename].tar.gz`
+
+Then move the file using
+
+`$> mv [extracted file] <path-to-nbites-dir>/lib/naoqi-sdk-[version]-linux`  
+
+
+## 3. Get the Cross Toolchain ##
+Download the latest toochain from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/). It will be in a folder by version number, and you want the file named nbites-atom-toolchain-...-tar.gz.
+
+Extract this file and move it to nbites/lib/atomtoolchain. In other words, run, in the directory where you downloaded the file
+
+`$> tar -xvzf [filename].tar.gz`
+
+Then move the file using
+
+`$> mv [extracted file] <path-to-nbites-dir>/lib/atomtoolchain`  
+
+It must be exactly in this place with the correct name for the build system to find it!
+
+## 4. Setup Your .bashrc ##
+
+Now that we have the dependencies, your computer needs to know how to find them. Add the following line to ~/.bashrc:
  
 `source /home/ecat/nbites/lib/nbites.bash`
 
@@ -67,33 +94,5 @@ So create a file in nbites/lib called "nbites.bash" which should contain the fol
 `export AL_DIR=<path-to-naoqi-sdk>`  
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-nbites-dir>/ext/lib`  
 `export PATH=$nbites_dir/ext/bin:$PATH`  
-
-## 3. Get the NaoQi SDK ##
-
-Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/).
-It will be in a folder by version number, and you want the file named naoqi-sdk-...-tar.gz.
-
-Extract this file and move it to a suitable place, usually nbites/lib/naoqi-sdk-[version]-linux. This location may change based on personal preference. In other words, run, in the directory where you downloaded the file
-
-`$> tar -xvzf [filename].tar.gz`
-
-Then move the file using
-
-`$> mv [extracted file] <path-to-nbites-dir>/lib/naoqi-sdk-[version]-linux`  
-
-
-## 4. Get the Cross Toolchain ##
-Download the latest toochain from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/). It will be in a folder by version number, and you want the file named nbites-atom-toolchain-...-tar.gz.
-
-Extract this file and move it to nbites/lib/atomtoolchain. In other words, run, in the directory where you downloaded the file
-
-`$> tar -xvzf [filename].tar.gz`
-
-Then move the file using
-
-`$> mv [extracted file] <path-to-nbites-dir>/lib/atomtoolchain`  
-
-It must be exactly in this place with the correct name for the build system to find it!
-
 
 
