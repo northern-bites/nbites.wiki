@@ -93,7 +93,7 @@ Then move the file using
 
 `$> mv [extracted file] <path-to-nbites-dir>/lib/atomtoolchain`  
 
-It must be exactly in this place with the correct name for the build systemto find it!
+It must be exactly in this place with the correct name for the build system to find it!
 
 
 
