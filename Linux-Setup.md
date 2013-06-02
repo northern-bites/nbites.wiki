@@ -16,6 +16,30 @@ Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [na
 
 This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
 
+Once the script has run, you can attempt to compile our robot code and offline tools. Do the following:
+
+`$> cd <path-to-nbites-folder>/nbites/src/man`  
+`$> make cross`
+
+Navigate to the BUILD_PROTOBUF option and hit enter to turn it ON.
+
+`$> make`
+
+This will build the Google protobuf dependency of our code base (for cross compilation). The next time you build, you can either turn this option off or
+
+`$> make clean`  
+
+before building so that you don't have to rebuild this library every time. The same thing has to be done for the tool the first time you build it:
+
+`$> cd <path-to-nbites-folder>/nbites/src/tool`  
+`$> make config`
+
+Turn on the BUILD_PROTOBUF option here, then
+
+`$> make`
+
+You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder, and you can turn off the BUILD_PROTOBUF option.
+
 # A Description of linux_setup.sh: #
 
 We wrote the linux_setup script to make the rather complicated setup process automated. The steps below
