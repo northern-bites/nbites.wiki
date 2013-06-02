@@ -16,7 +16,7 @@ Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [na
 
 This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
 
-# A Description of The Above Script: #
+# A Description of linux_setup.sh: #
 
 We wrote the linux_setup script to make the rather complicated setup process automated. The steps below
 describe what it actually does to your computer. You can also check out the code itself.
