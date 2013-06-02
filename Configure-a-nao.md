@@ -38,7 +38,7 @@ SSH into the robot (still using the link-local only connection). Run `su` to bec
 
 This will move all of the files to their correct places, set up nbites system config, set the hostname, and give you a chance to set the password for the nao user. Please use the usual. It will tell you that you're providing a BAD PASSWORD, but this is ok. Ignore it.
 
-## 6. Reboot
+## 5. Reboot
 
 Reboot the robot just to make sure everything looks good. You should now be able to log in as usual, ie ssh nao@\<robot-name\> .local, using the normal password.
 
@@ -49,16 +49,18 @@ The copy-files.sh script just copies all of the necessary robot files into the h
 
 setup-robot.sh does all of the real work. It needs to be run as root on the robot so that it can get into the robot's system files and also access the nao user's files... these are on separate partitions. 
 
-First it makes an ~/nbites directory, with subdirectories audio, frames, and log, which will hold our libraries and python code, audio files, and logs. When we do `make install`, the code is configured to copy files into nbites/lib on the robot, so we need these folders set up. Also, some unnecessary folders that come on the robot are removed.
+First it makes an ~/nbites directory, with subdirectories audio and log, which will hold our C++ library and Python code (when installed), audio files, and logs. When we do `make install`, the code is configured to copy files into nbites/lib on the robot, so we need the nbites folder set up and ready.
 
-Audio files go into the nbites/audio directory. Note that we sometimes use these audio files, sometimes the files that come with Nao, and sometimes the Speech functionality. It would be nice to clean this up.
+Audio files go into the nbites/audio directory.
 
-Some libraries that we need are not included on the robot; these include boost python and protobufs. We copy these into /usr/lib, and on Nao V3, we also put the improved camera driver into place. It's not needed on V4.
+Some libraries that we need are not included on the robot; these include boost python and protobufs. We copy these into /usr/lib. These were manually cross-compiled for the robot by hardworking team members. Note that if the Boost or protobuf version is ever changed, you will need to keep these up to date!
 
-After moving these files, the script updates the hostname (saved in /etc/hostname) and adds some lines to the /etc/profile. These lines alias `naolog`  to `tail -f /home/nao/nbites/log/nblog` so that the output of our log file is displayed as the robot runs. We also unlimit the maximum size of core files here.
+We also use B-Human's version of the mt9m114 camera driver, and this gets put into the Nao's video drivers folder. This .ko file was obtained by compiling the Nao's kernel based on tips from [here](http://www.tzi.de/spl/bin/view/Website/OpenSource), with the mt9m114.c file replaced with B-Human's new version.
 
-We have our own versions of some of the services scripts (for naoqi especially), so those get copied into /etc/init.d.
+After moving these files, the script updates the hostname (saved in /etc/hostname) and adds some lines to the /etc/profile. These lines alias `naolog`  to `tail -f /home/nao/nbites/log/nblog` so that the output of our log file is displayed as the robot runs and `done` to `sudo shutdown -h now && exit` for simplicity. We also unlimit the maximum size of core files here.
 
-The autoload.ini files specify which modules are loaded by naoqi; we replace the given system one (/etc/naoqi/autoload.ini) and user one (~/naoqi/preferences/autoload.ini) so that Aldebaran modules that aren't needed or that interfere with our code aren't loaded and our own module is. See [this](http://www.aldebaran-robotics.com/documentation/dev/cpp/tutos/create_module.html#how-to-start-a-local-module). 
+We have our own versions of naoqi's service script, so that gets copied into /etc/init.d. It simply replaces Aldebaran's start command with one that pipes output into our nblog. Look at this file and you will see the lines that got commented out and replaced.
+
+The autoload.ini files specify which modules are loaded by naoqi; we replace the given system one (/etc/naoqi/autoload.ini) and user one (~/naoqi/preferences/autoload.ini) so that Aldebaran modules that aren't needed or that interfere with our code aren't loaded and our own module is. See [this](http://www.aldebaran-robotics.com/documentation/dev/cpp/tutos/create_module.html#how-to-start-a-local-module). Aldebaran says not to do this, but they run a lot of useless code by default. The only Aldebaran modules we leave running are albase and alconnectionmanager, so that the Wifi lists on the Nao's web pages get populated correctly.
 
 Finally, the script gives the user a chance to set the password for the robot.
