@@ -1,7 +1,7 @@
 We sometimes need to connect to a robot via ethernet straight from our computer to the robot. On Linux, you can create connections that the Nao will accept so you can install, ssh, and link with the QTool! 
 
 ##Usually
-In the lab, just make sure your computer and the robot are both plugged into Ethernet. No setup or special connections are required. Your robot will be found at /<robot-name/>.local.
+In the lab, just make sure your computer and the robot are both plugged into Ethernet. No setup or special connections are required. Your robot will be found at &ltrobot-name&gt.local.
 
 ##Link-Local
 This method is used to connect directly to the robot's head. This method cooperates with the NAO's default `connman` network manager.
