@@ -23,64 +23,31 @@ describe what it actually does to your computer. You can also check out the code
 
 ## 1. Install Necessary Packages ##
 
-* Install a compiler. The easiest way to do this is
+Our software has a bunch of dependencies that you can get through apt-get, Ubuntu's package manager. These are...
 
-`$> sudo apt-get install build-essential`
+* build-essential : Compilation tools. This gets gcc and related stuff.
 
-* Install CMake. It should be version 2.8. 
+* cmake : We use this for our build system. It should be version 2.8. 
 
-`$> sudo apt-get install cmake`
+* cmake-curses-gui, ccacche : A terminal GUI for editing build options, and cache for these options.
 
-* Install curl. (?)
+* git-core, gitk : Our version control system (and a gui for it).
 
-`$> sudo apt-get install curl`  
+* python2.7-dev : This is the version of python on the robots. Not actually necessary until we start running python offline one day... But you do need python for our autowrapping script.
 
-* Install ccmake, the curses GUI for cmake.
+* emacs : Our favorite editor. Not necessary, but people on the team can help you use it.
 
-`$> sudo apt-get install cmake-curses-gui`
+* aptitude : Alternative package manager interface.
 
-* Install Git (and gitk, a useful GUI). You'll need to configure it, too. Check out [[Configuring Git]].
+* qt-4-dev-tools : Our offline tool is written using Qt.
 
-`$> sudo apt-get install git-core gitk`
+* python-pyparsing : Used for automatically boost-wrapping protobuffers.
 
-* Optional: Install Sun Java. We no longer use our Java TOOL, but it is still around in our code base.
+* libboost-dev : The boost libraries. Several parts of our code base depend on them.
 
-`$> sudo add-apt-repository ppa:sun-java-community-team/sun-java6`  
-`$> sudo apt-get update`  
-`$> sudo apt-get install sun-java6-jdk `
-`$> sudo update-java-alternatives -s java-6-sun`
+The script installs all of these en masse, but you can get any of them individually by running:
 
-Tab through the agreement and accept.
-
-* Install python2.6-dev (?)
-
-`$> sudo apt-get install python2.6-dev`  
-
-* Install libmpfr1ldbl, a legacy version of libmpfr needed for gcc to work  
-
-`$> sudo apt-get install libmpfr1ldbl`
-
-* Install Boost (libraries that our code depends on)
-
-`$> sudo apt-get install libboost-dev libboost-python-dev libboost-signals-dev`  
-
-* Install ZLib (compression)
-
-`$> sudo apt-get install zlib1g-dev`  
-
-* Optional: Install ant so that you can build the tool. (The old TOOL)
-
-`$> sudo apt-get install ant`  
-
-* Install ccache
-
-`$> sudo apt-get install ccache`
-
-**Note:** If you'd prefer to use aptitude instead of apt-get (biased comparison [here](http://pthree.org/2007/08/12/aptitude-vs-apt-get/)), first run
-
-`$> sudo apt-get install aptitude`
-
-and replace all `apt-get`s above with `aptitude`
+`$> sudo apt-get install <package-name>`
 
 ## 2. Setup Your .bashrc ##
 
