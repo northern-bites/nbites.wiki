@@ -68,9 +68,10 @@ So create a file in nbites/lib called "nbites.bash" which should contain the fol
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-nbites-dir>/ext/lib`  
 `export PATH=$nbites_dir/ext/bin:$PATH`  
 
-## 3. Install NaoQi ##
+## 3. Get the NaoQi SDK ##
 
 Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/).
+It will be in a folder by version number, and you want the file named naoqi-sdk-...-tar.gz.
 
 Extract this file and move it to a suitable place, usually nbites/lib/naoqi-sdk-[version]-linux. This location may change based on personal preference. In other words, run, in the directory where you downloaded the file
 
@@ -80,29 +81,19 @@ Then move the file using
 
 `$> mv [extracted file] <path-to-nbites-dir>/lib/naoqi-sdk-[version]-linux`  
 
-Also download the ext ([32-bit](https://robocup.bowdoin.edu/files/software/ext-nbites-linux32.tar.gz)/[64-bit](https://robocup.bowdoin.edu/files/software/ext-nbites-linux64.tar.gz)) and place it in your nbites folder. So find the .tar.gz file you just downloaded and run:
 
-`$> tar -xvzf ext-nbites-linux-tar.gz`  
-`$> mv ext ~/nbites/ext`  
+## 4. Get the Cross Toolchain ##
+Download the latest toochain from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/). It will be in a folder by version number, and you want the file named nbites-atom-toolchain-...-tar.gz.
 
-or whatever the path is to your nbites folder.
+Extract this file and move it to nbites/lib/atomtoolchain. In other words, run, in the directory where you downloaded the file
 
+`$> tar -xvzf [filename].tar.gz`
 
-## 4. Install other optional packages ##
+Then move the file using
 
-Installing some of these optional packages will make other team members much happier when they use your machine to work on a project with you. You can install as many as you want at once by stringing their names together:
+`$> mv [extracted file] <path-to-nbites-dir>/lib/atomtoolchain`  
 
-`sudo apt-get install package1 package2 package3`
-
-Good things to have on your machine include:
-
-* `emacs23`: The team's favorite text editor
-* `gnome-do`: Application launcher similar to OSX's Spotlight
-* `openssh-server`: Allows your computer to accept SSH clients (some security risk involved)
-* `guake`: A persistent, Quake-style drop-down terminal window
-* `compizconfig-settings-manager`: Complete control over the graphical appearance of the Ubuntu desktop
-* `wireshark`: A network packet capture tool, the Swiss Army knife of solving network issues
-* [Google Chrome](https://www.google.com/chrome/eula.html?platform=linux): A more efficient browser than Ubuntu's default Firefox
+It must be exactly in this place with the correct name for the build systemto find it!
 
 
 
