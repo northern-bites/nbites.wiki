@@ -40,7 +40,7 @@ This will move all of the files to their correct places, set up nbites system co
 
 ## 5. Reboot
 
-Reboot the robot just to make sure everything looks good. You should now be able to log in as usual, ie ssh nao@\<robot-name\> .local, using the normal password.
+Reboot the robot just to make sure everything looks good--the new driver won't go into effect until after a reboot. You should now be able to log in as usual, ie ssh nao@\<robot-name\> .local, using the normal password.
 
 
 ## What This Accomplishes (Northern Bites Customizations)
