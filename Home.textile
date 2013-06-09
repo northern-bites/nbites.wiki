@@ -60,6 +60,7 @@ h2. Support Systems
 * [[Serenity]]
 
 h2. Useful References
+* [[Initial Positions]]
 * [[Configure a Nao]]
 * [[Update your SDK]]
 * [[VPN Access]]
