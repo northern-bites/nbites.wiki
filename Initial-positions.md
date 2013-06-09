@@ -1,0 +1,1 @@
+![Initial Positions](initial_positions.jpg)
