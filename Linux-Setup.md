@@ -1,6 +1,6 @@
 If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out virtual solutions such as Parallels to get Ubuntu running under your current OS. Make sure you have at least version 11.10.
 
-__NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. (It is possible to run our code on a 64-bit machine, but you're on your own. Good luck!)
+__NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. You can run our code on a 64-bit machine using a chroot jail. See [[64-bit Setup]] for some help doing this, but you'll have to accomplish manually everything our simple script does automatically. Basically, stick with 32-bit Linux unless you have a very good reason not to.
 
 # How To Set Up#
 
