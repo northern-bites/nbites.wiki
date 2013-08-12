@@ -73,7 +73,7 @@ Our software has a bunch of dependencies that you can get through apt-get, Ubunt
 
 * aptitude : Alternative package manager interface.
 
-* qt-4-dev-tools : Our offline tool is written using Qt.
+* qt4-dev-tools : Our offline tool is written using Qt.
 
 * python-pyparsing : Used for automatically boost-wrapping protobuffers.
 
@@ -114,7 +114,7 @@ It must be exactly in this place with the correct name for the build system to f
 
 Now that we have the dependencies, your computer needs to know how to find them. Add the following line to ~/.bashrc:
  
-`source /home/ecat/nbites/lib/nbites.bash`
+`source /path/to/nbites/lib/nbites.bash`
 
 In other words, run
 
