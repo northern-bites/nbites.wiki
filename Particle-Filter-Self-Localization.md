@@ -1,4 +1,4 @@
-We use a Particle Filter to determine the location of our robots on the field. 
+We use a Particle Filter to determine the location of our robots on the field. If you have any interest in localization, email EJ Googins at egoogins@gmail.com. He'd be happy to help.
 
 ## System Architecture
 The Localization Module uses a LocSystem class for most computations. The design is meant to make all functions the Localization Module needs part of the LocSystem class, thus any children of LocSystem can be plugged into the Localization Module. In reality, there are a few operations that depend on the Particle Filter, however these functions only serve debugging purposes. So creating a new Localization System should be very straightforward: Inherit from LocSystem, comment any dynamic casts to a Particle Filter in the Localization Module, and change the Localization Systems constructor to instantiate your new system.
