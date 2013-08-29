@@ -1,5 +1,7 @@
 If anyone else looks at this, know that it is a work in progress. I'm realizing that theoretically, we shouldn't need a chroot. I'm not sure why our dependencies were so fucked up before, but everything needed to cross-compile for the robot is found in the atomtoolchain. The only things preventing a 64-bit machine from running code just like a 32-bit machine are, in theory:  
-*Protobuf compilation seems to happen with the native compiler. I set that up, but I don't remember what I did (haha). I believe this can easily be fixed.
+
+*Protobuf compilation seems to happen with the native compiler. I set that up, but I don't remember what I did (haha). I believe this can easily be fixed.  
+
 *The tool runs the assembly code for image segmentation (anything else?). If we have comparable C++ code that can be ifdeffed in and out, that won't be a problem anymore.
 
 Clearly making me graduate has not made me stop tinkering with this code base. I'm going to see if I can fix the above issues because I want this to work on my sexy new 64-bit Ubuntu installation. Until then, the chroot setup is working for the tool...
@@ -54,4 +56,4 @@ Change BUILD_PROTOBUF to true.
 `make clean`  
 `make -j tool`
 
-Voila. It's not beautiful, since the connection to your computers window display stuff is a bit sketchy, but it's running!
+Voila. It's not beautiful, since the connection to your computer's window display stuff is a bit sketchy, but it's running!
