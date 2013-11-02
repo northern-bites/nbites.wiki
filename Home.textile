@@ -14,6 +14,7 @@ h2. Beginner stuff
 ** [[Linux Setup]]
 ** [[Configuring Git]]
 ** [[Configuring Emacs]]
+** [[Configuring Qt Creator]]
 ** [[Wired Connections on Linux]]
 
 * [[Writing Code]]
