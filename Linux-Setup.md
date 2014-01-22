@@ -33,6 +33,8 @@ Once the script has run, you can attempt to compile our robot code and offline t
 
 Navigate to the BUILD_PROTOBUF option and hit enter to turn it ON.
 
+Press `c` (to configure) then `g` (to generate). If you see an error message (Configuring incomplete, errors occurred!) repeat from `make cross`. Then:
+
 `$> make`
 
 This will build the Google protobuf dependency of our code base (for cross compilation). The next time you build, you can either turn this option off or
