@@ -7,7 +7,7 @@ If you are connecting to a robot with a wired connection, then add '.local' to t
 
 To test if the connection is working try pinging the robot. For example
 
-`ping mal
+`ping <hostname>`
 
 If that works then you're good to try and connect.
 
