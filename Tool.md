@@ -27,6 +27,8 @@ Other useful commands include:
 
 `make config` which gives you cmake options such as building protobufs or changing which field the tool should assume we are using
 
+If you are having issues running the tool, first make sure that you `make clean` and then `make config`, and set BUILD_PROTOBUF to "ON", and CMAKE_BUILD_TYPE to "release". Then configure (`c`), and generate (`g`), and try running the tool again. Note that you only have to build protobufs once, and after that you should be all set with them.
+
 
 ### Window sizing
 
