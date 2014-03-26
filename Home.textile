@@ -54,7 +54,7 @@ h2. Overviews of the man major components
 h2. Support Systems
 * [[The Build System]]
 * [[Python Wrapping]]
-* [[QTool]]
+* [[Tool]]
 * [[Overseer]]
 * [[Threads]]
 * [[Testing]]
