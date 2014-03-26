@@ -5,8 +5,8 @@ If you set up your code using [[Linux Setup]] then you're good to go.
 ### Code Layout
 
 Everything in the Tool is under the namespace `tool`.
-Each module has its own namespace, folder and [a cmake build file](https://github.com/northern-bites/nbites/blob/master/src/qtool/colorcreator/CMakeLists.txt) .
-The main application class is called [QTool](https://github.com/northern-bites/nbites/blob/master/src/qtool/QTool.h). This class manages the toolbar and loads all of the other modules. If a module is represented by a widget, it can be added as a tab in the application (Note that not all modules are represented in the generic tool).
+Each module has its own namespace, folder and [a cmake build file](https://github.com/northern-bites/nbites/blob/master/src/tool/colorcreator/CMakeLists.txt) .
+The main application class is called [Tool](https://github.com/northern-bites/nbites/blob/master/src/tool/Tool.h). This class manages the toolbar and loads all of the other modules. If a module is represented by a widget, it can be added as a tab in the application (Note that not all modules are represented in the generic tool).
 
 ### Modules
 
