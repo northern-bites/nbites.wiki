@@ -7,6 +7,7 @@ All of our kicks and the two standups are "SweetMoves," the Northern Bites name 
 interpolation_time, interpolation, stiffness)  
 
 Some tips:
+* You can have the robot print out its current joint angles while you are building a move by positioning its limbs in the way you want it and then pressing the chest button 5 times.
 * Look at the [Aldebaran documentation](http://www.aldebaran-robotics.com/documentation/nao/hardware/kinematics/nao-joints-40.html) for joint angles. All of the angles specified above should make sense. If you don't know the login for this site, ask.
 * Interpolation time specifies how long the motors can take to get the robot to this specified position. Short motions can take less than a second, while longer or careful motions could take a couple of seconds.
 * Interpolation can be 1 (smoothed) or 0 (linear). Test these out to see what they do.
