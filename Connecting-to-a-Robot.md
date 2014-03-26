@@ -1,9 +1,13 @@
 ### Setting up a link
-Connecting to a robot from your computer is very important. See [[Wired Connections on Linux]] for information about the ways we connect to the robots. If you're in the lab, see "Usually."
+Connecting to a robot from your computer is important.
 
-To test if the connection is working try pinging the robot
+If you are connecting to a robot wirelessly, then there hostname is just their name (e.g. inara, mal, etc.). There are stickers on their backs with their names. Watch 'Firefly' to understand where the names come from.
 
-`ping <robot-name>.local`
+If you are connecting to a robot with a wired connection, then add '.local' to the end of the names to get the new hostname. For example, Mal's hostname when connecting with an Ethernet chord is 'mal.local'.
+
+To test if the connection is working try pinging the robot:
+
+`ping <hostname>
 
 If that works then you're good to try and connect.
 
@@ -12,10 +16,3 @@ If that works then you're good to try and connect.
 SSH or Secure SHell is a network protocol which allows data to be exchanged between two networked devices. simple use the command `ssh user@hostname` and then enter the password for that computer. You can use this to ssh into the robocup server, robots, or even other computers! 
 `ssh username@robocup.bowdoin.edu`
 `ssh nao@wash.local`
-
-### Connection via QTools
-
-To load the tools go to ~/nbites/src/qtool and type `make connect` or `make run`
-
-Go to the Data Loader tab after loading the Connect Tool or Normal Tool. If you're using a normal connection, it may list your robot's name here. You can click on it. Otherwise, you need to find out the IP Address of the robot that you want to connect to, so while ssh'd into the robot use the `ifconfig` command to find its IP. Then enter the IP where it says 'Enter dotted IPv4 address' and then press Connect! It now should be streaming from the robot if you go to other tabs.
-
