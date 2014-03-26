@@ -10,7 +10,7 @@ Qt is covered more in-depth on our [[Qt guide]] page, so before you get started 
 ### Compile the QTool
 You're now ready to have a look around the QTool, see what it does and what you can add to it. To start the QTool, `cd` to `~/nbites/src/qtool` and first execute the following:
 
- make config
+`make config`
 
 This should open up a options window in the terminal. Make sure that 'cmake_built_type' is set to 'release'. Also if you have never built the tool before, you will need to turn on 'build_protobuf'. Turn on 'using_lab_field' if you are looking at data taken on the lab field. Next run the following:
 
