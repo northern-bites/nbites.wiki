@@ -31,7 +31,7 @@ Once it has stopped printing, you know it is done restarting.
 
 ### 6. Switch the robot into playing state
 The robot needs to switch states from initial → ready → set → playing, so press the chest button three times.
-It should say 'GAME_PLAYING' when it is in the correct state. The chest button should be green. Press the button one more time if you want the head to pan back and forth.
+It should say 'GAME_PLAYING' when it is in the correct state. The chest button should be green. If you are using the pSnapshot behavior, press the button one more time if you want the head to pan back and forth.
 Also make sure you kill stiffnesses by tapping the chest button twice when you are not actively running the robot around.
 
 ### 7. Copy the logs from the robot to your computer
