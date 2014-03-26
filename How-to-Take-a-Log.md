@@ -35,7 +35,7 @@ It should say 'GAME_PLAYING' when it is in the correct state. The chest button s
 Also make sure you kill stiffnesses by tapping the chest button twice when you are not actively running the robot around.
 
 ### 7. Copy the logs from the robot to your computer
-When finished taking logs, the logs are in ~/nbites/log. Copy the logs from the robot to your actual computer with scp. Search the internet for information on how to use the scp utility!
+When finished taking logs, the logs are in ~/nbites/log. Copy the logs from the robot to your actual computer with scp. Here is information on how to use the scp utility: http://www.hypexr.org/linux_scp_help.php
 
 ### 8. Upload to our server
 If you want to make the log available to the team, cd into the data/logs/ directory. Run `./sync up folderName/` and the script will take care of the rest. In order to get someone's logs, run the script `./sync down folderName/`. Both scripts will prompt you for your Bowdoin username and password.
