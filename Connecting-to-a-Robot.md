@@ -15,6 +15,8 @@ If that works then you're good to try and connect.
 
 SSH or Secure SHell is a network protocol which allows data to be exchanged between two networked devices. simple use the command `ssh user@hostname` and then enter the password for that computer. You can use this to ssh into the robocup server, robots, or even other computers!
 
+To ssh into the RoboCup server:
 `ssh username@robocup.bowdoin.edu`
 
+To ssh into a robot:
 `ssh nao@wash.local`
