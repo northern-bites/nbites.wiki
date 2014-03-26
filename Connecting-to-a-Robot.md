@@ -5,9 +5,9 @@ If you are connecting to a robot wirelessly, then there hostname is just their n
 
 If you are connecting to a robot with a wired connection, then add '.local' to the end of the names to get the new hostname. For example, Mal's hostname when connecting with an Ethernet chord is 'mal.local'.
 
-To test if the connection is working try pinging the robot:
+To test if the connection is working try pinging the robot. For example
 
-`ping <hostname>
+`ping mal
 
 If that works then you're good to try and connect.
 
