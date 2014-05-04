@@ -10,9 +10,13 @@ Setting it up with our codebase is relatively simple.
 It should automatically parse the code touched by that cmake (including protobuffs and outside libs).
 
 Basic things to tinker with:
+
 -if it is not finding something, it's generally due to files modified since parsing (like checking out a new branch with a new file). Build->Run Cmake will force new parse.
+
 -Git blame stuff is really nice, if you're confused by a line you can easily see the associated git message. Default for blame is Alt G, Alt B. It can do most other git things too, but I still prefer git-gui for line/patch selection git commit staging.
+
 -It should uild in nbites/build/tool and work. To view the target(s) you want build to make, go to Projects, Build Steps and modify the target check boxes. I also suggest adding -j(cores) as an additional flag.
+
 -QtCreator has an excellent debugger. I love debuggers. You should too.
 
 You can select other CMakeLists of course, but setting this up for quick and useful offline development should be useful. Enjoy!
