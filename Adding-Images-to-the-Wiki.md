@@ -9,3 +9,5 @@ Long story short, the easiest way (currently) to add images directly to the wiki
 3. They will manually add the files to their local version of the wiki repo and push those changes back to github.
 4. To use an image named foobar.png (with Markdown), add the following to the wiki page:
 `![alt text](foobar.png)`
+
+**As of summer 2014... just use an image host**
