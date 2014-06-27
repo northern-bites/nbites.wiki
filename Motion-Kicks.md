@@ -10,22 +10,23 @@
       * the exact value of these is unclear but I am thinking it might be a percentage to max translation at 100 and max backwards translation at -100, but this theory may be incorrect, however it seems excessive to ever go greater than 100 anyways.
       * the last three are rotational values. these have not been played with yet (all left at 0) 
 
-setType walking
-setPreStepSize 30 -20 0 0 0 0
-setStepSize 30 0 0 0 0 0
-setRefX 4
-setDuration 800
-
-proceed 800
-setLeg -10 0 5 0 0 0
-proceed 100
-setLeg -15 0 10 0 0 0
-proceed 1
-setLeg 100 0 15 0 0 0
-proceed 200
-setLeg 40 0 15 0 0 0
-proceed 800
-
+* setType walking
+* setPreStepSize 30 -20 0 0 0 0
+* setStepSize 30 0 0 0 0 0
+* setRefX 4
+* setDuration 800
+* 
+* proceed 800
+* setLeg -10 0 5 0 0 0
+* proceed 100
+* setLeg -15 0 10 0 0 0
+* proceed 1
+* setLeg 100 0 15 0 0 0
+* proceed 200
+* setLeg 40 0 15 0 0 0
+* proceed 800
+* 
+* 
 2) Other files that need to add kick:
    * .../bhwalk/Representations/MotionControl/WalkRequest.h
        * starting on line 27 is ENUM. Add to the end of the list the name of your file. A mirrored version of your kick for the opposite foot will be generated automatically so you must a file name for left and right (i.e make sure you add two files or it will not compile but only one kick file needs to be made)                                                     
