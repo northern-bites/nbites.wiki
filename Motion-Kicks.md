@@ -1,7 +1,30 @@
+### Creating a motion kick for the bhuman walk engine:
 
-Creating a motion kick for the bhuman walk engine:
+1) each kick has its own file in nbites/src/man/motion/bhwalk/Config/Kicks
+   * Below is an example of what one of these files looks like
+   * The first block of code has not been analyzed yet and is untouched from file to file so just keep this unless you figure out how to control each. The preStepSize and StepSize have to do with the size and speed of the steps before and during the kick (according to unclear bhuman documentation)
+   * it is unclear what proceed means. We have ideas that it is related to timing however they have been greatly altered and the effects are unclear as a result I have not yet changed them from the original bhuman kicks
+   * There are many ways to design kicks from scratch but I highly recomend following the format of the one below, keeping all of proceeds and setLegs, only altering the setLegs to what you want to happen at each call
+   * setLeg has 6 parameters
+      * the first three are x, y, and z translation directions
+      * the exact value of these is unclear but I am thinking it might be a percentage to max translation at 100 and max backwards translation at -100, but this theory may be incorrect, however it seems excessive to ever go greater than 100 anyways.
+      * the last three are rotational values. these have not been played with yet (all left at 0) 
 
-* 1) each kick has its own file in nbites/src/man/motion/bhwalk/Config/Kicks
+setType walking
+setPreStepSize 30 -20 0 0 0 0
+setStepSize 30 0 0 0 0 0
+setRefX 4
+setDuration 800
+
+proceed 800
+setLeg -10 0 5 0 0 0
+proceed 100
+setLeg -15 0 10 0 0 0
+proceed 1
+setLeg 100 0 15 0 0 0
+proceed 200
+setLeg 40 0 15 0 0 0
+proceed 800
 
 2) Other files that need to add kick:
    * .../bhwalk/Representations/MotionControl/WalkRequest.h
