@@ -48,6 +48,7 @@ h2. Overviews of the man major components
 * [[Motion]]
 ** [[Kicks]]
 ** [[Scripted Motions]]
+** [[Motion Kicks]]
 * [[Memory]]
 ** [[Logging]]
 
