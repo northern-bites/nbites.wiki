@@ -8,7 +8,8 @@
    * setLeg has 6 parameters
       * the first three are x, y, and z translation directions
       * the exact value of these is unclear but I am thinking it might be a percentage to max translation at 100 and max backwards translation at -100, but this theory may be incorrect, however it seems excessive to ever go greater than 100 anyways.
-      * the last three are rotational values. these have not been played with yet (all left at 0) 
+      * the last three are rotational values. these have not been played with yet (all left at 0)
+      * The setLegs are ordered and executed in order almost like a sweet move would be. But it seems like the values do not refer to a global leg position but rather a relative position to where the foot would normally be during the step, but this is not confirmed
 
 * setType walking
 * setPreStepSize 30 -20 0 0 0 0
