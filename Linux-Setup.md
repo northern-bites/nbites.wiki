@@ -18,7 +18,7 @@ Where <your-github-remote> is git://github.com/<your-github-username>/nbites.git
 
 ### 3. Run linux_setup.sh ###
 
-Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of June 2014, 1.14.5)
+Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of June 2014, 2.1.0.19)
 
 `$> ./linux_setup.sh [naoqi version]`
 
