@@ -44,8 +44,3 @@
 
 **A:** They either got a significant other or their body is in the back room.
 
-***
-
-**Q:** Why do haters keep hating?
-
-**A:** Because bitches be crazy.
