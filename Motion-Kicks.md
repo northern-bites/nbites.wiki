@@ -53,7 +53,7 @@ There is a series of if statements starting on line 229 starting with:
 
 This is where the kick is renamed and linked to the kick files in bhwalk. Search for ``if kick:``. It is very important to add you kicks so that they are ordered the same as in WalkRequest.h or else you will be associating kicks with the wrong motions. 
 
-**kicks.py*  
+**kicks.py**  
 
 All of the motion kicks are grouped together. Like any other kick, name the kick, give it a sweet spot and heading. The kicks also need to be added to the ``chooseAlignedKickFromKick(player):`` function. This just decides which foot to kick with once you are close to the ball. If it is a directional kick it should not realign and you can follow what is done for the chip shots and side kicks at the end of this method.
 
