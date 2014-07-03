@@ -4,6 +4,8 @@
 
 ``nbites/src/man/motion/bhwalk/Config/Kicks``
 
+Each motion kick has its own file and is structured as shown below. This is an example of a front kick. The first block of code is not very well understood yet. According to bhuman documentation, preStepSize and StepSize are related to the speed and size of the steps before and during the kicks. Proceed is thought to be related to timing but, it is unclear. The second block of code is where the kick is really designed. Each setLeg corresponds to a leg position and they are all strung together to make a motion kick. setLeg has 6 parameters. The first three are the x, y, and z, translations. The last three are rotational (which have not yet been used). Although kicks can be made completely from scratch, it is easiest completely copy another kick file and only change the set legs. The setLeg after proceed 1 is the big kick motion that will make contact the ball.
+
 setType walking
 
 setPreStepSize 30 -20 0 0 0 0
@@ -33,8 +35,6 @@ proceed 200
 setLeg 40 0 15 0 0 0
 
 proceed 800
- 
-Each motion kick has its own file and is structured as shown above. This is an example of a front kick. The first block of code is not very well understood yet. According to bhuman documentation, preStepSize and StepSize are related to the speed and size of the steps before and during the kicks. Proceed is thought to be related to timing but, it is unclear. The second block of code is where the kick is really designed. Each setLeg corresponds to a leg position and they are all strung together to make a motion kick. setLeg has 6 parameters. The first three are the x, y, and z, translations. The last three are rotational (which have not yet been used). Although kicks can be made completely from scratch, it is easiest completely copy another kick file and only change the set legs. The setLeg after proceed 1 is the big kick motion that will make contact the ball.
 
 **WalkRequest.h**
 
@@ -55,11 +55,11 @@ This is where the kick is renamed and linked to the kick files in bhwalk. Search
 
 **kicks.py*  
 
-All of the motion kicks are grouped together. Like any other kick, name the kick, give it a sweet spot and heading. The kicks also need to be added to the ``chooseAlignedKickFromKick(player, kick):`` function. This just decides which foot to kick with once you are close to the ball. If it is a directional kick it should not realign and you can follow what is done for the chip shots and side kicks at the end of this method.
+All of the motion kicks are grouped together. Like any other kick, name the kick, give it a sweet spot and heading. The kicks also need to be added to the ``chooseAlignedKickFromKick(player):`` function. This just decides which foot to kick with once you are close to the ball. If it is a directional kick it should not realign and you can follow what is done for the chip shots and side kicks at the end of this method.
 
 **KickDecider.py**
 
-Motion kicks are located in two places: ``motionKicksOnGoal(self):`` and ``motionKicksAsap(self):``. Append the kicks your want to self.kicks in both.
+Motion kicks are located in two places: ``motionKicksOnGoal():`` and ``motionKicksAsap():``. Append the kicks your want to self.kicks in both.
 
 **TrackingConstants**
 
