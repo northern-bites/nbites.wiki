@@ -29,7 +29,7 @@ Open a secure shell on the robot by running `ssh nao@<robot address>` (e.g. `ssh
 
 ### 5. Restart the robot to run the code
 In the shell, run `nao restart && naolog` (`naolog` will have the robot print output from behavior)
-Once it has stopped printing, you know it is done restarting.
+Once it has stopped printing, you know it is done restarting. Make sure the robot is sitting down before you restart, because it will fall down if you restart while the robot is standing!
 
 ### 6. Switch the robot into playing state
 The robot needs to switch states from initial → ready → set → playing, so press the chest button three times.
