@@ -13,9 +13,11 @@ CMAKE_BUILD_TYPE: `release`
 
 COLOR_TABLE: \<path to your color table file\> (usually in `../../data/tables`)
 
-USE_LOGGING: Turn on logging to enable logging! Once USE_LOGGING is on, you can choose which kind of logging you want the robot to do  (e.g. LOG_IMAGES logs images, LOG_VISION logs vision data, etc.)
+USE_LOGGING: Turn on logging to enable logging! Once USE_LOGGING is on press `c` (for configure) and then can choose which kind of logging you want the robot to do  (e.g. LOG_IMAGES logs images, LOG_VISION logs vision data, etc.)
 
 LOG_SYNC: If you are logging images AND vision, you need to turn on LOG_SYNC! Because of the relative slowness of writing an entire image to a file, we cannot log images at 60 frames per second. We can log vision data at 60 frames per second. LOG_SYNC logs vision data at the same rate that we log images at, so that the two are synced up when debugging in the tool!
+
+After you've set all of the compile options type `g` to exit and generate the make files which will govern the compilation of our code.
 
 ### 3. Install on to the robot
 Run `make install`. Usually you will want to add `-j` to make it go faster (or `-j<number of threads>`).
