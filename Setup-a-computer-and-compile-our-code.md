@@ -7,6 +7,7 @@ The -j flag denotes how many threads to use. Depending on your processor you may
 
 This should compile the robot code. Ideally the code will compile correctly the first time! If it does then you can try to run the Tool... Go into nbites/src/tool (rather than man) and first run 
 `$ make config`
+
 Make sure that CMAKE_BUILD_TYPE is set to true. If you get an error about protobufs, make sure that BUILD_PROTO is set to true.
 
 Now type
