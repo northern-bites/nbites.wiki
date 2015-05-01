@@ -9,5 +9,5 @@
 9. Striker Test
 10. Vision Check (Ball and Posts)
 
-Check list found at: https://www.surveymonkey.com/s/7C6W8GK
-    * _please do not press done on the survey_
+* Check list found at: https://www.surveymonkey.com/s/7C6W8GK
+* _please do not press done on the survey_
