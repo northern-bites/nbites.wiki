@@ -61,6 +61,8 @@ h2. Support Systems
 * [[Testing]]
 * [[Serenity]]
 
+* [[nbtool - the new northern bites tool]]
+
 h2. Useful References
 * [[Initial Positions]]
 * [[Configure a Nao]]
