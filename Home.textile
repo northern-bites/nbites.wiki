@@ -61,7 +61,7 @@ h2. Support Systems
 * [[Testing]]
 * [[Serenity]]
 
-* [[nbtool - the new northern bites tool]]
+* [[nbtool]]
 
 h2. Useful References
 * [[Initial Positions]]
