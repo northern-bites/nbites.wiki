@@ -1,9 +1,3 @@
-
-[manman]:(https://github.com/northern-bites/nbites/tree/master/src/man/Man.cpp)
-[shrprt]:(https://github.com/northern-bites/nbites/tree/master/src/share/messages)
-[shrlog]:(https://github.com/northern-bites/nbites/tree/master/src/share/logshare)
-
-
 # **nbtool** is the Northern Bites new java tool.  It is designed to aid debugging and productivity.
 
 first version : https://github.com/philipkoch/nbites/commit/5e5a9888068769b1a25b05d669327d01b445c83b
