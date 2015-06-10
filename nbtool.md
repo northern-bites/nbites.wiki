@@ -1,8 +1,12 @@
 # **nbtool** is the Northern Bites new java tool.  It is designed to aid debugging and productivity.
 
-first version : https://github.com/philipkoch/nbites/commit/5e5a9888068769b1a25b05d669327d01b445c83b
+first version : 
 
-latest version: https://github.com/philipkoch/nbites/tree/tool6-clean
+    https://github.com/philipkoch/nbites/commit/5e5a9888068769b1a25b05d669327d01b445c83b
+
+latest version: 
+
+    https://github.com/philipkoch/nbites/tree/tool6-clean
 
 # overview
 
