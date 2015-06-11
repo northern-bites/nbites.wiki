@@ -1,0 +1,3 @@
+This package contains classes that encapsulate all forms of data managed by the tool – [Logs](https://github.com/northern-bites/nbites/blob/master/src/nbtool/src/nbtool/data/Log.java), [SExprs](https://github.com/northern-bites/nbites/blob/master/src/nbtool/src/nbtool/data/SExpr.java), [Sessions](https://github.com/northern-bites/nbites/blob/master/src/nbtool/src/nbtool/data/Session.java) which groups logs that were created or streamed from a similar source, etc.
+
+The [SessionMaster](https://github.com/northern-bites/nbites/blob/master/src/nbtool/src/nbtool/data/SessionMaster.java) object is a singleton which can be used to examine all logs currently loaded by the tool.  It also handles the creation and update of `Sessions`.
