@@ -164,6 +164,14 @@ The second necessary step in getting a view to display is making sure it is enab
 
 # nblog and robot-side code
 
+All logging and control code on the robot can be (and is) turned off by disabling the `USE_LOGGING` flag.  If `USE_LOGGING` is enabled, four threads are created: *[log_main](https://github.com/northern-bites/nbites/blob/master/src/man/log/log_main.cpp)*, which for now only handles reporting about the status of the robot, *[log_streamio](https://github.com/northern-bites/nbites/blob/master/src/man/log/log_streamio.cpp)*, which handles sending any and all logs to connected tools, *[log_fileio](https://github.com/northern-bites/nbites/blob/master/src/man/log/log_fileio.cpp)* and *[control](https://github.com/northern-bites/nbites/blob/master/src/man/control/control.cpp)* which is explained elsewhere.  Note that these threads spend 99% of their time sleeping.
+
+
+*man/log* contains the code specific to setting up the log server.  See [[nblog]] for more details about logging on the robots.
+
+
+*man/control* contains the code specific to setting up the control server.  This server is responsible for communicating with hosts (like nbtool) outside the *man* process.  [control.h](https://github.com/northern-bites/nbites/blob/master/src/man/control/control.h) also includes a number of flags which control logging on the robot and can be remotely set by nbtool.  See [[control]] for more details.
+
 # SPECIFIC COMPONENT PAGES
 
 * nbtool
