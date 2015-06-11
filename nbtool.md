@@ -186,7 +186,15 @@ All logging and control code on the robot can be (and is) turned off by disablin
 * [[control]]
 
 
+* [[how to stream]]
+
+* [[advanced nbtool usage]]
+
 * [[converting old logs]]
+
+* [[protobuf class exceptions]]
+
+* [[log modules and diagram-thread logging]]
 
 ***
 
