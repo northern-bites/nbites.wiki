@@ -1,0 +1,1 @@
+This document refers to [man/control](https://github.com/northern-bites/nbites/tree/master/src/man/control) and is intended to aid in defining new control functions and calling them from the java [[nbtool]].
