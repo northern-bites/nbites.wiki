@@ -1,4 +1,4 @@
-# **nbtool** is the Northern Bites new java tool.  It is designed to aid debugging and productivity.
+# **nbtool** is the Northern Bites' new java tool.  It is designed to aid debugging and productivity.
 
 *This document also covers the logging and control frameworks that integrate with nbtool*
 
