@@ -62,6 +62,8 @@ The 4 byte fields are required to be in [network order](http://en.wikipedia.org/
 
    Even if the format of the data has been determined, further processing may be necessary.  For example, the data fields of logs containing protobufs hold the serialized protobuf.  To access fields of the protobuf, users must first [deserialize the protobuf](https://developers.google.com/protocol-buffers/docs/javatutorial#parsing-and-serialization) into a language appropriate object.
 
+* Except for default views (which don't try to parse a log), if the tool does not recognize a log's type it won't try to load views for it.  So you may create logs of any format; as long as they declare a previously unused type the tool will not mistakenly try to parse them *
+
 *NOTE: the tool assumes it may load certain protobuf views for all logs whose type has prefix '-proto'*
 
 ####using S expressions (`SExpr` in the source)
@@ -176,6 +178,7 @@ All logging and control code on the robot can be (and is) turned off by disablin
 
 * nbtool
  * [[adding/editing protobufs]]
+ * [[protobuf class exceptions]]
  * [[nbtool.gui]]
  * [[nbtool.data]]
  * [[nbtool.utilitypanes]]
@@ -191,8 +194,6 @@ All logging and control code on the robot can be (and is) turned off by disablin
 * [[advanced nbtool usage]]
 
 * [[converting old logs]]
-
-* [[protobuf class exceptions]]
 
 * [[log modules and diagram-thread logging]]
 
