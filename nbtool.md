@@ -63,6 +63,8 @@ The 4 byte fields are required to be in [network order](http://en.wikipedia.org/
    Even if the format of the data has been determined, further processing may be necessary.  For example, the data fields of logs containing protobufs hold the serialized protobuf.  To access fields of the protobuf, users must first [deserialize the protobuf](https://developers.google.com/protocol-buffers/docs/javatutorial#parsing-and-serialization) into a language appropriate object.
 
 ####using S expressions (`SExpr` in the source)
+*Dedicated to Cheddar whose SExpr induced loss of sanity motivated the creation of these pages.*
+
    Though SExprs may at first be intimidating, they are a simple protocol for encoding nested lists (i.e., trees).  Though Lisp uses SExprs as both source code and data, we allow and interpret a subset of the full S expression notation.
 
 every SExpr node is either
