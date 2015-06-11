@@ -8,6 +8,8 @@ We need to call robot code – c++ and python – offline.  There are existing f
 ##### How it works
 The java tool acts as a server to which specific nbcross instances connect and register available functions.  When the tool wishes to call a function, it marshals the necessary arguments and sends them to the nbcross instance.  The nbcross instance then calls the appropriate function.
 
+To connect a nbcross instance to the tool, simply run nbcross while nbtool is running.  nbtool will recognize the instance via a specified port.
+
 ##### Writing nbcross functions
 
 All nbcross function prototypes must be declared to to take no arguments and return an int – this does not mean the nbcross function will be so limited.  Log arguments are supplied via the global vector `args`.  If a function wishes to return logs to the tool, it pushes them onto the `rets` vector.  The prototype limitation is due to the difficulty/instability of using variable arguments in c/c++.
