@@ -60,9 +60,9 @@ The 4 byte fields are required to be in [network order](http://en.wikipedia.org/
 ####using log data
    The log format does not explicitly determine what format a log's data bytes will be in.  Typically, some portion of the description will declare what information is stored in the data field.  For example, YUVImage logs have a `(type YUVImage)` key value pair in their description which directs the tool to interpret the data bytes as pixels.
 
-   Even if the format of the data has been determined, further processing may be necessary.  For example, the data fields of logs containing protobufs hold the serialized protobuf.  To access fields of the protobuf, users must first [deserialize the protobuf](https://developers.google.com/protocol-buffers/docs/javatutorial#parsing-and-serialization) into a language appropriate object.
+* Even if the format of the data has been determined, further processing may be necessary.  For example, the data fields of logs containing protobufs hold the serialized protobuf.  To access fields of the protobuf, users must first [deserialize the protobuf](https://developers.google.com/protocol-buffers/docs/javatutorial#parsing-and-serialization) into a language appropriate object.
 
-* Except for default views (which don't try to parse a log), if the tool does not recognize a log's type it won't try to load views for it.  So you may create logs of any format; as long as they declare a previously unused type the tool will not mistakenly try to parse them *
+* Except for default views (which don't try to parse a log), if the tool does not recognize a log's type it won't try to load views for it.  So you may create logs of any format; as long as they declare a previously unused type the tool will not mistakenly try to parse them.
 
 *NOTE: the tool assumes it may load certain protobuf views for all logs whose type has prefix '-proto'*
 
