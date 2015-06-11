@@ -185,6 +185,9 @@ All logging and control code on the robot can be (and is) turned off by disablin
 * [[nblog]]
 * [[control]]
 
+
+* [[converting old logs]]
+
 ***
 
 **fin.**
