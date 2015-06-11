@@ -17,3 +17,5 @@ To obtain a `ControlInstance`, you can either call `ControlIO.create()` with a r
 The command log is given to a control instance by calling `tryAddCmnd()`.  While the log's data field is entirely up to you, the log's SExpr tree follows a slightly different format than traditional 'nblog logs'.  The first node of the log's top level list must be 'command'.  The second node must be an atom with value equal to the string identifier of the control function you wish to call on the robot.  See `createCmndSetFlag()` and `createCmndTest()` in `ControlIO.java`.
 
 The rest of the log – tree and data – is entirely up to you.  You may assume whatever SExprs or data you attach to the log will be present when your man-side control function is called with the log as an argument.
+
+Do not `delete` the command log argument in your man-side control function – the control server will do this for you.  Consequently, you must copy all data you need from the command log before your control function returns.
