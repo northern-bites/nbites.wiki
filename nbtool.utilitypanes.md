@@ -4,3 +4,6 @@ Utility panes are intended to allow for arbitrary types of displays to be create
 * Another utility pane shows the state of all threads active in the tool ([ThreadStateUtility](https://github.com/northern-bites/nbites/blob/master/src/nbtool/src/nbtool/gui/utilitypanes/ThreadStateUtility.java))
 
 * Another utility manages which logviews are loaded when the user clicks on a log, and their order ( [LogToViewUtility](https://github.com/northern-bites/nbites/blob/master/src/nbtool/src/nbtool/gui/utilitypanes/LogToViewUtility.java) )
+
+
+To create a new utility pane, simply subclass UtilityParent.  Then add your class to the `utilities` array in [UtilityManager](https://github.com/northern-bites/nbites/blob/master/src/nbtool/src/nbtool/gui/utilitypanes/UtilityManager.java).  A button will be added to the UI in the utilities pane which will create and display your utility.  Note that the manager will only create one instance of your utility – if the user closes the utility, it is simply hidden, and made visible again if subsequently selected.
