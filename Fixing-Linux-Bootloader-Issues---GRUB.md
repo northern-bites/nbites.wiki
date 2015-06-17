@@ -19,7 +19,7 @@ Once booted open terminal and run the following commands one by one to repair GR
 Once the installation is done, run `boot-repair` in the terminal.  
 **NOTE:** Update boot-repair if there is a new version.
 
-Let boot-loader scan the system and then click **Recommended Repair** to start repairing GRUB. 
+Let boot-loader scan the system and then click **Recommended Repair** to start repairing GRUB.  
 ![system scan](http://www.howopensource.com/wp-content/uploads/2011/08/Boot-Repair-scan.png)  
 ![start repair](http://www.howopensource.com/wp-content/uploads/2011/08/Boot-Repair1.png)  
 
