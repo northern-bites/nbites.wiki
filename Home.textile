@@ -16,6 +16,7 @@ h2. Beginner stuff
 ** [[Configuring Emacs]]
 ** [[Configuring Qt Creator]]
 ** [[Wired Connections on Linux]]
+** [[Fixing Linux Bootloader Issues]]
 
 * [[Writing Code]]
 * [[Practical Nao]]
