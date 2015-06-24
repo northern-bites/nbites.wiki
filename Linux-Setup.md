@@ -79,7 +79,11 @@ Our software has a bunch of dependencies that you can get through apt-get, Ubunt
 
 * python-pyparsing : Used for automatically boost-wrapping protobuffers.
 
-* libboost-dev : The boost libraries. Several parts of our code base depend on them.
+* libboost-all-dev : The boost libraries. Several parts of our code base depend on them.
+
+* default-jre : Default java version
+
+* default-jdk : Default javac version
 
 The script installs all of these en masse, but you can get any of them individually by running:
 
