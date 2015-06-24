@@ -83,7 +83,7 @@ Our software has a bunch of dependencies that you can get through apt-get, Ubunt
 
 * default-jre : Default java version
 
-* default-jdk : Default javac version
+* default-jdk : Default again, lets you run javac
 
 The script installs all of these en masse, but you can get any of them individually by running:
 
