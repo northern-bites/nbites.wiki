@@ -31,6 +31,7 @@ Then check the **GRUB location** tab and make sure that **OS to boot by default*
 
 This should repair your system. Click OK and restart your system. 
 
+If this does not work, talk to someone before going to IT.
 
 source: [HowOpenSource](http://www.howopensource.com/2012/05/reinstall-recover-grub-from-ubuntu-12-04-live-cd-usb/)
 
