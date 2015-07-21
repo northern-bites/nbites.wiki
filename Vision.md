@@ -1,3 +1,5 @@
+NOTE: This page is about the old vision system (pre summer 2015)
+
 The Northern Bites vision system consists of a variety of steps.  The individual steps here can be quite complex and will have their own pages. The main vision loop described here takes place mainly in [Threshold.cpp](https://github.com/northern-bites/nbites/blob/master/src/man/vision/Threshold.cpp) which can be found in src/man/vision/
 
 1.  Transfer the image from the camera.  
