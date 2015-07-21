@@ -36,7 +36,7 @@ Plug in both the first and the second game batteries.
 Bring the necessary items to the field. Please follow the "Bring to Field" list.
 ###The Game:
 1. Bring the second half, the emergency batteries, and three screwdrivers over once the game has started. Please be sure to plug them in to the field charging station.
-1. When the half ends, unvelcro the sides of the jerseys. Immediately done all the robots after unless otherwise told so. Two people should unscrew the backs while one person changes the batteries and turns the robots on again regardless if the screws are screwed down yet. Then someone with a screwdriver should return and screw all of the backs back on and sit them up. If needed, plug the ethernet cord into the back of the head. DONT FORGET TO PLUG THE ROBOTS IN ONCE THEY ARE SITTING UP!
+1. When the half ends, unvelcro the sides of the jerseys. Immediately done all the robots after unless otherwise told so. Two people should unscrew the backs while one person changes the batteries and turns the robots on again regardless if the screws are screwed down yet. Then someone with a screwdriver should return and screw all of the backs back on and sit them up. If needed, plug the ethernet cord into the back of the head. DONT FORGET TO PLUG THE ROBOTS IN ONCE THEY HAVE BATTERIES!
 1. Please run any battery used in the game back to the official charging station and plug them in once all the robots turning on and all the screws are screwed in.
 
 ### Postgame:
