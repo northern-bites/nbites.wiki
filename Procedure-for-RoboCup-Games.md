@@ -1,4 +1,4 @@
-###What To Pack
+###Packing List
 1. Chargers
     1. 6 for the field
     1. 6 for first half batteries
