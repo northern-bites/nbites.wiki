@@ -62,7 +62,7 @@ def foo(player):
 
 def bar(player):
 
-   # player.x is not a real variable. just for demo purposes
+   # x is not actually a real variable of player, just for demo purposes
 
    if player.x < 200:
 
