@@ -36,9 +36,9 @@ This should be structured the way we normally write a behavior so here are some 
 
 - Transitions are given by 
 
-    return player.goNow('<name_of_next_state>') or
+    return player.goNow('[name_of_next_state]') or
 
-    return player.goLater('<name_of_next_state>')
+    return player.goLater('[name_of_next_state]')
 
     return player.stay()
 
