@@ -78,5 +78,6 @@ Now means this frame, later means next frame. Stay means stay in this state. If 
 
 if player.x is ever greater than 100, there will be an infinite loop.
 
-- Write the behavior in two files: p[your_name] and [your_name]States (e.g. pDnavarro and DnavarroStates)
-- the first file should look 
+- Write the behavior in two files: p[your_name] and [your_name]States (e.g. pDnavarro.py and DnavarroStates.py)
+- the first file should look a lot like the file linked to after pBrunswick or pNone in Pt. I
+- the second file should look like the solution to Pt. I. Include the same first two states for playing and set. Set is the state entered after the chest button has been pressed a second time and playing is the state after the third chest button press. Playing should transition to the behavior. Following playing, you should define 4 states to execute the above behavior
