@@ -44,38 +44,36 @@ This should be structured the way we normally write a behavior so here are some 
 
 Now means this frame, later means next frame. Stay means stay in this state. If not transitioning to another state, you must return player.stay(). Be careful, goNow can lead to an infinite loop:
 
-def foo(player):
+    def foo(player):
 
-    # x is not actually a real variable of player, just for demo purposes
+        # x is not actually a real variable of player, just for demo purposes
 
-    if player.x < 100:
+        if player.x < 100:
 
-        ...
+            ...
 
-        ...
+            ...
 
-        ...
+            ...
 
-    else:
+        else:
 
-        return player.goNow('bar')
+            return player.goNow('bar')
 
-adsfadf:
+    def bar(player):
 
-def bar(player):
+        # x is not actually a real variable of player, just for demo purposes
 
-   # x is not actually a real variable of player, just for demo purposes
+        if player.x < 200:
 
-   if player.x < 200:
+            ...
 
-        ...
+            ...
 
-        ...
+            ...
 
-        ...
+        else:
 
-    else:
-
-        return player.goNow('foo')
+            return player.goNow('foo')
 
 if player.x is ever greater than 100, there will be an infinite loop.
