@@ -77,3 +77,6 @@ Now means this frame, later means next frame. Stay means stay in this state. If 
             return player.goNow('foo')
 
 if player.x is ever greater than 100, there will be an infinite loop.
+
+- Write the behavior in two files: p[your_name] and [your_name]States (e.g. pDnavarro and DnavarroStates)
+- the first file should look 
