@@ -60,7 +60,7 @@ def foo(player):
 
         return player.goNow('bar')
 
-:
+adsfadf:
 
 def bar(player):
 
