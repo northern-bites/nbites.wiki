@@ -60,6 +60,7 @@ def foo(player):
 
         return player.goNow('bar')
 
+
 def bar(player):
 
    # x is not actually a real variable of player, just for demo purposes
