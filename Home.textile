@@ -11,7 +11,7 @@ h2. Beginner stuff
 
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
-** [[Setting up Linux]]
+** [[Linux Setup]]
 ** [[Configuring Git]]
 ** [[Configuring Emacs]]
 ** [[Configuring Qt Creator]]
