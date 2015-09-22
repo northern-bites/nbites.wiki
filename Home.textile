@@ -8,10 +8,10 @@ h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
 ** [[Newbie Exercises]]
-***Learning the Terminal
-***Setup a Computer and Compile Our Code
-***Learning Git
-***How to Take a log
+***[[Learning the Terminal]]
+***[[Setup a Computer and Compile Our Code]]
+***[[Learning Git]]
+***[[How to Take a log]]
 ***Color Table Tutorial
 ***Go learn Python
 ***Practice Python
