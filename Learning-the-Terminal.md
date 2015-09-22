@@ -21,3 +21,5 @@ Once again, let a team member know when you complete the exercises / if you have
 
 
 If you want to learn more check out the [[Useful Unix]] page to learn more about the Unix environment (that's Mac and Linux among others).
+
+Once you're ready to move on, check out these instructions on [setting up a computer](https://github.com/northern-bites/nbites/wiki/Setup-a-computer-and-compile-our-code) .
