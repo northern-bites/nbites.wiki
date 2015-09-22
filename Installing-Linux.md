@@ -33,5 +33,5 @@ If you're going to dual-boot with Windows, check [this](https://help.ubuntu.com/
 The following link is useful:
 http://www.howtogeek.com/128347/5-ways-to-try-out-and-install-ubuntu-on-your-computer/
 
-### Once Linux is Installed ###
+### ONCE LINUX IS INSTALLED ###
 Follow the steps to set up your Linux machine [here](https://github.com/northern-bites/nbites/wiki/Linux-Setup).
