@@ -8,18 +8,6 @@ h2. Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
 ** [[Newbie Exercises]]
-***[[Learning the Terminal]]
-***[[Setup a Computer and Compile Our Code]]
-***[[Learning Git]]
-***[[How to Take a log]]
-***Color Table Tutorial
-***Go learn Python
-***Practice Python
-***Go learn C++
-***Practice C++
-***Make a Motion
-***Make a Behavior
-***Add to the Tool
 
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
