@@ -14,3 +14,5 @@ Now type
 `$ make tool -j4`     
 
 to run the main tool. Feel free to play around with them!
+
+Computer already set up? Move on to [Learning Git](https://github.com/northern-bites/nbites/wiki/Learning-Git).
