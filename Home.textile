@@ -54,15 +54,14 @@ h2. Overviews of the man major components
 ** [[Logging]]
 
 h2. Support Systems
+* [[nbtool]]
 * [[The Build System]]
 * [[Python Wrapping]]
-* [[Tool]]
+* [[Tool]] (old)
 * [[Overseer]]
 * [[Threads]]
 * [[Testing]]
 * [[Serenity]]
-
-* [[nbtool]]
 
 h2. Useful References
 * [[Initial Positions]]
