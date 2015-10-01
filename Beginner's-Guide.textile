@@ -10,9 +10,9 @@ p. The number to the lab is 798-7125 or x7125. If you don't have card access, ca
 
 h2. Getting Started
 
-p. The team only supports Linux as a development platform. If you have a linux machine already, great; if you don't, not to worry. We have several machines in the lab for you to borrow or you can install linux on your own machine (and even still keep Mac/Windows) if you want. More on that later.
+p. The team only supports Linux as a development platform. If you have a linux machine already, great; if you don't, not to worry. We have several machines in the lab for you to borrow or you can install linux or a parallels application on your own machine (and even still keep Mac/Windows) if you want. More on that later.
 
-p. Learning everything you need to know can be tricky so there are 6 tutorials/lessons/projects to help you learn about our team! Whenever you complete one let one of us know, we track progress on one of the whiteboards! The assignments range from taking 30 minutes to a few hours so don't feel like you need to get everything done at once! Each assignment is a section below. Good luck! And don't hesitate to ask a team member any questions you have!
+p. Learning everything you need to know can be tricky so there are 6 tutorials/lessons/projects to help you learn about our team! Whenever you complete one let one of us know! The assignments range from taking 30 minutes to a few hours so don't feel like you need to get everything done at once! Each assignment is a section below. Good luck! And don't hesitate to ask a team member any questions you have!
 
 h2. Newbie Course!
 
