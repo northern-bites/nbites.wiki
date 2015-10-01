@@ -17,3 +17,9 @@ In 2010 the Northern Bites made the quarterfinals in Singapore, but lost to even
 In 2011 the Northern Bites made the round of 16, but failed to advance to the quarterfinals for the first time since winning the tournament in 2007.
 
 In 2012 the Northern Bites won their pool in Mexico City and made it to the round of 16, scoring an impressive 11 goals with only 9 goals against before being eliminated. This is the 7th year in a row the team has gone to the sweet 16.
+
+In 2013, the Northern Bites finished 2nd at the US Open and in the top 8 at RoboCup 2013 in Eindhoven.
+
+In 2014, the Northern Bites finished 3rd at the US Open.
+
+In 2015, the Northern Bites finished 2nd at the US Open, and won 8th in the Drop-In Challenge in Hefei, China at RoboCup 2015.
