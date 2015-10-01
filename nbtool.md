@@ -1,5 +1,18 @@
 # **nbtool** is the Northern Bites' new java tool.  It is designed to aid debugging and productivity.
 
+
+**To run the tool:** cd in nbites/src/nbtool and enter the command:
+
+        ./RUNnbtool
+
+**To run nbcross:** while the tool is running, cd into nbites/src/nbcross and run the command:
+
+     make nbcross
+
+If everything works correctly, the 'cpp' label in the sidebar on the right of the tool should turn green!
+
+***
+
 *This document also covers the logging and control frameworks that integrate with nbtool*
 
 first version : 
