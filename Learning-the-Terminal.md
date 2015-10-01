@@ -13,7 +13,7 @@ Some useful commands for the terminal are:
 * **grep** - the fastest way to find anything, e.g. `grep Robot *.java` would find all instances of "Robot" in every file ending in ".java"
 
 
-The best way to learn these is to try them out yourself! Bowdoin's own Professor Barker wrote this really nice [crash course](Unix_Crash_Course.pdf) that will show you how to use the commands listed above.
+The best way to learn these is to try them out yourself! Bowdoin's own Professor Barker wrote this really nice [crash course](https://www.bowdoin.edu/~sbarker/unix/) that will show you how to use the commands listed above.
 
 You can find some more tutorials and walkthroughs [HERE](http://www.ee.surrey.ac.uk/Teaching/Unix/) . Tutorials 1-4 should be more than enough to get you started and only take a few minutes apiece. The University of Surrey (that provide the tutorial) use a different system than is on Ubuntu. While almost all of the commands are the same, a few are slightly different, so if something doesn't do what you expect, talk to a team member about it.
 
