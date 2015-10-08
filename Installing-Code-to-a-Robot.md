@@ -20,7 +20,7 @@ Most of the fields are correct already, but some need to be changed. Specificall
 
 **CMAKE_BUILD_TYPE:** `release`
 
-**COLOR_TABLE:** \<path to your color table file\> (usually in `../../data/tables`)
+**COLOR_TABLE:** \<path to your color table file\> (usually in `../../data/tables`) (Typically whatever is in here already is fine.)
 
 **USE_LOGGING:** Turn on logging to enable logging! 
 
