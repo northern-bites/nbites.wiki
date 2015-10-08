@@ -19,3 +19,11 @@ Make the robot dance! [This](https://raw.github.com/wiki/northern-bites/nbites/d
 See the joint angles for the dance in the video [here](https://raw.github.com/wiki/northern-bites/nbites/Macarena.py).
 
 *Caveat: Weird joint angles are a very good way to break robots. Please be careful that the joint angles you choose are possible without straining the Nao's motors.*
+
+#### How to test your motion
+We have a player called pKicker (located in nbites/src/man/behaviors/players/pKicker.py) that we use for testing individual SweetMoves. Open the player's states file (located in nbites/src/man/behaviors/players/KickerStates.py) and edit the appropriate line in the 'kick' state like so:
+` player.executeMove(SweetMoves.NAME-OF-YOUR-NEW-MOTION-HERE) ` 
+
+Then, save the file and install pKicker to the robot in 
+` nbites/src/man ` by cd-ing to this directory and using the command 
+` make cross` 
