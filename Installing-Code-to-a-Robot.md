@@ -41,3 +41,7 @@ In the shell, run `man restart && naolog` (`naolog` will have the robot print ou
 Once it has stopped printing, you know it is done restarting. Make sure the robot is sitting down before you restart, because it will fall down if you restart while the robot is standing!
 
 Remember that when you first start the robot, it will be in initial state (and probably not doing anything). Single chest button presses switch the states. The order is: Initial -> Ready -> Set -> Playing <-> Penalized (any button presses after the robot is in playing will just switch the robot between penalized and playing; to return to initial do four button presses)
+
+### Turning off the robot
+Remember to turn off the robot when you're done! `man stop` will stop man (our code) on the robot without turning it off; `done` will do this and will also turn off the robot. MAKE SURE THE ROBOT IS SITTING BEFORE YOU ENTER THESE COMMANDS because they will remove joint stiffnesses and the robot will FALL if she is NOT sitting, and this is BAD!
+Alternatively, you can hold down the chest button until you hear a sad robot noise to turn it off. 
