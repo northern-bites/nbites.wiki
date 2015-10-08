@@ -18,11 +18,13 @@ Most of the fields are correct already, but some need to be changed. Specificall
 * 2 and 3 are defensive players if you're using pBrunswick
 * 4 and 5 are offensive players if you're using pBrunswick; 4 will always chase the ball
 
+**BUILD_PROTOBUF:** `off`
+
 **CMAKE_BUILD_TYPE:** `release`
 
 **COLOR_TABLE:** \<path to your color table file\> (usually in `../../data/tables`) (Typically whatever is in here already is fine.)
 
-**USE_LOGGING:** Turn on logging to enable logging! 
+**USE_LOGGING:** Turn on logging to enable logging! This will let you connect to the robot through our tool, which is super handy even if you aren't logging.
 
 **V5_ROBOT:** Turn on if you are using a v5 robot (superhero or music artist name); turn off if you are using a v4 robot (Firefly character name)
 
@@ -42,7 +44,12 @@ Once it has stopped printing, you know it is done restarting. Make sure the robo
 
 Remember that when you first start the robot, it will be in initial state (and probably not doing anything). Single chest button presses switch the states. The order is: Initial -> Ready -> Set -> Playing <-> Penalized (any button presses after the robot is in playing will just switch the robot between penalized and playing; to return to initial do four button presses)
 
+So to get to playing press the chest button three times! It should say 'GAME_PLAYING' when it is in the correct state. The chest button should be green.
+
+Our robots get tired quickly so make sure you kill stiffnesses by tapping the chest button twice when you are not actively running the robot around. To reenable stiffnesses when you are ready press the chest button three times.
+
 ### Turning off the robot
 Remember to turn off the robot when you're done! `man stop` will stop man (our code) on the robot without turning it off; `done` will do this and will also turn off the robot. MAKE SURE THE ROBOT IS SITTING BEFORE YOU ENTER THESE COMMANDS because they will remove joint stiffnesses and the robot will FALL if she is NOT sitting, and this is BAD!
+Two chest button presses remove stiffnesses. 
 
 Alternatively, you can hold down the chest button until you hear a sad robot noise to turn it off. 
