@@ -6,7 +6,6 @@ Welcome to the exercises page! Here we will link you to all the useful things we
 * [[Learning the Terminal]]
 * [[Setup a Computer and Compile Our Code]]
 * [[Learning Git]]
-* [[Color Table Tutorial]]
 
 #### Learn Our Languages
 * [Go learn Python](http://docs.python.org/tutorial/)
@@ -23,3 +22,7 @@ Welcome to the exercises page! Here we will link you to all the useful things we
 #### Introductory Behaviors Exercises
 * [[Make a Motion]]
 * [[Make a Behavior]]
+
+
+##### Misc
+* [[Color Table Tutorial]]
