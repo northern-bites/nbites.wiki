@@ -16,6 +16,7 @@ Welcome to the exercises page! Here we will link you to all the useful things we
 
 #### Essential Skills
 * [[Connecting to a Robot]]
+* [What The Robot Button Presses Do](https://github.com/northern-bites/nbites/wiki/Button-Presses)
 * [[How to Take a log]]
 * [Learn About the Tool](https://github.com/northern-bites/nbites/wiki/nbtool)
 
