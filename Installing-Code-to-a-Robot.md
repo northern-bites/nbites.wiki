@@ -44,4 +44,5 @@ Remember that when you first start the robot, it will be in initial state (and p
 
 ### Turning off the robot
 Remember to turn off the robot when you're done! `man stop` will stop man (our code) on the robot without turning it off; `done` will do this and will also turn off the robot. MAKE SURE THE ROBOT IS SITTING BEFORE YOU ENTER THESE COMMANDS because they will remove joint stiffnesses and the robot will FALL if she is NOT sitting, and this is BAD!
+
 Alternatively, you can hold down the chest button until you hear a sad robot noise to turn it off. 
