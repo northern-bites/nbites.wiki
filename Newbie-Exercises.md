@@ -14,11 +14,13 @@ Welcome to the exercises page! Here we will link you to all the useful things we
 * [Python in Ten Minutes](http://www.stavros.io/tutorials/python/)
 * [Learn Python Through Exercises](http://learnpythonthehardway.org/book/ex0.html) (cool)
 * [[Practice Python]]
+
 ###### C++
 * [Go learn C++](http://www.cplusplus.com/doc/tutorial/introduction/)
 * [Student guide to C++](https://www.bowdoin.edu/~sbarker/teaching/courses/fall15/os/files/intro-to-cpp.pdf) (especially good for those who already know some object-oriented language)
 * [C++ Tutorial](http://www.danzig.us/cpp/) (Great C++ tutorial, from basics to more advanced (take a look at the table of contents first and just jump around if you’re refreshing) 
 * [Practice C++](https://github.com/northern-bites/nbites/wiki/Practice-C-plus-plus)
+
 ###### Java
 * [Interactive Java Tutorial](http://www.learnjavaonline.org/)
 * [TutorialsPoint Java](http://www.tutorialspoint.com/java/)
