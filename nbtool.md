@@ -35,6 +35,8 @@ The simplest and quickest part of the new system to use is nbtool.  To run the t
 
 `java -version`
 
+Install java on ubuntu here: https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get
+
 With 1.7 or better, you can copy the entire [nbites](https://github.com/northern-bites/nbites) directory from any team member who has built the tool.  Then execute [RUNnbtool-nobuild](https://github.com/northern-bites/nbites/blob/master/src/nbtool/RUNnbtool-nobuild) (with a correctly set NBITES_DIR variable – see below).
 
 To compile the tool, you must have a java SDK (Standard Development Kit) version 1.7 or higher.  To check your sdk version, execute
