@@ -42,6 +42,9 @@ This will move all of the files to their correct places, set up nbites system co
 
 Reboot the robot just to make sure everything looks good--the new driver won't go into effect until after a reboot. You should now be able to log in as usual, ie ssh nao@\<robot-name\> .local, using the normal password.
 
+## 6. Install Boss
+
+Install Boss on the robot by making boss locally (in src/boss) and scping it over to the robot (from the /build directory)
 
 ## What This Accomplishes (Northern Bites Customizations)
 
