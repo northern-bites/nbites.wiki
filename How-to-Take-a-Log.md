@@ -38,7 +38,7 @@ Also make sure you kill stiffnesses by tapping the chest button twice when you a
 Make a new folder in the logs directory to save your logs to. The preferred location for logs is in the `nbites/data/logs` directory with a sub-directory named for the robot. To do this easily through the terminal: `cd` to `nbites/data/logs` and use the command `mkdir [insert-your-descriptive-log-name-here]`
 
 ### 8. Open and configure the tool
-In another terminal window or tab, `cd` to the `nbites/src/tool` directory and run the command `./RUNnbtool` to start the tool. 
+In another terminal window or tab, `cd` to the `nbites/src/nbtool` directory and run the command `./RUNnbtool` to start the java tool. 
 
 In the furthest left sidebar: under "directory", select "choose" and navigate to the log directory you just created. Under "robot", enter the robot name in the text box. If you want to save the logs (ie, you are not just trying to stream but want to keep the logs in your folder) select "save streamed logs to disk". 
 
