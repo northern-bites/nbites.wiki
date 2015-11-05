@@ -18,6 +18,7 @@ h2. Beginner stuff
 ** [[Wired Connections on Linux]]
 ** [[Fixing Linux Bootloader Issues]]
 
+* [[Choosing an Editor]]
 * [[Writing Code]]
 * [[Practical Nao]]
 * [[C++ Guide]]
