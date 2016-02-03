@@ -53,6 +53,7 @@ h2. Overviews of the man major components
 ** [[Motion Kicks]]
 * [[Memory]]
 ** [[Logging]]
+* [[Obstacle Detection Module]]
 
 h2. Support Systems
 * [[nbtool]]
