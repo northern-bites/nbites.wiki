@@ -9,7 +9,7 @@ h2. Beginner stuff
 * [[Beginner's Guide]]
 ** [[Newbie Exercises]]
 
-* [["Project List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing]]
+"Project List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing
 
 * [[Setting Up Your Computer]]
 ** [[Installing Linux]]
