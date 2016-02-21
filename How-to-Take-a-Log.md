@@ -35,7 +35,7 @@ It should say 'GAME_PLAYING' when it is in the correct state. The chest button s
 Also make sure you kill stiffnesses by tapping the chest button twice when you are not actively running the robot around.
 
 ### 7. Make a folder for your logs
-Make a new folder in the logs directory to save your logs to. The preferred location for logs is in the `nbites/data/logs` directory with a sub-directory named for the robot. To do this easily through the terminal: `cd` to `nbites/data/logs` and use the command `mkdir [insert-your-descriptive-log-name-here]`
+Make a new folder in the logs directory to save your logs to. The preferred location for logs is in the `nbites/data/logs` directory with a sub-directory named for the robot, and then an additional directory for each log you take. To do this easily through the terminal: `cd` to `nbites/data/logs` and use the command `mkdir [robot-name]`. Then, within that folder make another directory with `mkdir [insert-your-descriptive-log-name-here]`. You can also type your descriptive log name directly into the tool and it will automatically create a folder if none already exists.
 
 ### 8. Open and configure the tool
 In another terminal window or tab, `cd` to the `nbites/src/nbtool` directory and run the command `./RUNnbtool` to start the java tool. 
