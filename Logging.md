@@ -1,5 +1,7 @@
 ### Practical stuff
 
+THIS IS THE OLD SYSTEM THAT WE DON'T USE ANYMORE.
+
 To take a log you must:
 
 1. Have USE_LOGGING set to on when you make cross. Press `c` with logging on to see the logging options, and select which logs you want to take.
