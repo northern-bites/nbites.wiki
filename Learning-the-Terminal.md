@@ -1,4 +1,4 @@
-The terminal is the cool black and white screen with the white blinking cursor that you see in any movie, and it helps us to easily do most everything that we do. Using the terminal you can do everything you could do through the graphical interface, and much more.
+The terminal is the cool black and white screen with the white blinking cursor that you see in any movie, and it helps us to easily do most everything that we do. The terminal is a more direct means for the user to communicate with the computer than normal. Using the terminal you can do everything you could do through the graphical interface, and much more.
 
 
 Some useful commands for the terminal are:
