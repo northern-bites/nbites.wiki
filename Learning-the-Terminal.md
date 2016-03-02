@@ -1,5 +1,8 @@
-The terminal is the cool black and white screen with the white blinking cursor that you see in any movie, and it helps us to easily do most everything that we do. The terminal is a more direct means for the user to communicate with the computer than normal. Using the terminal you can do everything you could do through the graphical interface, and much more.
+The terminal is the cool black and white screen with the white blinking cursor that you see in any movie, and it helps us to easily do most everything that we do. The terminal is a more direct means for the user to communicate with the computer. Using the terminal you can do everything you could do through the graphical interface, and much more.
 
+**To access the terminal:**
+* **On a mac**(Good for practice or if you haven't installed Ubuntu yet): Go to Applications and select "terminal," OR use spotlight search (the magnifying glass icon in the upper right hand corner of the screen) and search "terminal" 
+* **In Ubuntu**: Open the Dash by clicking the Ubuntu icon in the upper-left, type "terminal", and select the Terminal application from the results that appear. OR Hit the keyboard shortcut Ctrl - Alt + T
 
 Some useful commands for the terminal are:
 
