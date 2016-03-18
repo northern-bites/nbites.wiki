@@ -3,7 +3,7 @@ Although you may not know it, the wiki is actually its very own git repository. 
 **Please Note:** use png as the file type for images. They seem to be displayed the best
 
 ![test](/Users/christinazafren/Desktop/cute-animal-comics-liz-climo-2-161.png)
-
+![test2](http://research.bowdoin.edu/robocup/files/2015/07/DSC001782.png)
 Long story short, the easiest way (currently) to add images directly to the wiki without first hosting them somewhere else on the internet is this:
 
 1. Choose your image files. Please, no spaces in the name.
