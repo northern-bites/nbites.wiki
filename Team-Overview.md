@@ -1,6 +1,6 @@
 ## Team Overview
 
-The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College.6
+The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College.
 
 The Northern Bites began in 2005 as an honors project by Greydon Foil ('05).  The team competed in the U.S. Open that year and did not score a goal, but did earn a 0-0 tie.
 
