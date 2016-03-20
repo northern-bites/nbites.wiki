@@ -1,3 +1,11 @@
+#### BEGINNER'S NOTE: You *need* to install Ubuntu 14.04 LTS 32-bit.
+
+Ubuntu 15.xx won't work. Ubuntu 16.xx won't work. Any 64-bit Ubuntu won't work.
+
+
+***
+
+
 If you would like to install Ubuntu, see [this page](https://help.ubuntu.com/community/Installation). You will most likely need an installation LiveCD, from which you can install the operating system. If it's going to be the only OS on your computer, the process is fairly straightforward. However, most team members are loath to part with OSX or Windows, and thus run Parallels or dual-boot. 
 
 ### DUAL BOOTING###
