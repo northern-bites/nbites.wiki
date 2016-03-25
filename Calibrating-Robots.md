@@ -65,4 +65,4 @@ The internal flag to take a log for a single frame (so that it doesn't stream tr
 
 evanchoyt@gmail.com with any questions!
 
-Bites interested in calibration should calini@bowdoin.edu !
+Bites interested in calibration spring/summ 2016 should talk to calini@bowdoin.edu !
