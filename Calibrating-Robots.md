@@ -64,3 +64,5 @@ The tool passes logs internally between nbcross and nbtool. Logs that have three
 The internal flag to take a log for a single frame (so that it doesn't stream tripoints like in other states) are set in the pCalibrate player code in behaviors. It is a sole environment variable which is inspected in the logImage() method in the Vision Module. Logs with with this flag have a "Black Star" tuple, which is used within the Vision Module during calibration to know to look for lines of reversed polarity (because these "field lines" go from light to dark to light, instead of dark light dark like a soccer field.
 
 evanchoyt@gmail.com with any questions!
+
+Bites interested in calibration should calini@bowdoin.edu !
