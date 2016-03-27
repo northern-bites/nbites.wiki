@@ -6,6 +6,11 @@ If you're interested to find out more about the team and its endeavors then visi
 
 Without further ado, links!
 
+h2. Northern Bites Websites
+*Northern Bites Website: :http://research.bowdoin.edu/robocup/
+*Northern Bites Slack: https://northernbites.slack.com/messages/welcome/
+
+
 h2. Project List!
 
 "Project List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing
