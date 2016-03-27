@@ -8,8 +8,8 @@ Without further ado, links!
 
 h2. Northern Bites Websites
 
-*Northern Bites Website: :http://research.bowdoin.edu/robocup/
-*Northern Bites Slack: https://northernbites.slack.com/messages/welcome/
+* Northern Bites Website:http://research.bowdoin.edu/robocup/
+* Northern Bites Slack:https://northernbites.slack.com/messages/welcome/
 
 
 h2. Project List!
