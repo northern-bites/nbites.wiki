@@ -16,7 +16,7 @@ h2. Project List!
 
 "Project List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing
 
-h2. Beginner stuff
+h2. Beginner stuff: How to Robocup
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
 ** [[Newbie Exercises]]
