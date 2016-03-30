@@ -14,9 +14,10 @@ In order for you to be able to connect to a robot over ethernet by just typing i
 ```
 sudo vim /etc/hosts
 ```
-and copy & paste the following
+and copy & paste the following at the bottom of the file
 
 ```
+#RoboCup
 169.254.75.21 avril.local
 169.254.75.18 ringo.local
 169.254.75.22 batman.local
