@@ -29,6 +29,7 @@ h2. Beginner stuff: How to Robocup
 ** [[Configuring Qt Creator]]
 ** [[Wired Connections on Linux]]
 ** [[Fixing Linux Bootloader Issues]]
+** [[Establishing Ethernet Connection to a Robot from Parallels]]
 
 * [[Choosing an Editor]]
 * [[Writing Code]]
