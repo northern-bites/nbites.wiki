@@ -2,18 +2,16 @@ h1. Northern Bites
 
 The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College. 
 
-If you're interested to find out more about the team and its endeavors then visit the "Northern Bites website":http://research.bowdoin.edu/robocup/ or check out our [[Team Overview]]. This wiki will guide you through starting off using our code and the way it works. It is far from a complete description of our code base, but if there is something that you can't find on the wiki and you think would be useful then make sure to add it! Also you can also ask the living wikis (a.k.a "team members":https://github.com/northern-bites) about anything.
+WELCOME TO THE IN-PROGRESS WIKI. IT IS IN THE MIDDLE OF BEING COMPLETELY OVERHAULED! IF YOU CAN'T FIND ANYTHING OR WANT TO CONTRIBUTE TO ANY PAGE EMAIL rzafren@bowdoin.edu. 
 
-WELCOME TO THE IN-PROGRESS WIKI. IT IS IN THE MIDDLE OF BEING COMPLETELY OVERHAULED! IF YOU NEED TO SEARCH FOR ANY OF THE OLD PAGES THEY CAN BE FOUND SOMEWHERE IN THE LINK BELOW IN ALPHABETICAL ORDER WOOHOO. IF YOU CAN'T FIND ANYTHING (SHOCKING WITH THE CURRENT ORGANIZATION) OR WANT TO CONTRIBUTE TO ANY PAGE EMAIL rzafren@bowdoin.edu. 
-
+The ENTIRE previous version of the wiki can currently be found at the link below:
 [[OLD HOME]]
 
-h2. Northern Bites Websites
+h2. Northern Bites Websites:
 
 * "Northern Bites Blog":http://research.bowdoin.edu/robocup/
-* "Northern Bites Slack":https://northernbites.slack.com/messages/welcome/ (E-mail jlittle@bowdoin.edu if you need help setting up your slack account)
+* "Northern Bites Slack":https://northernbites.slack.com/messages/welcome/ (E-mail jlittle@bowdoin.edu if you need help setting up your slack account or with anything slack-related)
 
-
-h2. Project List!
+h2. Current Project List:
 
 "Project List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing
