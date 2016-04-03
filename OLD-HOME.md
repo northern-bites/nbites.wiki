@@ -14,7 +14,7 @@ If you're interested to find out more about the team and its endeavors then visi
 
 "Project List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing
 
-## Beginner stuff: How to Robocup
+## Beginner stuff
 * [[So You Want to Join the Northern Bites]]
 * [[Beginner's Guide]]
 ** [[Newbie Exercises]]
