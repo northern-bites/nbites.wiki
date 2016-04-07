@@ -18,8 +18,16 @@ h2. Current Project/Ideas List
 
 h2. Beginner Stuff
 
-h2. How-to
+h2. How-tos 
+
+h2. Systems
+
+* Vision
+* Localization
+* Motion
+* Communication
+* Behavior
+* Tool
+* Architecture 
 
 h2. Pre-game and game play
-
-h2.  
