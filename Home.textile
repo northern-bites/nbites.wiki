@@ -30,4 +30,4 @@ h2. Systems
 * Tool
 * Architecture 
 
-h2. Pre-game and game play
+h2. Game Day! 
