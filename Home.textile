@@ -18,7 +18,7 @@ h2. Current Project/Ideas List
 
 h2. Beginner Stuff
 
-h2. "How To...":[[How to Home]]
+h2. "How To...":[[How to Home Page]]
 
 h2. Systems Information
 
