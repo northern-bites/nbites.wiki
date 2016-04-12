@@ -18,9 +18,9 @@ h2. Current Project/Ideas List
 
 h2. Beginner Stuff
 
-h2. How-tos [[How to Home]]
+h2. "How To...":[[How to Home]]
 
-h2. Systems
+h2. Systems Information
 
 * Vision
 * Localization
