@@ -1,4 +1,23 @@
-1. [[How to Take a Log]]
-2. [[Connecting to a Robot]]
-3. [[Adding Images to the Wiki]]
-4. etc. 
+In Alphabetical order: 
+
+* [[Adding Images to the Wiki]] 
+* [[adding editing protobufs]]
+* [[Configuring Git]]
+* [[Configuring Qt Creator]]
+* [[Connecting to a Robot]]
+* [[converting old logs]]Writing code
+* [[Establishing Ethernet Connection to a Robot from Parallels]]
+* [[Flash and configure a nao]]
+* [[How to Make a Color Table]]
+* [[How to Take a Log]]
+* [[Installing Code to a Robot]]
+* [[Installing Linux]]
+* [[Learning Git]]
+* [[Learning the Terminal]]
+* [[Linux Setup]]
+* [[Make a Behavior]]
+* [[Nbites cmake setup]]
+* [[Port Configuration]]
+* [[Setting Up Your Computer]]
+* [[Setup a computer and compile our code]]
+* [[Using Monitor for Camera Parameters]]
