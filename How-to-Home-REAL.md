@@ -5,7 +5,7 @@ In Alphabetical order:
 * [[Configuring Git]]
 * [[Configuring Qt Creator]]
 * [[Connecting to a Robot]]
-* [[converting old logs]]Writing code
+* [[converting old logs]]
 * [[Establishing Ethernet Connection to a Robot from Parallels]]
 * [[Flash and configure a nao]]
 * [[How to Make a Color Table]]
