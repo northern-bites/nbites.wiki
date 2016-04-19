@@ -46,6 +46,27 @@ Reboot the robot just to make sure everything looks good--the new driver won't g
 
 Install Boss on the robot by making boss locally (in src/boss) and scping it over to the robot (from the /build directory)
 
+In src/man/boss build boss with the defaults (make cross, configure, then make). Change into the build/boss directory and scp boss to the robot with the command:
+
+
+    scp libboss.so nao@<ROBOT ADDRESS>:~/nbites/lib
+
+Once that completes successfully, ssh into the robot and use nano to alter the autoload file so that the robot uses boss! Use the command:
+
+
+
+    nano naoqi/preferences/autoload.ini 
+
+
+And then, edit the autoload.ini to:
+
+
+    [user]
+
+    /home/nao/nbites/lib/libboss.so
+
+
+
 ## What This Accomplishes (Northern Bites Customizations)
 
 The copy-files.sh script just copies all of the necessary robot files into the home folder.
