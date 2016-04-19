@@ -49,7 +49,8 @@ Install Boss on the robot by making boss locally (in src/boss) and scping it ove
 In src/man/boss build boss with the defaults (make cross, configure, then make). Change into the build/boss directory and scp boss to the robot with the command:
 
 
-    scp libboss.so nao@<ROBOT ADDRESS>:~/nbites/lib
+    scp libboss.so nao@<ROBOT ADDRESS>:/home/nao/nbites/lib/
+
 
 Once that completes successfully, ssh into the robot and use nano to alter the autoload file so that the robot uses boss! Use the command:
 
