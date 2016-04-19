@@ -16,7 +16,7 @@ Note: The USB key won't mount if you've flashed a Nao image to it. It will look 
 
 Place the USB key in the robot's head. GOLD PRONGS ON THE STICK GO UP. 
 
-Hold the chest button down for 5 seconds (it will turn blue) rather than the usual one push to turn the robot on. This signals that it should update. The update will occur during the boot. See [here](http://www.aldebaran-robotics.com/documentation/nao/led_messages.html#nao-manual-ears-on-upgrade) for an explanation of the ear lights.
+Hold the chest button down for 5 seconds (it will turn blue) rather than the usual one push to turn the robot on. This signals that it should update. The update will occur during the boot. See [here](http://doc.aldebaran.com/1-14/nao/led_messages.html#f1) for an explanation of the ear lights.
 
 Make sure to have the Nao plugged into the ethernet so that it will come up on the wired interface. Its IP should be nao.local.
 
