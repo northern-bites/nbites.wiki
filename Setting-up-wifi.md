@@ -1,6 +1,7 @@
-On the robot:
+On the robot in:
 
-    etc/init.d/nbwireless
+    nano etc/init.d/nbwireless
+
 
     
     start() {
@@ -11,3 +12,4 @@ On the robot:
       ifconfig wlan0 139.140.192.21 netmask 255.255.255.0
     }
 
+Then, from root, run nbwireless restart
