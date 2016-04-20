@@ -44,6 +44,8 @@ Reboot the robot just to make sure everything looks good--the new driver won't g
 
 ## 6. Install Boss
 
+First make cross and make install to the robot. This will set up lib, etc. on the robot. 
+
 Install Boss on the robot by making boss locally (in src/boss) and scping it over to the robot (from the /build directory)
 
 In src/man/boss build boss with the defaults (make cross, configure, then make). Change into the build/boss directory and scp boss to the robot with the command:
