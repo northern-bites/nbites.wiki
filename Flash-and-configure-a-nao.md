@@ -11,6 +11,8 @@ Click "Write" to run the flasher.
 
 Note: The USB key won't mount if you've flashed a Nao image to it. It will look empty... this is ok.
 
+Note: I have run into issues flashing with one of the sticks. Best experience has been with the 2.1 stick with the black label and the stick with a green dot. 
+
 
 ## 2. Boot Robot WITH USB KEY
 
