@@ -12,6 +12,9 @@ Common robocup terms + slang, jargon, etc
 "Flashing"
 > It's not what you think. It actually means reinstalling nao key into a robot that has returned from Aldebaran (after being fixed). Done using a flash drive (hence the name). Afterwards, the code must be reinstalled to the robot. 
 
+"Flipped" 
+> When a Robot thinks it is playing for the other team. Occasionally happens in real soccer as well.  
+
 "Nao" 
 > The Naos are humanoid robots that we use for Robocup. They are made by the company Aldebaran. [About Nao](https://www.aldebaran.com/en/cool-robots/nao)
 
