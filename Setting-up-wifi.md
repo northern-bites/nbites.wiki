@@ -13,3 +13,13 @@ On the robot in:
     }
 
 Then, from root, run nbwireless restart
+
+ALSO BETTER FIX, ty phil:
+
+in etc/wpa supplicant/wpa supplicant.conf
+Add:
+
+    proto=WPA WPA2
+
+
+This helps
