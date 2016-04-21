@@ -22,4 +22,5 @@ Add:
     proto=WPA WPA2
 
 
-This helps
+Also, thanks to phil:
+In etc/init.d/ there are two connman scripts that seem to interfere with the wifi. Rename these to _connman so they cannot execute. This is a TODO for fixing the setup script. 
