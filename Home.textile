@@ -20,7 +20,7 @@ h2. Beginner Stuff
 
 h2. [[How to Home]]
 
-h2. Systems Information
+h2. [[Areas of the Codebase]]
 
 * Vision
 * Localization
