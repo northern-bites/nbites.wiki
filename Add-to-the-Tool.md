@@ -1,3 +1,5 @@
+** **WARNING: This page is part of the LEGACY WIKI - information included here is possibly out of date.** **
+
 ### Overview
 The Tool is the Northern Bites' offboard data inspection and management tool. You can learn a little about the technical specifics of the tool on [its dedicated wiki page](https://github.com/northern-bites/nbites/wiki/Tool). This tutorial will teach you how to create and add new modules to the QTool, expanding its functionality.
 
