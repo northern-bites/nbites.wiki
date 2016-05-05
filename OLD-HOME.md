@@ -1,4 +1,4 @@
-** **WARNING: This page is part of the LEGACY WIKI - information included here is possibly out of date! Use at your own risk!** **
+** **WARNING: This page is part of the LEGACY WIKI - information included here is possibly out of date. Use at your own risk!** **
 
 # Northern Bites
 
