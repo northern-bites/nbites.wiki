@@ -1,6 +1,6 @@
 h1. Northern Bites
 
-The Northern Bites are a RoboCup team composed of undergraduate students from Bowdoin College. 
+The "Northern Bites":https://en.wikipedia.org/wiki/List_of_medically_significant_spider_bites are a RoboCup team composed of undergraduate students from Bowdoin College. 
 
 WELCOME TO THE IN-PROGRESS WIKI. IT IS IN THE MIDDLE OF BEING COMPLETELY OVERHAULED! IF YOU CAN'T FIND SOMETHING OR WANT TO CONTRIBUTE TO ANY PAGE EMAIL rzafren@bowdoin.edu. 
 
