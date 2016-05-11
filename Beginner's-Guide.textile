@@ -2,9 +2,8 @@ h1. Beginner's Guide
 
 h2. Welcome
 
-p. Welcome to the RoboCup team. We are always pleased to get new members and we're excited about your interest in helping out. Participating on the team is a fun and rewarding experience (plus you get hands-on experience with a large codebase, group code, version control, C++, Python, Java, etc. which you will almost NEVER learn in a class and is highly valued afterwards in the "real" world). Plus it is an awesome chance to do some undergraduate research and even publish a paper. It is great to be able to work on some code and then see the changes that you have made make a difference in the way that the Nao plays.
-
-p. The Bowdoin RoboCup wiki is "here":https://github.com/northern-bites/nbites/wiki. Explore the different pages that are in it so you can start learning about our system.
+p. Welcome to the RoboCup team. We are always pleased to get new members and we're excited about your interest in helping out. Participating on the team is a fun and rewarding experience (plus you get hands-on experience with a large codebase, 
+group code, version control, C++, Python, Java, etc. which you will almost NEVER learn in a class and is highly valued afterwards in the "real" world). Plus it is an awesome chance to do some undergraduate research and even publish a paper. It is great to be able to work on some code and then see the changes that you have made make a difference in the way that the Nao plays.
 
 p. The number to the lab is 798-7125 or x7125. If you don't have card access, call before coming down to see if someone is around to let you in, or call to be let in because we can't always hear you knock. After you join, we'll get you card access to the door.
 
