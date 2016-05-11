@@ -9,8 +9,9 @@ The ENTIRE previous version of the wiki can currently be found at the link below
 
 h2. Northern Bites Websites
 
-* "Northern Bites Blog":http://research.bowdoin.edu/robocup/
-* "Northern Bites Slack":https://northernbites.slack.com/messages/welcome/ (E-mail jlittle@bowdoin.edu if you need help setting up your slack account or with anything slack-related)
+* "Blog":http://research.bowdoin.edu/robocup/
+* "Facebook":https://www.facebook.com/Northern.Bites.Robocup/?fref=ts
+* "Slack":https://northernbites.slack.com/messages/welcome/ (E-mail jlittle@bowdoin.edu if you need help setting up your slack account or with anything slack-related)
 
 h2. Current Project/Ideas List
 
