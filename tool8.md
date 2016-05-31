@@ -29,5 +29,16 @@ this will also ensure that your machine has java of required version (7).
 
 - See [java log interface](https://github.com/philipkoch/nbites/blob/tool8/src/nbtool/src/nested/nbtool/data/log/Log.java) and [c++ log interface](https://github.com/philipkoch/nbites/blob/tool8/src/share/logshare/Log.hpp) 
 
-- nbtool now built with ant,
+- logging and controlling a robot is done by duplexing one socket.
+
+- nbcross may connect to remote hosted tools.  use
+ ```
+nbcross -s address_of_tool
+ ```
+this is very useful if you wish to run your java nbtool and nbcross instance on different virtual machines.
+
+- support for automatic unit tests in [c++](https://github.com/philipkoch/nbites/blob/tool8/src/share/logshare/utilities-test.hpp) and [java](https://github.com/philipkoch/nbites/tree/tool8/src/nbtool/src/nested/nbtool/util/test) 
+ - to run java unit tests, add 'tests' argument to tool invocation
+ - c++ tests run automatically by nbcross
+
 ### detailed structure
