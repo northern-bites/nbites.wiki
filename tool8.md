@@ -14,8 +14,8 @@ Enforces log structure and eases log parsing.
 
 - Log data field and full log header no longer visible.  Instead, each log is divided into
 
-- - global log header as json object
+ - global log header as json object
 
-- - array of blocks, each with data and individual json object.
+ - array of blocks, each with data and individual json object.
 
 ### detailed structure
