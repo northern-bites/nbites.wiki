@@ -29,4 +29,4 @@ h2. [[Game Day]]
 
 h2. [[How Tos]]
 
-h2. [[Robocup A-Z]]
+h2. [[RoboCup A-Z]]
