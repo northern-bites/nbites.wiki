@@ -41,4 +41,17 @@ this is very useful if you wish to run your java nbtool and nbcross instance on 
  - to run java unit tests, add 'tests' argument to tool invocation
  - c++ tests run automatically by nbcross
 
+- nbcross functions now accept variable arguments.  note that all functions are created with
+```
+NBCROSS_FUNCTION(name, va, ...)
+```
+where va is a bool indicating variable arguments, and the variadic macro args is an optional list of *required* arguments.
+
+ - this macro must be immediately followed by
+```
+ (const std::vector<nbl::logptr> &arguments){ /* your function defition */ }
+```
+
+The parenthesized statement is to make clear the arguments to your function, and is then followed by the bracketed function definition.
+
 ### detailed structure
