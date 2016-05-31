@@ -1,3 +1,5 @@
+# NOW SEE [tool8](https://github.com/northern-bites/nbites/wiki/tool8)
+
 # **nbtool** is the Northern Bites' new java tool.  It is designed to aid debugging and productivity.
 
 
