@@ -22,7 +22,7 @@ Using the Tool:
 Other, In Alphabetical order: 
 * [[Adding Images to the Wiki]] 
 * [[Configuring Git]]
-* [[adding editing protobufs]]
+* [[Adding / Editing Protobufs|Protobufs]]
 * [[Using Monitor for Camera Parameters]]
 
 Legacy How-To Pages:
