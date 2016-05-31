@@ -1,5 +1,5 @@
 * [[Architecture]]
-* [[Behavior]]
+* [[Behaviors]]
 * [[Communication]]
 * [[Localization]]
 * [[Motion]]
