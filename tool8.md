@@ -13,7 +13,7 @@ Enforces log structure and eases log parsing.
 - [ant](http://ant.apache.org/) is required to build the tool.  use
  ```
     sudo apt-get update
-    sudo apt-get ant
+    sudo apt-get install ant
  ```
 this will also ensure that your machine has java of required version (7).
 
