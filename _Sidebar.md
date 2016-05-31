@@ -7,7 +7,7 @@
 [[Areas of the Codebase]]
 
 * [[Architecture]]
-* [[Behavior]]
+* [[Behaviors]]
 * [[Communication]]
 * [[Localization]]
 * [[Motion]]
