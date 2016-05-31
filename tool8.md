@@ -53,4 +53,23 @@ NBCROSS_FUNCTION(name, va, ...)
 
   The parenthesized statement is to make clear the arguments to your function, and is then followed by the bracketed function definition.
 
+- log sorting / searching / streaming is hard coded to typical values which are 'supposed/typically' to be correct.
+
+- nbtool has it's own system independent file chooser
+ - use tab like on a command line
+ - allows creation of arbitrary path structure
+ - shows current directory contents, which are click-selectable.
+ - may use drag and drop file selection (who does this???)
+ - idk. It is easier.  Use it.  Also it's mandatory so.
+
+- Log views must specify what log classes they support in their implementation.
+- Log view is instantiated on startup to check conformance.
+- VisionView provides functionality duplicated over many vision-type views.
+- numerous general static classes in nbtool.util provide utility
+ - ClassFinder for finding all instances of code in our codebase
+ - Debug for debugging output levels and colors.  Also, code location in printout
+ - Robots for getting full list of robots along with hostnames and ip addresses.
+ - SharedConstants for defining constants in LOGGING_CONSTANTS.json to use in both c++ and java
+  - note this class is mirrored in Log.hpp (c++)
+
 ### detailed structure
