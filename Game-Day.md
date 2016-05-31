@@ -1,1 +1,3 @@
 Rules
+
+[[Pre-Game Checklist]]
