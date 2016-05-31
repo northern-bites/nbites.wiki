@@ -25,14 +25,6 @@ h2. [[NBites Coding Style]]
 
 h2. [[Areas of the Codebase]]
 
-* [[Vision]]
-* [[Localization]]
-* [[Motion]]
-* [[Communication]]
-* [[Behavior]]
-* [[Tool]]
-* [[Architecture]]
-
 h2. [[Game Day]] 
 
 h2. [[Robocup A-Z]]
