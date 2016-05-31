@@ -3,8 +3,8 @@ Common robocup terms + slang, jargon, etc
 
 ## Technical Terms: 
 
-"B-Human" 
-> A really good German Robocup team. ("A collegiate project at the Department of Computer Science of the University of Bremen.") Google B-Human to find out more or search YouTube for videos of them playing soccer. Elements of our behavior/motion systems are modeled after the B-Human team. 
+"B-Human" 1. 
+> A really good German RoboCup team. ("A collegiate project at the Department of Computer Science of the University of Bremen.") Google B-Human to find out more or search YouTube for videos of them playing soccer. Elements of our behavior/motion systems are modeled after the B-Human team. 
 
 "Bill Silver" 
 > Co-founder of a machine vision company "Cognex" 
@@ -52,7 +52,7 @@ Common robocup terms + slang, jargon, etc
 > 
 
 "Nao" 
-> The Naos are humanoid robots that we use for Robocup. They are made by the company Aldebaran. [About Nao](https://www.aldebaran.com/en/cool-robots/nao)
+> The Naos are humanoid robots that we use for RoboCup. They are made by the company Aldebaran. [About Nao](https://www.aldebaran.com/en/cool-robots/nao)
 
 "Pushing" 
 >
@@ -82,7 +82,7 @@ Common robocup terms + slang, jargon, etc
 > 
 
 "Ubuntu" 
-> Is the a Linux operating system that we use for Robocup See: [[Installing Linux]]
+> Is the a Linux operating system that we use for RoboCup See: [[Installing Linux]]
 
 "US Open" 
 > 
