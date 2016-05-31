@@ -43,14 +43,9 @@ This will build the Google protobuf dependency of our code base (for cross compi
 
 `$> make clean`  
 
-before building so that you don't have to rebuild this library every time. The same thing has to be done for the tool the first time you build it:
+before building so that you don't have to rebuild this library every time.
 
-`$> cd <path-to-nbites-folder>/nbites/src/tool`  
-`$> make config`
-
-Turn on the BUILD_PROTOBUF option here, then
-
-`$> make`
+If you want to build the old tool (I don't know why you'd want to)... go here: [[Build Old Tool]]
 
 You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder, and you can turn off the BUILD_PROTOBUF option.
 
@@ -136,4 +131,3 @@ So create a file in nbites/lib called "nbites.bash" which should contain the fol
 `export AL_DIR=<path-to-naoqi-sdk>`  
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-nbites-dir>/ext/lib`  
 `export PATH=$nbites_dir/ext/bin:$PATH`  
-
