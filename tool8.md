@@ -10,6 +10,15 @@ Enforces log structure and eases log parsing.
 
 ### change list
 
+- [ant](http://ant.apache.org/) is required to build the tool.  use
+
+    sudo apt-get update
+    sudo apt-get ant
+
+this will also ensure that your machine has java of required version (7).
+
+- all tool7 preferences will be dropped.  After you resize your window again though, you probably will never notice.
+
 - SExpr in log header replaced with json object.  See [json](http://www.json.org/).  Both c++ and java json libs are internal.
 
 - Log data field and full log header no longer visible.  Instead, each log is divided into
@@ -18,4 +27,7 @@ Enforces log structure and eases log parsing.
 
  - array of blocks, each with data and individual json object.
 
+- See [java log interface](https://github.com/philipkoch/nbites/blob/tool8/src/nbtool/src/nested/nbtool/data/log/Log.java) and [c++ log interface](https://github.com/philipkoch/nbites/blob/tool8/src/share/logshare/Log.hpp) 
+
+- nbtool now built with ant,
 ### detailed structure
