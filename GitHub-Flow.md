@@ -7,7 +7,7 @@
 | Master | `master`  | The *most stable* up-to-date version of the code base. |
 | Develop | `develop` | The *most recent* stable version of the code base. |
 | Feature | Any hyphen-delineated text | Any active development, organized by feature |
-| Scrimmage | `scrimmage-<date>` | Any code that groups features together for a specific scrimmage |
+| Game | `game-<type>-<date>` | Any code that groups features together for a specific game or scrimmage. Used for competition. |
 | Other | `o-<text>` | Any other branch that does not fit into the first groups |
 
 More descriptions to come.
