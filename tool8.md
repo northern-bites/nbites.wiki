@@ -11,10 +11,10 @@ Enforces log structure and eases log parsing.
 ### change list
 
 - [ant](http://ant.apache.org/) is required to build the tool.  use
-
+ ```
     sudo apt-get update
     sudo apt-get ant
-
+ ```
 this will also ensure that your machine has java of required version (7).
 
 - all tool7 preferences will be dropped.  After you resize your window again though, you probably will never notice.
