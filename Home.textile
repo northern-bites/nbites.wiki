@@ -21,7 +21,7 @@ h2. [[Beginner's Guide]]
 
 h2. [[How tos]]
 
-h2. [[Coding Practice]]
+h2. [[NBites Coding Style]]
 
 h2. [[Areas of the Codebase]]
 
