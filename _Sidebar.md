@@ -6,6 +6,14 @@
 
 [[Areas of the Codebase]]
 
+* [[Architecture]]
+* [[Behavior]]
+* [[Communication]]
+* [[Localization]]
+* [[Motion]]
+* [[Tool]]
+* [[Vision]]
+
 [[Game Day]]
 
 [[RoboCup A-Z]]
