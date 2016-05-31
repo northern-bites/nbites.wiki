@@ -1,5 +1,5 @@
 Setup:
-* [[Compliation]]
+* [[Compilation]]
 * [[Installing Linux]]
 * [[Learning Git]]
 * [[Learning the Terminal]]
