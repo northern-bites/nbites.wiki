@@ -19,7 +19,7 @@ h2. Current Project/Ideas List
 
 h2. [[Beginner's Guide]]
 
-h2. [[Setup]]
+h2. [[Setup|Setup a computer and compile our code]]
 
 h2. [[NBites Coding Style]]
 
