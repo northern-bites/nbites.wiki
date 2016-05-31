@@ -2,7 +2,7 @@
 * [[Center Circle Detection|Center Circle]]
 * [[Color]]
 * [[Field Horizon and Convex Hull]]
-* [[Goal Post Detection]]
+* [[Goal Post Detection|Goal Posts]]
 * [[Homography]]
 * [[Line Detection]]
 * [[Robot Detection]]
