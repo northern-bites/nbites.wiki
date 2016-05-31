@@ -26,7 +26,7 @@ If you're interested to find out more about the team and its endeavors then visi
 * [[Linux Setup]]
 * [[Configuring Git]]
 * [[Configuring Emacs]]
-* [[Configuring Qt Creator]]
+* [[Configuring Qt Creator|Old: Configuring Qt Creator]]
 * [[Wired Connections on Linux]]
 * [[Fixing Linux Bootloader Issues]]
 * [[Establishing Ethernet Connection to a Robot from Parallels]]
