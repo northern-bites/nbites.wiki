@@ -1,6 +1,6 @@
 [[Home]]
 
-[[How Tos]]
+[[Setup]]
 
 [[NBites Coding Style]]
 
@@ -15,5 +15,7 @@
 * [[Vision]]
 
 [[Game Day]]
+
+[[How Tos]]
 
 [[RoboCup A-Z]]
