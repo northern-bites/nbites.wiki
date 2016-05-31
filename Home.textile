@@ -19,12 +19,14 @@ h2. Current Project/Ideas List
 
 h2. [[Beginner's Guide]]
 
-h2. [[How Tos]]
+h2. [[Setup]]
 
 h2. [[NBites Coding Style]]
 
 h2. [[Areas of the Codebase]]
 
 h2. [[Game Day]] 
+
+h2. [[How Tos]]
 
 h2. [[Robocup A-Z]]
