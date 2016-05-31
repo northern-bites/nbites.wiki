@@ -1,4 +1,4 @@
-* [[Ball Detection]]
+* [[Ball Detection|The Ball]]
 * [[Center Circle Detection|Center Circle]]
 * [[Color]]
 * [[Field Horizon and Convex Hull]]
