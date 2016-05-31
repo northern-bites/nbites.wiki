@@ -2,7 +2,7 @@
 * [[Behaviors]]
 * [[Communication]]
 * [[Localization]]
-* [[Module]]
+* [[Modules]]
 * [[Motion]]
 * [[Tool|tool8]]
 * [[Vision]]
