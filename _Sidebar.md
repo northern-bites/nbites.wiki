@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Setup]]
+[[Setup|Setup a computer and compile our code]]
 
 [[NBites Coding Style]]
 
