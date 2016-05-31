@@ -26,5 +26,5 @@ Other, In Alphabetical order:
 * [[Using Monitor for Camera Parameters]]
 
 Legacy How-To Pages:
-* [[Configuring Qt Creator]]
-* [[How to Make a Color Table]]
+* [[Old: Configuring Qt Creator]]
+* [[Old: How to Make a Color Table]]
