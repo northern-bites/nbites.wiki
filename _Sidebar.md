@@ -11,7 +11,7 @@
 * [[Communication]]
 * [[Localization]]
 * [[Motion]]
-* [[Tool]]
+* [[Tool|tool8]]
 * [[Vision]]
 
 [[Game Day]]
