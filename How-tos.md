@@ -1,23 +1,30 @@
-In Alphabetical order: 
-
-* [[Adding Images to the Wiki]] 
-* [[adding editing protobufs]]
-* [[Configuring Git]]
-* [[Configuring Qt Creator]]
-* [[Connecting to a Robot]]
-* [[converting old logs]]
-* [[Establishing Ethernet Connection to a Robot from Parallels]]
-* [[Flash and configure a nao]]
-* [[How to Make a Color Table]]
-* [[How to Take a Log]]
-* [[Installing Code to a Robot]]
+Setup:
 * [[Installing Linux]]
 * [[Learning Git]]
 * [[Learning the Terminal]]
 * [[Linux Setup]]
-* [[Make a Behavior]]
 * [[Nbites cmake setup]]
 * [[Port Configuration]]
 * [[Setting Up Your Computer]]
 * [[Setup a computer and compile our code]]
+
+Using Robots:
+* [[Connecting to a Robot]]
+* [[Establishing Ethernet Connection to a Robot from Parallels]]
+* [[Flash and configure a nao]]
+* [[Installing Code to a Robot]]
+* [[Make a Behavior]]
+
+Using the Tool:
+* [[converting old logs]]
+* [[How to Take a Log]]
+
+Other, In Alphabetical order: 
+* [[Adding Images to the Wiki]] 
+* [[Configuring Git]]
+* [[adding editing protobufs]]
 * [[Using Monitor for Camera Parameters]]
+
+Legacy How-To Pages:
+* [[Configuring Qt Creator]]
+* [[How to Make a Color Table]]
