@@ -3,7 +3,7 @@
 
 ## Ccache
 
-Last edited: July 2011
+Last edited: July 2011 by oneamtu
 
 [ccache](http://ccache.samba.org/) is a program that caches compilation and makes recompilation very fast (5 to 10 times faster). The way you use it is you call
 
