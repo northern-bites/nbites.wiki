@@ -23,7 +23,16 @@ h2. [[Setup|Setup a computer and compile our code]]
 
 h2. [[NBites Coding Style]]
 
-h2. [[Areas of the Codebase]]
+h2. Areas of the Codebase
+
+* [[Architecture]]
+* [[Behaviors]]
+* [[Communication]]
+* [[Localization]]
+* [[Modules]]
+* [[Motion]]
+* [[Tool|tool8]]
+* [[Vision]]
 
 h2. [[Game Day]] 
 
