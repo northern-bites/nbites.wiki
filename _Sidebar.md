@@ -2,6 +2,11 @@
 
 [[Setup|Setup a computer and compile our code]]
 
+* [Setting Up Your Computer](https://github.com/northern-bites/nbites/wiki/Setting-Up-Your-Computer)
+* [Installing Linux](https://github.com/northern-bites/nbites/wiki/Installing-Linux)
+* [Setting up Linux](https://github.com/northern-bites/nbites/wiki/Linux-Setup)
+* [Configuring Git and Installing our Code](https://github.com/northern-bites/nbites/wiki/Configuring-Git)
+
 [[NBites Coding Style]]
 
 Areas of the Codebase
