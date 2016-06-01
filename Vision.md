@@ -1,6 +1,6 @@
 * [[Ball Detection|The Ball]]
 * [[Center Circle Detection|Center Circle]]
-* [[Color]]
+* [[Color|Color Parameters]]
 * [[Field Horizon and Convex Hull]]
 * [[Goal Post Detection|Goal Posts]]
 * [[Homography]]
