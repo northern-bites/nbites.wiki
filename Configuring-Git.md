@@ -11,30 +11,16 @@ Go to [GitHub](http://www.github.com/) and create an account (it's free!). If yo
 ## 3. Add your ssh-key. ##
 There are very clear instructions [here](https://help.github.com/articles/generating-ssh-keys); see Set Up SSH Keys. If this doesn't work, you should also add the private key, which they don't tell you in the guide.
 
-## 4. Fork the code. ##
-Our main repository is called nbites. You should create your own fork of this repository.
-Go to the [project link](https://github.com/northern-bites/nbites) and click 'Fork.' You'll wind up with a project in your repositories list that is connected to the main repository under the northern-bites account. You may also want to 'follow' the northern-bites account and the accounts of other members of the team.
-
-## 5. Download the code. ##
-Navigate to where you want our code to live on your machine. We recommend your home directory. Open a terminal and use the command:
+## 4. Download the code. ##
+Navigate to where you want our code to live on your machine. We recommend your home directory. To get to your home directory, open a terminal and use the command:
 
 `$> cd ~`
 
 Then run the following, with your_username being your GitHub username:
 
-`$> git clone git@github.com:your_username/nbites.git`
+`$> git clone git@github.com:northern-bites/nbites.git`
 
-## 6. Add an nbites remote. ##
-Now `cd` into `nbites` and run the following commands:  
-
-`$> git remote add northern-bites git://github.com/northern-bites/nbites.git`  
-`$> git remote update`  
-
-This adds the main Northern Bites master as a remote that you can pull from. You won't have push access to this remote, though. If you're a member of the team who needs push access and are on the push list on github, use this url instead of the one above:
-
-`git@github.com:northern-bites/nbites.git`
-
-## 7. Set your user options. ##
+## 5. Set your user options. ##
 Set your name:
 
 `$> git config --global user.name "Robot C. Ball"`
@@ -47,7 +33,7 @@ Git will attach your information to your commits, so be sure your set this info,
 
 If you are working on someone else's user name, or on a shared account, you will not want to set these globally. If you leave off the '--global' option, you can sent these values for each individual git repository, thus enabling multiple people to maintain separate repositories on the same computer. Keep in mind that we would like to maintain accountability for all code changes, less for blaming people when something goes wrong than for being able to find out who to talk to about a problem.
 
-## 8. Initialize submodules. (Optional) ##
+## 6. Initialize submodules. (Optional) ##
 To use the 'remote' application in our source, you also need to initialize the git submodules. To do this, run the following commands:
 
 `$> cd nbites/ #cd to the root of the nbites repository` 
@@ -56,7 +42,7 @@ To use the 'remote' application in our source, you also need to initialize the g
 
 This will download the other sources needed for compilation.
 
-## 9. Make aliases. (Optional) 
+## 7. Make aliases. (Optional) 
 
 These will provide shorter names for common git commands. For example `git branch` would be `git br` if you run the following commands:
 
@@ -67,7 +53,7 @@ These will provide shorter names for common git commands. For example `git branc
 
 Feel free to make the aliases whatever makes the most sense to you. 
 
-## 10. Other useful tweaks (Optional)
+## 8. Other useful tweaks (Optional)
 
 If you prefer to use emacs instead of vi (the default editor), run: 
 
