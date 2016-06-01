@@ -1,8 +1,0 @@
-* [[Architecture]]
-* [[Behaviors]]
-* [[Communication]]
-* [[Localization]]
-* [[Modules]]
-* [[Motion]]
-* [[Tool|tool8]]
-* [[Vision]]
