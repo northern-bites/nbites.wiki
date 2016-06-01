@@ -4,7 +4,7 @@
 
 [[NBites Coding Style]]
 
-[[Areas of the Codebase]]
+Areas of the Codebase
 
 * [[Architecture]]
 * [[Behaviors]]
