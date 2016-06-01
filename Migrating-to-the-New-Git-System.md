@@ -14,7 +14,7 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
     ```git branch -m <oldname> <newname>```
 7. Now that you have a good branch name, you need to pull in develop. If you have not recently "remote-updated", then do so now. Since you're in the forked directory (nbites-fork), the main nbites repository here is remote under a name you have already chosen (probably northern-bites or nbites).
 
-    ```git pull nbites/develop```
+    ```git pull nbites develop```
 8. After you have pulled in develop, you want to push to nbites. You should all have push access - let Megan know if you do not.
 
     ```git push nbites <correctly-formatted-branch-name>```
