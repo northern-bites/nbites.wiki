@@ -22,7 +22,7 @@ Navigate to where you want our code to live on your machine. We recommend your h
 
 Then run the following, with your_username being your GitHub username:
 
-    $> git clone git@github.com:northern-bites/nbites.git
+    $> git clone git@github.com:northern-bites/nbites.git nbites
 
 ## 6. Set your user options. ##
 Set your name:
