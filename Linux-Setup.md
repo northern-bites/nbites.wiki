@@ -94,20 +94,20 @@ Our software has a bunch of dependencies that you can get through apt-get, Ubunt
 
 The script installs all of these en masse, but you can get any of them individually by running:
 
-`$> sudo apt-get install <package-name>`
+    $> sudo apt-get install <package-name>
 
 ## 2. Get the NaoQi SDK ##
 
 Download the latest SDK from the server, link [here](https://robocup.bowdoin.edu/files/software/nao/NaoQi/).
-It will be in a folder by version number, and you want the file named naoqi-sdk-...-tar.gz.
+It will be in a folder by version number, and you want the file named `naoqi-sdk-...-tar.gz`.
 
-Extract this file and move it to a suitable place, usually nbites/lib/naoqi-sdk-[version]-linux. This location may change based on personal preference. In other words, run, in the directory where you downloaded the file
+Extract this file and move it to a suitable place, usually `nbites/lib/naoqi-sdk-[version]-linux`. This location may change based on personal preference. In other words, run, in the directory where you downloaded the file
 
-`$> tar -xvzf [filename].tar.gz`
+    $> tar -xvzf [filename].tar.gz
 
 Then move the file using
 
-`$> mv [extracted file] <path-to-nbites-dir>/lib/naoqi-sdk-[version]-linux`  
+    $> mv [extracted file] <path-to-nbites-dir>/lib/naoqi-sdk-[version]-linux
 
 
 ## 3. Get the Cross Toolchain ##
@@ -115,11 +115,11 @@ Download the latest toochain from the server, link [here](https://robocup.bowdoi
 
 Extract this file and move it to nbites/lib/atomtoolchain. In other words, run, in the directory where you downloaded the file
 
-`$> tar -xvzf [filename].tar.gz`
+     $> tar -xvzf [filename].tar.gz
 
 Then move the file using
 
-`$> mv [extracted file] <path-to-nbites-dir>/lib/atomtoolchain`  
+    $> mv [extracted file] <path-to-nbites-dir>/lib/atomtoolchain
 
 It must be exactly in this place with the correct name for the build system to find it!
 
@@ -127,17 +127,17 @@ It must be exactly in this place with the correct name for the build system to f
 
 Now that we have the dependencies, your computer needs to know how to find them. Add the following line to ~/.bashrc:
  
-`source /path/to/nbites/lib/nbites.bash`
+    source /path/to/nbites/lib/nbites.bash
 
 In other words, run
 
-`$> pico ~/.bashrc`
+    $> pico ~/.bashrc
 
 Then paste the line above into the file. You can add a comment, prefaced with a `#`, to remind yourself that that line is for RoboCup. It creates a link to the file we're about to create...
 
 So create a file in nbites/lib called "nbites.bash" which should contain the following lines:
 
-`export NBITES_DIR=<path-to-nbites-dir>`  
-`export AL_DIR=<path-to-naoqi-sdk>`  
-`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-nbites-dir>/ext/lib`  
-`export PATH=$nbites_dir/ext/bin:$PATH`  
+    export NBITES_DIR=<path-to-nbites-dir>`  
+    export AL_DIR=<path-to-naoqi-sdk>`  
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<path-to-nbites-dir>/ext/lib`  
+    export PATH=$nbites_dir/ext/bin:$PATH`  
