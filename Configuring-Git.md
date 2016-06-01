@@ -11,7 +11,11 @@ Go to [GitHub](http://www.github.com/) and create an account (it's free!). If yo
 ## 3. Add your ssh-key. ##
 There are very clear instructions [here](https://help.github.com/articles/generating-ssh-keys); see Set Up SSH Keys. If this doesn't work, you should also add the private key, which they don't tell you in the guide.
 
-## 4. Download the code. ##
+## 4. Let team captains know about your Github account.
+
+We need to add you to the list of contributors on the Northern Bites Github repository. You won't be able to share any changes to the code if we don't know about your Github account.
+
+## 5. Download the code. ##
 Navigate to where you want our code to live on your machine. We recommend your home directory. To get to your home directory, open a terminal and use the command:
 
     $> cd ~
@@ -20,7 +24,7 @@ Then run the following, with your_username being your GitHub username:
 
     $> git clone git@github.com:northern-bites/nbites.git
 
-## 5. Set your user options. ##
+## 6. Set your user options. ##
 Set your name:
 
     $> git config --global user.name "Robot C. Ball"
@@ -39,7 +43,7 @@ If you are working on someone else's user name, or on a shared account, you will
 You've configured Git at this point, but there are some additional setup steps you can take. Note that the steps below might be outdated or OS-specific.
 
 <!--
-## 6. Initialize submodules. (Optional) ##
+## 7. Initialize submodules. (Optional) ##
 To use the 'remote' application in our source, you also need to initialize the git submodules. To do this, run the following commands:
 
     $> cd nbites/ #cd to the root of the nbites repository
@@ -50,7 +54,7 @@ This will download the other sources needed for compilation.
 
 -->
 
-## 6. Make Git aliases in the terminal. (Optional) 
+## 8. Make Git aliases in the terminal. (Optional) 
 
 These will provide shorter names for common git commands. For example `git branch` would be `git br` if you run the following commands:
 
