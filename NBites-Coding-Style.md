@@ -1,6 +1,9 @@
 * [[GitHub Flow]]
 * [[Git Issues]]
-* [[Learning Git]]
+* [[Migrating to the New Git System]]
+
 * [[Quick Git Reference Guide]]
+
+* [[Learning Git]]
 * [[Writing Code]]
 * [[Testing Code]]
