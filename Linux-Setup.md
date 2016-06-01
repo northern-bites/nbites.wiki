@@ -1,8 +1,6 @@
 If you need to install Ubuntu first, start with [[Installing Linux]] to see how you can dual boot Ubuntu or check out virtual solutions such as Parallels to get Ubuntu running under your current OS. Make sure you have at least version 11.10.
 
-__NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. You can run our code on a 64-bit machine using a chroot jail. See [[64-bit Setup]] for some help doing this, but you'll have to accomplish manually everything our simple script does automatically. Basically, stick with 32-bit Linux unless you have a very good reason not to.
-
-If you're new, click [here](https://github.com/northern-bites/nbites/wiki/Learning-Git) for the next step in the Beginner's Guide once you're done with the setup!
+__NOTE:__ We do not support 64-bit Linux! The setup process described below will only set up a 32-bit machine. <!--You can run our code on a 64-bit machine using a chroot jail. See [[64-bit Setup]] for some help doing this, but you'll have to accomplish manually everything our simple script does automatically. Basically, stick with 32-bit Linux unless you have a very good reason not to.-->
 
 # How To Set Up#
 
@@ -57,7 +55,7 @@ Before you leave `src/man`, run `make cross` again and turn `BUILD_PROTOBUFS` of
 
 You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder, and you can turn off the BUILD_PROTOBUF option.
 
-**Your computer is now ready for Robocup development.** Head to the [[list of current projects]] to get started with development!
+**Your computer is now ready for Robocup development.** If you don't know anything about Git (or even if you do), you should read about it: it's the program we use to synchronize code we write. Check out the [learning Git](https://github.com/northern-bites/nbites/wiki/Learning-Git) page for the next step in the Beginner's Guide once you're done with the setup! Alternatively, head to the [[list of current projects]] to see what we'd love for you to work on.
 
 ---
 
