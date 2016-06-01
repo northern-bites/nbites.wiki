@@ -22,6 +22,10 @@ See the [[Configuring Git]] page to get this all set up.
 
 This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
 
+### 3.5 Download Color Tables
+
+We don't use color tables for categorizing colors anymore, but our build system requires that we have them. `cd` into `data/tables/` and run `./sync down`. Wait until all the color tables have been downloaded.
+
 ### 4. Build protobuf dependencies ###
 
 Once the script has run, you can attempt to compile our robot code and offline tools. Do the following:
