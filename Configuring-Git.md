@@ -2,11 +2,11 @@
 
 ## 1. Make sure git is installed. ##
 
-`$> sudo apt-get install git-core git-gui git-doc`
+    $> sudo apt-get install git-core git-gui git-doc
 
 ## 2. Create a GitHub account. 
 
-Go to [GitHub](http://www.github.com/) and create an account (it's free!). If you're here, you probably already did this, seeing as this wiki is part of GitHub. Your username should be the same as your Bowdoin username, for simplicity's sake. 
+Go to [GitHub](http://www.github.com/) and create an account (it's free!). If you're here, you probably already did this, seeing as this wiki is part of GitHub. Your username should be the same as your Bowdoin username, for simplicity's sake. Make sure to keep track of the email address you used to create this account, as it will be used later on when you're setting up your computer.
 
 ## 3. Add your ssh-key. ##
 There are very clear instructions [here](https://help.github.com/articles/generating-ssh-keys); see Set Up SSH Keys. If this doesn't work, you should also add the private key, which they don't tell you in the guide.
@@ -14,35 +14,43 @@ There are very clear instructions [here](https://help.github.com/articles/genera
 ## 4. Download the code. ##
 Navigate to where you want our code to live on your machine. We recommend your home directory. To get to your home directory, open a terminal and use the command:
 
-`$> cd ~`
+    $> cd ~
 
 Then run the following, with your_username being your GitHub username:
 
-`$> git clone git@github.com:northern-bites/nbites.git`
+    $> git clone git@github.com:northern-bites/nbites.git
 
 ## 5. Set your user options. ##
 Set your name:
 
-`$> git config --global user.name "Robot C. Ball"`
+    $> git config --global user.name "Robot C. Ball"
 
-Set your email:
+Set your email. Make sure the email address you use is the same one you set up your Github account with so that Github knows who makes these commits.
 
-`$> git config --global user.email "rball@bowdoin.edu"`
+    $> git config --global user.email "rball@bowdoin.edu"
+
 
 Git will attach your information to your commits, so be sure your set this info, or you will confuse people as to who it doing what work.
 
 If you are working on someone else's user name, or on a shared account, you will not want to set these globally. If you leave off the '--global' option, you can sent these values for each individual git repository, thus enabling multiple people to maintain separate repositories on the same computer. Keep in mind that we would like to maintain accountability for all code changes, less for blaming people when something goes wrong than for being able to find out who to talk to about a problem.
 
+---
+
+You've configured Git at this point, but there are some additional setup steps you can take. Note that the steps below might be outdated
+
+<!--
 ## 6. Initialize submodules. (Optional) ##
 To use the 'remote' application in our source, you also need to initialize the git submodules. To do this, run the following commands:
 
-`$> cd nbites/ #cd to the root of the nbites repository` 
-`$> git submodule init`  
-`$> git submodule update`  
+    $> cd nbites/ #cd to the root of the nbites repository
+    $> git submodule init
+    $> git submodule update
 
 This will download the other sources needed for compilation.
 
-## 7. Make aliases. (Optional) 
+-->
+
+## 6. Make Git aliases in the terminal. (Optional) 
 
 These will provide shorter names for common git commands. For example `git branch` would be `git br` if you run the following commands:
 
@@ -53,7 +61,7 @@ These will provide shorter names for common git commands. For example `git branc
 
 Feel free to make the aliases whatever makes the most sense to you. 
 
-## 8. Other useful tweaks (Optional)
+## 7. Other useful tweaks (Optional)
 
 If you prefer to use emacs instead of vi (the default editor), run: 
 
