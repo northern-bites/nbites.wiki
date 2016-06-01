@@ -57,6 +57,12 @@ Before you leave `src/man`, run `make cross` again and turn `BUILD_PROTOBUFS` of
 
 You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder, and you can turn off the BUILD_PROTOBUF option.
 
+**Your computer is now ready for Robocup development.** Head to the [[list of current projects]] to get started with development!
+
+---
+
+In the steps above, you ran a script called `linux_setup.sh`. This script installed a lot of programs and development tools that Robocup uses. Below is a description of what that automated script did.
+
 # A Description of linux_setup.sh: #
 
 We wrote the linux_setup script to make the rather complicated setup process automated. The steps below
