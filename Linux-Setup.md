@@ -49,7 +49,7 @@ Once you have made cross without any errors, then run:
 
 This step will take a while, so go get some food or something. I'll wait.
 
-Before you leave `src/man`, run `make cross` again and change `CMAKE_BUILD_TYPE` to `release`, and turn `USE_LOGGING` back on, then press `c` followed by `g` to configure and generate the options. Since you already built protobufs once, you don't want to do it again, and you should never have to build protobufs again.
+Before you leave `src/man`, run `make cross` again and change `CMAKE_BUILD_TYPE` to `release`, and turn `USE_LOGGING` back on, then press `c` followed by `g` to configure and generate the options. Don't turn protobufs back on. Since you already built protobufs once, you don't want to do it again, and you should never have to build protobufs again.
 
 <!-- If you want to build the old tool (I don't know why you'd want to)... go here: [[Build Old Tool]] -->
 
