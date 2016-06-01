@@ -10,8 +10,6 @@ __NOTE:__ We do not support 64-bit Linux! The setup process described below will
 
     $> sudo apt-get install git-core gitk
 
-The following script will take care of the name/email section of configuring git, but if you want further customization (and you do) see: [[Configuring Git]].
-
 ### 2. Clone Our Code ###
 
 See the [[Configuring Git]] page to get this all set up.
