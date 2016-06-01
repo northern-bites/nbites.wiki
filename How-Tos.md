@@ -24,6 +24,7 @@ Other, In Alphabetical order:
 * [[Adding Images to the Wiki]] 
 * [[Configuring Git]]
 * [[Adding / Editing Protobufs|Protobufs]]
+* [[Using Markdown]]
 * [[Using Monitor for Camera Parameters]]
 
 Legacy How-To Pages:
