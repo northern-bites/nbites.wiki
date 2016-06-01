@@ -47,13 +47,9 @@ Once you have made cross without any errors, then run:
 
     $> make
 
-This will build the Google protobuf dependency of our code base (for cross compilation). The next time you build, you can either turn this option off or
+This step will take a while, so go get some food or something. I'll wait.
 
-    $> make clean
-
-before building so that you don't have to rebuild this library every time.
-
-Before you leave `src/man`, run `make cross` again and turn `BUILD_PROTOBUFS` off, then press `c` followed by `g` to configure and generate the options. Since you already built protobufs once, you don't want to do it again, and you should never have to build protobufs again.
+Before you leave `src/man`, run `make cross` again and change `CMAKE_BUILD_TYPE` to `release`, and turn `USE_LOGGING` back on, then press `c` followed by `g` to configure and generate the options. Since you already built protobufs once, you don't want to do it again, and you should never have to build protobufs again.
 
 <!-- If you want to build the old tool (I don't know why you'd want to)... go here: [[Build Old Tool]] -->
 
