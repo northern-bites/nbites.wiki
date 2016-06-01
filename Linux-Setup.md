@@ -8,21 +8,19 @@ If you're new, click [here](https://github.com/northern-bites/nbites/wiki/Learni
 
 ### 1. Install Git ###
 
-`$> sudo apt-get install git-core gitk`
+    $> sudo apt-get install git-core gitk
 
 The following script will take care of the name/email section of configuring git, but if you want further customization (and you do) see: [[Configuring Git]].
 
 ### 2. Clone Our Code ###
 
-`$> git clone <your-github-remote>`  
-
-Where <your-github-remote> is git://github.com/<your-github-username>/nbites.git if you've forked this repository; see [[Configuring Git]] to get this all set up.
+See the [[Configuring Git]] page to get this all set up.
 
 ### 3. Run linux_setup.sh ###
 
-Once you HAVE THE CODE DOWNLOADED, CD into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of September 2015, 2.1.0.19)
+**Once you have the code downloaded**, `cd` into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of September 2015, 2.1.0.19)
 
-`$> ./linux_setup.sh [naoqi version]`
+    $> ./linux_setup.sh [naoqi version]
 
 This script sets up a Linux machine with all necessary software and files. Make sure to keep an eye out for the script running or else it might time out on parts where user input is required! Also follow the instructions shown at the end of running the script.
 
@@ -30,14 +28,22 @@ This script sets up a Linux machine with all necessary software and files. Make 
 
 Once the script has run, you can attempt to compile our robot code and offline tools. Do the following:
 
-`$> cd <path-to-nbites-folder>/nbites/src/man`  
-`$> make cross`
+    $> cd <path-to-nbites-folder>/nbites/src/man
+    $> make cross
 
-Navigate to the BUILD_PROTOBUF option and hit enter to turn it ON.
+This gets you to a screen where you can set various compilation settings for compiling the code. On this screen, you would set which robot you want to install onto, which behaviors you want the robot to run, various logging settings, and more.
 
-Press `c` (to configure) then `g` (to generate). If you see an error message (Configuring incomplete, errors occurred!) repeat from `make cross`. Then:
+The first time you run `make cross`, you have to perform certain setup steps.
 
-`$> make`
+1. Navigate to the BUILD_PROTOBUF option using the arrow keys and press enter to turn it ON.
+2. Navigate to the `CMAKE_BUILD_TYPE` option and press enter to edit it. Type in `release` and press enter to submit this value.
+3. Navigate to the `USE_LOGGING` option and press enter to turn it on.
+
+Press `c` (to configure) then `g` (to generate). If you see an error message (Configuring incomplete, errors occurred!) repeat from `make cross`. 
+
+Once you have made cross without any errors, then run:
+
+    $> make
 
 This will build the Google protobuf dependency of our code base (for cross compilation). The next time you build, you can either turn this option off or
 
@@ -45,7 +51,9 @@ This will build the Google protobuf dependency of our code base (for cross compi
 
 before building so that you don't have to rebuild this library every time.
 
-If you want to build the old tool (I don't know why you'd want to)... go here: [[Build Old Tool]]
+Before you leave `src/man`, run `make cross` again and turn `BUILD_PROTOBUFS` off, then press `c` followed by `g` to configure and generate the options. Since you already built protobufs once, you don't want to do it again, and you should never have to build protobufs again.
+
+<!-- If you want to build the old tool (I don't know why you'd want to)... go here: [[Build Old Tool]] -->
 
 You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder, and you can turn off the BUILD_PROTOBUF option.
 
