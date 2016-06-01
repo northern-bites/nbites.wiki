@@ -36,7 +36,7 @@ If you are working on someone else's user name, or on a shared account, you will
 
 ---
 
-You've configured Git at this point, but there are some additional setup steps you can take. Note that the steps below might be outdated
+You've configured Git at this point, but there are some additional setup steps you can take. Note that the steps below might be outdated or OS-specific.
 
 <!--
 ## 6. Initialize submodules. (Optional) ##
