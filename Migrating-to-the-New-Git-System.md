@@ -5,7 +5,7 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
 3. You will now clone the central nbites repository:
 
     ``` git clone https://www.github.com/northern-bites/nbites.git nbites```
-4. Setup the directory, staring at step 3 on the page [[Linux Setup]]. Yes, it is annoying, but necessary. This is a good time to test out the wiki - if you see any errors, announce it to everyone (because we are all using the wiki right now) and make the change.
+4. ```cd``` into the new nbites folder and setup the directory, starting at step 3 on the page [[Linux Setup]]. Yes, it is annoying, but necessary. This is a good time to test out the wiki - if you see any errors, announce it to everyone (because we are all using the wiki right now) and make the change.
 
 5. Go back into your now _nbites-fork_ and figure out which of your current branches are under active development. Once you look at your local branches, you should also look at the branches on your fork of the GitHub repository (on GitHub) that may not be on your local machine. If you have branches that you feel should become feature branches, follow steps 6 - 8 for each branch.
 
