@@ -24,6 +24,8 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
 
 11. Don't touch your nbites-fork directory until we are sure we are sticking with GitHub Flow.
 
+12. When you get your feature branches to a state where you want to merge them back in with develop, you'll need to submit a pull request. Stay tuned for a wiki page all about pull requests.
+
 ## THE STATE OF THINGS NOW:
 * We have not yet updated master - have to run a scrimmage first to make sure it works.
 * Develop is up to date.
