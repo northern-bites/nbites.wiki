@@ -1,8 +1,9 @@
 # The Definitive Guide to Github Flow
 
-Written by James Little, June 2016
+<small>Written by James Little, June 2016<br>
+james.i.little@icloud.com -- email with questions, comments, concerns, or anything from giphy</small>
 
-james.i.little@icloud.com -- email with questions, comments, concerns, or anything from giphy
+*(Trying to get to the quick-reference table? Click here!](#branch-style-guide)*
 
 ## Introduction
 
