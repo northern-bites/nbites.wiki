@@ -47,7 +47,7 @@ Once you have made cross without any errors, then run:
 
 This will build the Google protobuf dependency of our code base (for cross compilation). The next time you build, you can either turn this option off or
 
-`$> make clean`  
+    $> make clean
 
 before building so that you don't have to rebuild this library every time.
 
@@ -89,6 +89,8 @@ Our software has a bunch of dependencies that you can get through apt-get, Ubunt
 * default-jre : Default java version
 
 * default-jdk : Default again, lets you run javac
+
+* ant : used for the 8th version of the offline tool.
 
 The script installs all of these en masse, but you can get any of them individually by running:
 
