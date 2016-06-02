@@ -12,6 +12,9 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
 6. First, since you all have read the [[GitHub Flow]] page, you know the branch naming style that we are using for the Northern Bites. You now should rename your branch with a name that matches these naming styles (correct prefix, only using -'s, no camel case, all lowercase, no _ ). If you have questions, **_PLEASE ASK_**.
 
     ```git branch -m <oldname> <newname>```
+
+ * as an alternative solution, you can add your *fork url* as a remote in your *clone repository*.  Now moving the branch to *nbites* is as easy (from the *clone repository*) checking out the *fork branch* and pushing it to *origin* with ```-u new_correct_branch_name```
+
 7. Now that you have a good branch name, you need to pull in develop. If you have not recently "remote-updated", then do so now. Since you're in the forked directory (nbites-fork), the main nbites repository here is remote under a name you have already chosen (probably northern-bites or nbites).
 
     ```git pull nbites develop```
