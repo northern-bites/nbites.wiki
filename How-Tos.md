@@ -15,6 +15,7 @@ Using Robots:
 * [[Flash and configure a nao]]
 * [[Installing Code to a Robot]]
 * [[Make a Behavior]]
+* [[Practical Nao]]
 
 Using the Tool:
 * [[converting old logs]]
