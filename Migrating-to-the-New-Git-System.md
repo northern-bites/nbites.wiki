@@ -13,7 +13,7 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
 
     ```git branch -m <oldname> <newname>```
 
- * as an alternative solution, you can add your *fork url* as a remote in your *clone repository*.  Now moving the branch to *nbites* is as easy (from the *clone repository*) checking out the *fork branch* and pushing it to *origin* with ```-u new_correct_branch_name```
+ * as an alternative solution, you can add your *fork url* as a remote in your *clone repository*.  Now moving the branch to *nbites* is as easy (from the *clone repository*) as checking out the *fork branch* and pushing it to *origin* with ```-u new_correct_branch_name```
 
 7. Now that you have a good branch name, you need to pull in develop. If you have not recently "remote-updated", then do so now. Since you're in the forked directory (nbites-fork), the main nbites repository here is remote under a name you have already chosen (probably northern-bites or nbites).
 
