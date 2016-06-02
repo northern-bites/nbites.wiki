@@ -1,6 +1,7 @@
 [[Latest tool release|tool8]]
 
 **FAQ**
+
 To run the new tool, cd into nbites/src/nbtool and run ```make```
 
 If you are building nbcross for the first time, the commands are:
