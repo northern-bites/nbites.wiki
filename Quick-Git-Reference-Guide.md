@@ -3,11 +3,13 @@ Quick references to frequently used git commands. For more information about any
 ## Add
 * Add all files to tracked staging area
 
-```git add -A```
+    ```git add -A```
 
 ## Commit with a message
-Commits all files tracked in the staging area with <message>
-```git commit -m <message>```
+*Commits all files tracked in the staging area with <message>
+    ```git commit -m <message>```
+*Commit all tracked and untracked files
+    ```git commit -a```
 
 ## Checkout
 * Checkout a specific branch.
@@ -37,21 +39,21 @@ Commits all files tracked in the staging area with <message>
 ## Log
 To view entire commit history, with each commit listed on one line each:
 
-``` git log --oneline```
+    ``` git log --oneline```
 * Show the last <number> commits
 
-```git log -n <number>```
+    ```git log -n <number>```
 * Search through commits for specific author
 
-```git log --author="<author name>"```
+    ```git log --author="<author name>"```
 * Search through commits for specific commit message
 
-```git log --grep="<commit message>"```
+    ```git log --grep="<commit message>"```
 
 ## Revert
 Creates a new commit that undoes all changes from ```<commit>``` only:
 
-```git revert <commit>```
+    ```git revert <commit>```
 
 ## Reset
 * Remove a file from the staging area.
@@ -72,19 +74,19 @@ Creates a new commit that undoes all changes from ```<commit>``` only:
 Used to remove files from the staging area (does not remove folders / files in .gitignore).
 * Show files that will be removed:
 
-```git clean -n```
+    ```git clean -n```
 * Remove untracked files from the current directory
 
-```git clean -f```
+    ```git clean -f```
 * Remove untracked files from specified path
 
-```git clean -f <path>```
+    ```git clean -f <path>```
 * Remove untracked files and untracked directories
 
-```git clean -df```
+    ```git clean -df```
 * Remove untracked files from current directory, and any files in .gitignore
 
-```git clean -xf```
+    ```git clean -xf```
 
 
 ##### QUICK JUMP TO EXAMPLES AT BOTTOM OF PAGE
