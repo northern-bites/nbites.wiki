@@ -26,6 +26,12 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
 8. After you have pulled in develop, you want to push to nbites. You should all have push access - let Megan know if you do not.
 
     ```git push nbites <correctly-formatted-branch-name>```
+
+   if you cannot push, and Git recommends using ```https``` instead you will have to change the remote 
+   URL by typing in the following into the terminal:
+
+   ```git remote set-url origin git@github.com:northern-bites/nbites.git```
+
 9. To start working on code, go back to your newly-created nbites folder (the cloned version), checkout your branch (```git checkout -b <branch name> origin/<branch name>```) from the main nbites repository. From this new nbites folder (cloned), the central nbites repository will be called _origin_!
 
 10. To create any new feature branches from this point on, (you should be in your newly-created nbites folder) and branch off of develop.
