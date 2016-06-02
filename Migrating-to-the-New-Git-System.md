@@ -7,7 +7,7 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
     ``` git clone https://www.github.com/northern-bites/nbites.git nbites```
 
    * if your ssh keys are in order, you may use this command instead
-   ``` git clone git@github.com/northern-bites/nbites.git nbites ```
+   ``` git clone git@github.com:northern-bites/nbites.git nbites ```
    which will prevent you from needing to re-enter your username and password before pushing – or you can set that up later :)
 
 4. ```cd``` into the new nbites folder and setup the directory, starting at step 3 on the page [[Linux Setup]]. Yes, it is annoying, but necessary. This is a good time to test out the wiki - if you see any errors, announce it to everyone (because we are all using the wiki right now) and make the change.
