@@ -6,9 +6,11 @@ Quick references to frequently used git commands. For more information about any
     ```git add -A```
 
 ## Commit with a message
-*Commits all files tracked in the staging area with <message>
+* Commits all files tracked in the staging area with <message>
+
     ```git commit -m <message>```
-*Commit all tracked and untracked files
+* Commit all tracked and untracked files
+
     ```git commit -a```
 
 ## Checkout
