@@ -49,11 +49,11 @@ Once you have made cross without any errors, then run:
 
 This step will take a while, so go get some food or something. I'll wait.
 
-Before you leave `src/man`, run `make cross` again and change `CMAKE_BUILD_TYPE` to `release`, and turn `USE_LOGGING` back on, then press `c` followed by `g` to configure and generate the options. Don't turn protobufs back on. Since you already built protobufs once, you don't want to do it again, and you should never have to build protobufs again.
+Before you leave `src/man`, run `make cross` again and since you already built protobufs once, you don't want to do it again. So turn them off and you should never have to build protobufs again.
 
 <!-- If you want to build the old tool (I don't know why you'd want to)... go here: [[Build Old Tool]] -->
 
-You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder, and you can turn off the BUILD_PROTOBUF option.
+You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder.
 
 **Your computer is now ready for Robocup development.** If you don't know anything about Git (or even if you do), you should read about it: it's the program we use to synchronize code we write. Check out the [learning Git](https://github.com/northern-bites/nbites/wiki/Learning-Git) page for the next step in the Beginner's Guide once you're done with the setup! Alternatively, head to the [[list of current projects]] to see what we'd love for you to work on.
 
