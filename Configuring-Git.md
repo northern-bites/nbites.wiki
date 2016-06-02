@@ -86,6 +86,15 @@ Then, add this line to your .bash_rc, .profile, .bash_profile, or equivalent:
 Check out [this gist](https://gist.github.com/3209638). This will colorize your prompt and put the current
 git branch in the prompt if you're in a git repository. See [this](https://wiki.archlinux.org/index.php/Color_Bash_Prompt) if you're interested in changing the colors.
 
+### Have to login every time you push?
+You can run:
+
+```git config credential.helper store```
+
+```git push origin```
+
+Then enter your username and password to finish the setup!
+
 You should now be good to go! Using git is a learning process, so see our [[Learning Git]] for help. 
 
 Head back to [[Linux Setup]] once you're done!
