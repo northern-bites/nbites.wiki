@@ -16,7 +16,7 @@ See the [[Configuring Git]] page to get this all set up.
 
 ### 3. Run linux_setup.sh ###
 
-**Once you have the code downloaded**, `cd` into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of September 2015, 2.1.0.19)
+**Once you have the code downloaded**, `cd` into nbites/util/scripts and run, with [naoqi version] being the latest version of Naoqi (as of June 2016, 2.1.0.19)
 
     $> ./linux_setup.sh [naoqi version]
 
