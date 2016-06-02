@@ -6,7 +6,7 @@ We're using a new system for using Git in 2016. The idea is to maintain the old 
 
     ``` git clone https://www.github.com/northern-bites/nbites.git nbites```
 
-   * if your ssh keys are in order, use may use this command instead
+   * if your ssh keys are in order, you may use this command instead
    ``` git clone git@github.com:northern-bites/nbites.git nbites ```
    which will prevent you from needing to re-enter your username and password before pushing – or you can set that up later :)
 
