@@ -61,8 +61,8 @@ Feature branch names can be optionally prefixed based on which component of the 
 * `com-`: Communication
 * `loc-`: Localization
 * `mo-`: Motion
-* `ut-`: Util / Admin stuff
 * `tool-`: NBTool
+* `ut-`: Util / Admin stuff
 * `vis-`: Vision
 
 You can invent a new prefix if you want to (and if it's going to be helpful). If you do, add it to the list.
