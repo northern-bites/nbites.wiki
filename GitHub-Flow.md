@@ -57,10 +57,11 @@ All merge conflicts should be dealt with in feature branches, rather than the de
 
 Feature branch names can be optionally prefixed based on which component of the code we're working on. The current list of branch prefixes is:
 
-* `be-`: Behaviours
+* `be-`: Behaviors
 * `com-`: Communication
 * `loc-`: Localization
 * `mo-`: Motion
+* `ut-`: Util / Admin stuff
 * `tool-`: NBTool
 * `vis-`: Vision
 
