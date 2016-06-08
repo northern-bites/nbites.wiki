@@ -4,17 +4,36 @@ Calibrating a robot provides the roll and pitch offsets (IN RADIANS) of the top 
 
 ## How to Calibrate
 There are two parts to calibrating robots, the robot and the tool. 
-# 
-Install the pCalibrate player with logging on to the uncalibrated robot. 
+# Robot
+1) Install the pCalibrate player with logging on to the uncalibrated robot.
+2) Set up the robot about 700cm away perpendicular to a black line on BlackStar.  
+3) Now the robot is ready to be calibrated! Proceed to tool.
 
-#
+# Tool
+Step 1: Setup
+  1. Open nbtool (version 8) and nbcross. {always make sure nbtool is completely open before starting nbcross. 
+  2. Hit 'l' (the letter L) and under 'tripoint', make sure CalibrateView is checked.
+  3. Change the robot's name to the uncalibrated robot and change "dont stream" to "stream: all tripoint"
+  4. hHit 'connect'.  
+  5. Switch tripoint from false to true and switch 'state_playing_override' from false to true
+Once you have completed all for steps, the CalibrateView should be open and indicating if the logs was a success or a failure, and the robot should be panning slowly. If so, proceed to calibration. 
+
+Step 2: Calibration
+  1. Hit 'o' to receive the offset calibration utility.
+  2. Hit 'go!' to determine if at least 15 logs have been used to calibrate and the status is good.  
+    i. if the status is bad, change the robots position, so that it is either closer or farther from the star. Knowing which to do comes with practice and there is no right answer!
+    ii. if the status is good, then change state_penalty_override from false to true to get bottom logs. 
+  3. Once you have good parameters, hit 'save to config file' to save the parameters to the config file.  
+  4. Congrats! You have calibrated the camera angle offsets for this robot! 
+  5. Once you are done calibrating all the robots needing calibration, please 'git diff' the file to make sure all the robots have been calibrated. 
 
 
 
 
 
 
-####Logistics
+####Logistics(not updated)
+
 ### BlackStar
 "BlackStar" is the 1.3 meters squared poster of 4 black lines at 45 degree angles. BlackStar should be as flat as physically possible. Position the robot about 1.2 meters from the center of the star, aligned with one of the black lines.
 
