@@ -1,18 +1,20 @@
 ## Intro
 
-There are currently three types of parameters in our vision system:
-
-* Color Parameters: the 18 parameters defining what is white, green, and orange in the system (6 each).
-* Camera Parameters: functionality of the camera e.g. exposure time
-* Calibration Parameters: The offset of the camera in its casing embedded in the robot's face.
-
-This section is about the the process of obtaining the third type, which might be more accurately described as "camera angle offset calibration," but it shortened to "calibration." Note that it has little to do with the first two types of parameters.
-
 Calibrating a robot provides the roll and pitch offsets (IN RADIANS) of the top and bottom cameras, so a total of four values for each robot. Calibration values are stored in src/man/config/calibrationParams.txt.
 
 ## How to Calibrate
-To calibrate a robot, install pCalibrate with USE_LOGGING on, take valid logs of BlackStar, and retrieve calibration values from the C++ side using the Camera Calibrate Utility 3.
+There are two parts to calibrating robots, the robot and the tool. 
+# 
+Install the pCalibrate player with logging on to the uncalibrated robot. 
 
+#
+
+
+
+
+
+
+####Logistics
 ### BlackStar
 "BlackStar" is the 1.3 meters squared poster of 4 black lines at 45 degree angles. BlackStar should be as flat as physically possible. Position the robot about 1.2 meters from the center of the star, aligned with one of the black lines.
 
