@@ -4,12 +4,12 @@ Calibrating a robot provides the roll and pitch offsets (IN RADIANS) of the top 
 
 ## How to Calibrate
 There are two parts to calibrating robots, the robot and the tool. 
-# Robot
+### Robot
 1) Install the pCalibrate player with logging on to the uncalibrated robot.
 2) Set up the robot about 700cm away perpendicular to a black line on BlackStar.  
 3) Now the robot is ready to be calibrated! Proceed to tool.
 
-# Tool
+### Tool
 Step 1: Setup
   1. Open nbtool (version 8) and nbcross. {always make sure nbtool is completely open before starting nbcross. 
   2. Hit 'l' (the letter L) and under 'tripoint', make sure CalibrateView is checked.
@@ -32,7 +32,7 @@ Step 2: Calibration
 
 
 
-####Logistics(not updated)
+#Logistics(not updated)
 
 ### BlackStar
 "BlackStar" is the 1.3 meters squared poster of 4 black lines at 45 degree angles. BlackStar should be as flat as physically possible. Position the robot about 1.2 meters from the center of the star, aligned with one of the black lines.
