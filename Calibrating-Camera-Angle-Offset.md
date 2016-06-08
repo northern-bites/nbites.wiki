@@ -16,6 +16,7 @@ Step 1: Setup
   3. Change the robot's name to the uncalibrated robot and change "dont stream" to "stream: all tripoint"
   4. hHit 'connect'.  
   5. Switch tripoint from false to true and switch 'state_playing_override' from false to true
+
 Once you have completed all for steps, the CalibrateView should be open and indicating if the logs was a success or a failure, and the robot should be panning slowly. If so, proceed to calibration. 
 
 Step 2: Calibration
