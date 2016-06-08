@@ -1,16 +1,21 @@
 ## Intro
 
-Calibrating a robot provides the roll and pitch offsets (IN RADIANS) of the top and bottom cameras, so a total of four values for each robot. Calibration values are stored in src/man/config/calibrationParams.txt.
+Calibrating a robot provides the roll and pitch offsets (IN RADIANS) of the top and bottom cameras, so a total of four values for each robot. Calibration values are stored in `src/man/config/calibrationParams.txt`.
 
 ## How to Calibrate
+
 There are two parts to calibrating robots, the robot and the tool. 
+
 ### Robot
-1) Install the pCalibrate player with logging on to the uncalibrated robot.
-2) Set up the robot about 700cm away perpendicular to a black line on BlackStar.  
-3) Now the robot is ready to be calibrated! Proceed to tool.
+
+1. Install the pCalibrate player with logging on to the uncalibrated robot.
+2. Set up the robot about 700cm away perpendicular to a black line on BlackStar.  
+3. Now the robot is ready to be calibrated! Proceed to tool.
 
 ### Tool
+
 Step 1: Setup
+
   1. Open nbtool (version 8) and nbcross. {always make sure nbtool is completely open before starting nbcross. 
   2. Hit 'l' (the letter L) and under 'tripoint', make sure CalibrateView is checked.
   3. Change the robot's name to the uncalibrated robot and change "dont stream" to "stream: all tripoint"
@@ -20,6 +25,7 @@ Step 1: Setup
 Once you have completed all for steps, the CalibrateView should be open and indicating if the logs was a success or a failure, and the robot should be panning slowly. If so, proceed to calibration. 
 
 Step 2: Calibration
+
   1. Hit 'o' to receive the offset calibration utility.
   2. Hit 'go!' to determine if at least 15 logs have been used to calibrate and the status is good.  
     i. if the status is bad, change the robots position, so that it is either closer or farther from the star. Knowing which to do comes with practice and there is no right answer!
