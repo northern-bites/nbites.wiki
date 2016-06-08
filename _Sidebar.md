@@ -2,7 +2,7 @@
 
 [[Setup|Setup a computer and compile our code]]
 
-* [Setting Up Your Computer](https://github.com/northern-bites/nbites/wiki/Setting-Up-Your-Computer)\
+* [Setting Up Your Computer](https://github.com/northern-bites/nbites/wiki/Setting-Up-Your-Computer)
 * [Learn the Terminal](https://github.com/northern-bites/nbites/wiki/Learning-the-Terminal)
 * [Installing Linux](https://github.com/northern-bites/nbites/wiki/Installing-Linux)
 * [Setting up Linux](https://github.com/northern-bites/nbites/wiki/Linux-Setup)
