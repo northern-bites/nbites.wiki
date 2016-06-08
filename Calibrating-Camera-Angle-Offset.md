@@ -17,9 +17,9 @@ There are two parts to calibrating robots, the robot and the tool.
 Step 1: Setup
 
   1. Open nbtool (version 8) and nbcross. {always make sure nbtool is completely open before starting nbcross. 
-  2. Hit 'l' (the letter L) and under 'tripoint', make sure CalibrateView is checked.
-  3. Change the robot's name to the uncalibrated robot and change "dont stream" to "stream: all tripoint"
-  4. hHit 'connect'.  
+  2. Hit `L` to open the view utility. Under the *tripoint* folder, make sure *CalibrateView* is checked.
+  3. Change the robot's name to the uncalibrated robot and change *don't stream* to *stream: all tripoint*
+  4. Hit *connect*.  
   5. Switch tripoint from false to true and switch 'state_playing_override' from false to true
 
 Once you have completed all for steps, the CalibrateView should be open and indicating if the logs was a success or a failure, and the robot should be panning slowly. If so, proceed to calibration. 
