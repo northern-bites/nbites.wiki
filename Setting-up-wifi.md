@@ -12,7 +12,7 @@ On the robot in:
       ifconfig wlan0 139.140.192.21 netmask 255.255.255.0
     }
 
-Then, from root, run nbwireless restart
+Then, from root, run ```nbwireless restart```
 
 ALSO BETTER FIX, ty phil:
 
