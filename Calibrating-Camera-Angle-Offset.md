@@ -9,7 +9,7 @@ There are two parts to calibrating robots, the robot and the tool.
 ### Robot
 
 1. Install the pCalibrate player with logging on to the uncalibrated robot.
-2. Set up the robot about 700cm away perpendicular to a black line on BlackStar.  
+2. Set up the robot about 500cm away perpendicular to a black line on BlackStar. This number does not have to be exact and you might have to move the robot later to get a calibration success.
 3. Now the robot is ready to be calibrated! Proceed to tool.
 
 ### Tool
