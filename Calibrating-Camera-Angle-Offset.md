@@ -16,8 +16,8 @@ There are two parts to calibrating robots, the robot and the tool.
 
 Step 1: Setup
 
-  1. Open nbtool (version 8) and nbcross. {always make sure nbtool is completely open before starting nbcross. 
-  2. Hit `L` to open the view utility. Under the *tripoint* folder, make sure *CalibrateView* is checked.
+  1. Open nbtool (version 8) and nbcross. {always make sure nbtool is completely open before starting nbcross.}
+  2. Hit `L` to open the view utility. Under the *tripoint* folder, make sure *CalibrateView* is checked. Now close that window. 
   3. Change the robot's name to the uncalibrated robot and change *don't stream* to *stream: all tripoint*
   4. Hit *connect*.  
   5. Switch tripoint from false to true and switch 'state_playing_override' from false to true
@@ -26,13 +26,15 @@ Once you have completed all for steps, the CalibrateView should be open and indi
 
 Step 2: Calibration
 
-  1. Hit 'o' to receive the offset calibration utility.
-  2. Hit 'go!' to determine if at least 15 logs have been used to calibrate and the status is good.  
+  1. Hit 'o' to receive the offset calibration utility. (or 'c' depending on the version of the tool')
+  2. Hit 'go!' to determine if at least 15 logs have been used to calibrate and the status is good. You need to hit 'go' again to refresh the utility pane.   
+   
     i. if the status is bad, change the robots position, so that it is either closer or farther from the star. Knowing which to do comes with practice and there is no right answer!
-    ii. if the status is good, then change state_penalty_override from false to true to get bottom logs. 
+   
+   ii. if the status is good, then change state_penalty_override from false to true to get bottom logs. 
   3. Once you have good parameters, hit 'save to config file' to save the parameters to the config file.  
   4. Congrats! You have calibrated the camera angle offsets for this robot! 
-  5. Once you are done calibrating all the robots needing calibration, please 'git diff' the file to make sure all the robots have been calibrated. 
+  5. Once you are done calibrating all the robots needing calibration, please 'git diff' the file to make sure all the robots have been calibrated. Then you can commit and push! Well done on your hard work!
 
 
 
