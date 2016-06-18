@@ -23,3 +23,28 @@ p. Scripts are really useful. They're all the .sh files you find in our scripts 
 h3. Other Page Links
 
 p. [[Beginner's Guide]]
+
+
+
+*Useful commands on the robots*
+
+Knowing what processes are running on the robot is very useful, and can explain weird behavior that occurs even when you know you're installing a reliable branch.
+
+* @ps -e@ shows all processes on the robot, as well as PID (unique Process Identifier) and other useful info.
+** @ps -e | grep man@ to search for active man processes (or really whatever you want)
+* @top@ shows all processes on the robot in a 'terminal gui.'  It updates every second or so and also displays cpu usage, PID, memory usage, state, etc.  'top' on the robots can be a bit recalcitrant if you're ssh'd from a Mac, but it can be made to work.
+* @tail -f nbites/log/nblog@ gives you the output of boss and naoqi.  Tail will print out any new characters added to the file, which is what many of our processes use instead of the standard terminal 'stdout'.
+* @tail -f nbites/log/manlog@ gives you the output of man on the robot.  Or, at least, it should – depending on when you've branched off of develop 'nblog' may contain the output of both processes.  We're trying to move away from piping both outputs to 'nblog' because it has the tendency to lose or confuse output.
+* @kill <pid>@ can be used to kill a process nicely, provided you know the PID
+* @kill -9 <pid>@ can be used to force any process, even one that normal 'kill' didn't work on, to exit.
+* there is also @killall@ of both versions which takes a process name instead of PID, e.g. @killall man@
+* @scp@ is our typical command for moving files to or from the robot.  Commands look like
+
+@scp <source> <dest>@ where one of @<source>@ or @<dest>@ may be a remote host, something of the form
+
+bc. user@address:path/to/remote/file
+
+for example, a typically installation of boss uses the line
+
+bc. scp ../../build/boss/libboss.so nao@vera:nbites/lib/
+
