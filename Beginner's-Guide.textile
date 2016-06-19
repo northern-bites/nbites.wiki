@@ -14,7 +14,7 @@ h2. Getting Started:
 
 # **Read through [[Robocup A-Z]].** This will help you familiarize yourself with many of the common terms that you will hear all the time as a part of the team and get a better sense of what's going on when people are talking about in things in Robocup. 
 # **Learn [[How to take a Log]].** This is the quickest and easiest way to start helping out the team. This can be done even before you set up your computer and requires no coding! Ask a team member to use one of the lab computers. 
-# **Set up your computer for development.** Want to write code for the robots? You'll need a computer that can run the code and is set up for contribution. The setup process is pretty complicated, so you'll need to follow the steps [in our setup guide](). Ask any team member for help at any step of the process -- they're all super friendly and would love to give you a hand.
+# **Set up your computer for development.** Want to write code for the robots? You'll need a computer that can run the code and is set up for contribution. The setup process is pretty complicated, so you'll need to follow the steps [in our setup guide](https://github.com/northern-bites/nbites/wiki/Setup-a-computer-and-compile-our-code). Ask any team member for help at any step of the process -- they're all super friendly and would love to give you a hand.
 
 p. The team only supports Linux as a development platform. If you have a linux machine already, great; if you don't, not to worry. We have several machines in the lab for you to borrow or you can install linux or a parallels application on your own machine (and even still keep Mac/Windows) if you want. More on that later.
 
