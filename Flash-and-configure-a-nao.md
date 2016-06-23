@@ -1,5 +1,7 @@
 ## 1. Flash USB Key ##
-Download the nao-flasher from [Aldebaran's site](http://users.aldebaran-robotics.com/index.php?option=com_docman). Extract it; it doesn't matter where you put it. Also choose the latest version of Naoqi and download the correct system image from that version's folder. DO NOT extract this file; leave it archived.
+Download the nao-flasher from [Aldebaran's site](http://users.aldebaran-robotics.com/index.php?option=com_docman). Extract it; it doesn't matter where you put it.
+
+Choose the latest version of Naoqi and download the correct system image from that version's folder. DO NOT extract this file; leave it archived.
 
 Insert the USB stick, then go to the folder containing the flasher and run:
 
@@ -9,10 +11,13 @@ Provide the path to the system image you downloaded (opennao-atom-system-image..
 
 Click "Write" to run the flasher.
 
+Note: Do this on an ubuntu computer. Also you need to have a (its free) developer account to get the system image (just make one)
+
 Note: The USB key won't mount if you've flashed a Nao image to it. It will look empty... this is ok.
 
 Note: I have run into issues flashing with one of the sticks. Best experience has been with the 2.1 stick with the black label and the stick with a green dot. 
 
+Helpful link: http://doc.aldebaran.com/2-1/software/naoflasher/naoflasher.html
 
 ## 2. Boot Robot WITH USB KEY
 
