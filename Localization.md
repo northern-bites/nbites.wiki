@@ -1,6 +1,7 @@
 Josh did lots of work on this and put up a branch that is on our github called "loc-refactor". This was his comment when he put up the request:
 
-Sept. 15, 2015
+### Sept. 15, 2015
+
 Loc has been refactored and documented to make it easier to work with in the future. There are a number of FUTURE WORK tags in the code that explain things that could be better.
 
 Do not pull this without extensive testing on a robot. Since I do not have access to a robot or field, I have not tested these changes at all. A couple of small parameters changes have been made and tested in competition, but the majority of the changes here should not affect the particle filter's performance at all. The majority of the changes are for code clarity and maintance.
