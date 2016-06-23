@@ -19,6 +19,8 @@ Note: I have run into issues flashing with one of the sticks. Best experience ha
 
 **Note: If you are having issues finding the flasher, the northern.bites@gmail.com account should have copies of both the flasher and system image in the google drive associated with it. (Password is the usual, is also in the lab.)**
 
+IMPORTANT NOTE: USE THE MAC VERSION OF THE FLASHER!!! I have suffered so you do not have to. Linux version is a no-go. Otherwise, take Aldebaran's advice and rustle up a computer with a Windows 7 OS to use.
+
 Helpful link: http://doc.aldebaran.com/2-1/software/naoflasher/naoflasher.html
 
 ## 2. Boot Robot WITH USB KEY
