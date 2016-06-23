@@ -1,7 +1,7 @@
 Right now we do not detect goal posts. We have a basic system in place, we just have not finished the implementation.
 
 
-Josh did a lot of work on this and it is currently in a branch called "loc-refactor-by-josh"
+Josh did a lot of work on this and it is currently in a branch called "vis-goalpost"
 
 
 His comments are:
