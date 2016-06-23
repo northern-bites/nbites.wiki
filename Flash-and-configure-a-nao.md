@@ -17,6 +17,8 @@ Note: The USB key won't mount if you've flashed a Nao image to it. It will look 
 
 Note: I have run into issues flashing with one of the sticks. Best experience has been with the 2.1 stick with the black label and the stick with a green dot. 
 
+Note: If you are having issues finding the flasher, the northern.bites@gmail.com account should have copies of both the flasher and system image in the google drive associated with it. 
+
 Helpful link: http://doc.aldebaran.com/2-1/software/naoflasher/naoflasher.html
 
 ## 2. Boot Robot WITH USB KEY
