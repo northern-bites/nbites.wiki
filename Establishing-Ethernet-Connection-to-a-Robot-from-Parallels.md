@@ -17,13 +17,23 @@ sudo vim /etc/hosts
 and copy & paste the following at the bottom of the file
 
 ```
-#RoboCup
-169.254.75.21 avril.local
-169.254.75.18 ringo.local
-169.254.75.22 batman.local
-169.254.75.20 ozzy.local
+#nbites robot addresses
+#re-create using nbtool.util.Robots
+169.254.75.9 wash.local
+169.254.75.10 river.local
+169.254.75.11 jayne.local
+169.254.75.12 simon.local
+169.254.75.13 inara.local
+169.254.75.14 kaylee.local
+169.254.75.15 vera.local
+169.254.75.16 mal.local
 169.254.75.17 zoe.local
-169.254.75.20 beyonce.local
+169.254.75.18 blt.local
+169.254.75.19 elektra.local
+169.254.75.20 wasp.local
+169.254.75.21 buzz.local
+169.254.75.22 batman.local
+169.254.75.23 shehulk.local
 ```
 
 In case you want to add a robot not listed above, find out it's IP-address by typing the following into the terminal:
