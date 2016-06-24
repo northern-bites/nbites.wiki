@@ -11,7 +11,7 @@ Provide the path to the system image you downloaded (opennao-atom-system-image..
 
 Click "Write" to run the flasher.
 
-Note: Do this on an ubuntu computer. Also you need to have a (its free) developer account to get the system image (just make one)
+Note: You need to have a (its free) developer account to get the system image (just make one)
 
 Note: The USB key won't mount if you've flashed a Nao image to it. It will look empty... this is ok.
 
