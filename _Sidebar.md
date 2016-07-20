@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Getting Started]]
+[[Beginner's Guide]]
 
 * [[Robocup A-Z]]
 * [[Setup Guide]]
