@@ -6,7 +6,7 @@ h2. Northern Bites Websites
 
 * "Blog":http://research.bowdoin.edu/robocup/
 * "Facebook":https://www.facebook.com/Northern.Bites.Robocup/?fref=ts
-* "Slack":https://northernbites.slack.com/messages/welcome/ (E-mail jlittle@bowdoin.edu if you need help setting up your slack account or with anything slack-related)
+* "Slack":https://northernbites.slack.com/messages/welcome/
 
 h2. Current Project/Ideas List
 
