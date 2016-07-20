@@ -13,18 +13,15 @@ The basics of Robocup: How our team works
 
 Our team uses a large codebase comprising the many different areas of Robocup that help the robots play soccer (vision, behavior, etc). The code is then downloaded onto the robots and they play soccer autonomously.
 
+The team only supports Linux (a free, open-source operating system, similar to macOS or Windows) as a development platform. If you have a Linux machine already, great; if you don’t, not to worry. We have several machines in the lab for you to borrow. If you want to work on your own computer, you can install Linux or a Parallels application on your own machine (and even still keep Mac/Windows) if you want. You can read about dual-booting or virtualization (different ways of installing Linux on your own computer) in the Setup Guide.
+
 Getting Started:
 ----------------
 
 1.  **Read through [[Robocup A-Z]].** This will help you familiarize yourself with many of the common terms that you will hear all the time as a part of the team and get a better sense of what’s going on when people are talking about in things in Robocup.
 2.  **[Set up your computer] for development.** Want to write code for the robots? You’ll need a computer that can run the code and is set up for contribution. The setup process is pretty complicated, so you’ll need to follow the steps on our setup page. Ask any team member for help at any step of the process — they’re all super friendly and would love to give you a hand.
 3.  **Learn [[How to take a Log]].** This is the quickest and easiest way to start helping out the team. This can be done even before you set up your computer and requires no coding! Ask a team member to use one of the lab computers.
-
-The team only supports Linux as a development platform. If you have a Linux machine already, great; if you don’t, not to worry. We have several machines in the lab for you to borrow or you can install Linux or a Parallels application on your own machine (and even still keep Mac/Windows) if you want.
-
-Newbie Course!
---------------
-
-We have developed a “course”, really just a bunch of exercises and tasks, to help you get started with our system and the robots. The goal is to teach you the basics of what you need to know to start doing some cool work. Head on over to [[Newbie Exercises]] and get started when you’re ready.
+4.  **Go through the [[Newbie Exercises]].** Robocup involves a lot of learning! We use three programming languages and even more external tools, and knowing how they all work is critical for development.
+5.  Read about contribution, learn about the codebase, and pick a project. Now that you've learned about the team (and maybe even taken a log or two), chat with the captains about where to go from here.
 
   [Set up your computer]: https://github.com/northern-bites/nbites/wiki/Setup-a-computer-and-compile-our-code
