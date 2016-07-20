@@ -14,11 +14,15 @@ h2. Current Project/Ideas List
 
 h2. [[Beginner's Guide]]
 
+Just getting started? Welcome! There are a couple of steps to go through before you can start contributing to the team. Read and learn and ask if you have any questions.
+
 h2. [[Setup|Setup a computer and compile our code]]
 
-h2. [[NBites Coding Style]]
+This is part of the beginner's guide, but the setup process is so important (and referenced so often by old bites and new bites alike) that it deserves its own spot on the home page.
 
-h2. Areas of the Codebase
+h2. [[Contribution Guide]]
+
+h2. [[Areas of the Codebase]]
 
 * [[Architecture]]
 * [[Behaviors]]
