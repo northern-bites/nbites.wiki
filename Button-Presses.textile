@@ -10,6 +10,8 @@ p. To turn the Nao on, press the chest button once and wait. To turn a nao off u
 # Remove joint stiffnesses
 # Enable joint stiffnesses
 # Go directly to initial state
+# Say current battery level
+# Print current joint angles to the terminal
 
 You can check out the code for the button presses here in "RoboGuardian":https://github.com/northern-bites/nbites/blob/master/src/man/guardian/GuardianModule.cpp in the function
 <pre><code>bool GuardianModule::executeChestClickAction(int nClicks)</code></pre>
