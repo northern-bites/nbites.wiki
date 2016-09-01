@@ -8,6 +8,14 @@ __NOTE:__ We do not support 64-bit Linux! The setup process described below will
 
 ### 1. Install Git ###
 
+To get to the terminal, click the swirly icon in the upper left corner of the screen and type in `terminal`. Open the Terminal application.
+
+Update your package manager first. In the terminal, enter the command
+
+    $> sudo apt-get update
+
+Then run
+
     $> sudo apt-get install git-core gitk
 
 ### 2. Clone Our Code ###
