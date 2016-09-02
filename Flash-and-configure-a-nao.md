@@ -59,7 +59,7 @@ First make cross and make install to the robot. This will set up lib, etc. on th
 
 Install Boss on the robot by making boss locally (in src/boss) and scping it over to the robot (from the /build directory)
 
-In src/man/boss build boss with the defaults (make cross, configure, then make). Change into the build/boss directory and scp boss to the robot with the command:
+In src/boss build boss with the defaults (make cross, configure, then make). Change into the build/boss directory and scp boss to the robot with the command:
 
 
     scp libboss.so nao@<ROBOT ADDRESS>:/home/nao/nbites/lib/
