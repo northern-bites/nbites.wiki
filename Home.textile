@@ -41,7 +41,5 @@ h2. [[RoboCup A-Z]]
 
 ---
 
-WELCOME TO THE IN-PROGRESS WIKI. IT IS IN THE MIDDLE OF BEING COMPLETELY OVERHAULED! IF YOU CAN'T FIND SOMETHING OR WANT TO CONTRIBUTE TO ANY PAGE EMAIL rzafren@bowdoin.edu. 
-
 The ENTIRE previous version of the wiki can currently be found at the link below:
 [[OLD HOME]]
