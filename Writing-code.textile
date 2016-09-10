@@ -15,4 +15,4 @@ Among the things that we require is that you write according to the Northern Bit
 * Avoid extraneous white space. Which isn't to say "don't use white space" it is to say don't have loads of blank lines where they do not have a good purpose.
 * Keep your lines under 80 characters.  You might have a nice big monitor, but not everyone else does.
 
-Don't forget that comments are not the only form of documentation. Use resources like this Wiki to help explain tricky parts of the code.  You can also add text files to the code base to explain things.
+Don't forget that comments are not the only form of documentation. Use resources like this Wiki to help explain tricky parts of the code.  You can also add text files to the code base to explain things. When writing documentation consider including information you would want to know if you joined the team the next day.
