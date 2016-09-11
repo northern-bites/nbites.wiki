@@ -3,7 +3,7 @@
 [[Beginner's Guide]]
 
 * [[Robocup A-Z]]
-* [[Setup Guide]]
+* [[Setup Guide|Setup a computer and compile our code]]
 * [[How to Take a Log]]
 * [[Newbie Exercises]]
 
