@@ -47,7 +47,10 @@ If all goes well, under the "control" section the logging flags should appear. S
 
 You are logging!
 
-### 7.5. Click on the "Logs" tag and make sure 
+### 7.5. Save Logs
+Click on the "Logs" tag and make sure you've taken some logs. Click on different groups. Find the logs you want and click "Save to directory" and put in the path that you want (should start ".../data/logs/location/robot/log_description...")
+
+FOR ROBOTICS CLASS! USE .../data/logs/searles16/robotics/robot-name/log_description...
 
 ### 8. Upload to our server
 If you want to make the log available to the team, cd into the data/logs/ directory. Run `./sync up folderName/` and the script will take care of the rest. In order to get someone's logs, run the script `./sync down folderName/`. Both scripts will prompt you for your Bowdoin username and password.
