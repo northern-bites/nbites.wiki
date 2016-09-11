@@ -61,9 +61,9 @@ Before you leave `src/man`, run `make cross` again and since you already built p
 
 <!-- If you want to build the old tool (I don't know why you'd want to)... go here: [[Build Old Tool]] -->
 
-You should now have folders named protobuf_cross and protobuf_native in your nbites/lib folder.
+You should now have a folders named protobuf_cross in your nbites/lib folder.
 
-**Your computer is now ready for Robocup development.** If you don't know anything about Git (or even if you do), you should read about it: it's the program we use to synchronize code we write. Check out the [learning Git](https://github.com/northern-bites/nbites/wiki/Learning-Git) page for the next step in the Beginner's Guide once you're done with the setup! Alternatively, head to the [[list of current projects]] to see what we'd love for you to work on.
+**Your computer is now ready for Robocup development.** However, `nbcross` still hasn't been built and cannot be run -- [[this page has instructions for building and running nbcross.|Building nbcross]] If you don't know anything about Git (or even if you do), you should read about it: it's the program we use to synchronize code we write. Check out the [learning Git](https://github.com/northern-bites/nbites/wiki/Learning-Git) page for the next step in the Beginner's Guide once you're done with the setup! Alternatively, head to the [[list of current projects]] to see what we'd love for you to work on.
 
 ---
 
