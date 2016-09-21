@@ -1,10 +1,5 @@
 # The Definitive Guide to Github Flow
 
-Written by James Little, June 2016<br>
-james.i.little@icloud.com -- email with questions, comments, concerns, or anything from giphy
-
-*[Trying to get to the quick-reference table? Click here!](#branch-style-guide)*
-
 ## Introduction
 
 **Github Flow** is a methodology and workflow that helps teams of developers use [Git](https://git-scm.com/) more efficiently. Github Flow uses the idea of *Git branches* to organize code in different states of development.
