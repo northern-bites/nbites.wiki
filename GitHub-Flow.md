@@ -32,6 +32,7 @@ This system requires a branch naming scheme. This scheme is summarized in the ta
 | Develop | `develop` | The *most recent* stable version of the code base. |
 | Feature | Any hyphen-delineated text | Any active development, organized by feature |
 | Game | `game-<type>-<date>` | Any code that groups features together for a specific game or scrimmage. Used for competition. |
+| Robotics Class | `rob-<category>-<description` | Any code written for the Robotics class in Fall 2016 |
 | Other | `o-<text>` | Any other branch that does not fit into the first groups |
 
 ## Branch Descriptions
