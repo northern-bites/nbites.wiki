@@ -1,6 +1,6 @@
 * [[GitHub Flow]]
 * [[Git Issues]]
-* [[Migrating to the New Git System]]
+<!-- * [[Migrating to the New Git System]] -->
 
 * [[Quick Git Reference Guide]]
 
