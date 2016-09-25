@@ -1,5 +1,6 @@
 The [[Setting Up Your Computer]] page will walk you through how to get a machine set up for you whether you borrowed a machine or want to set up your own.
 
+<!--
 Once you have set up the computer go into the `nbites/src/man` directory and run the commands:
 
 - `$ make cross`
@@ -17,5 +18,6 @@ Now type
 `$ make tool -j4`     
 
 to run the main tool. Feel free to play around with them!
+-->
 
 Computer already set up? Move on to [Learning Git](https://github.com/northern-bites/nbites/wiki/Learning-Git).
