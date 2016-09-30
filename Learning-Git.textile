@@ -18,7 +18,7 @@ A commit is a group of changes (typically with a message) that serve a common fu
 
 h4. Branch
 
-A branch is a collection of commits usually with a common purpose. For example, I might create a branch called <code>betterBall</code> and commit a bunch of little things with the greater purpose of seeing the ball better.
+A branch is a collection of commits usually with a common purpose. For example, I might create a branch called <code>vis-better-ball</code> and commit a bunch of little things with the greater purpose of seeing the ball better.
 
 h4. Staged vs Unstaged vs Untracked
 
@@ -32,9 +32,11 @@ h4. Checkout
 
 "To checkout" is an action that can mean a couple different things in Git. The first and most common is to checkout a branch. This allows you to move from branch to branch as you please. Note you can only change branches if you have no outstanding changes, so you either have to commit the changes or use the <code>stash</code> command to store them away and then the <code>stash pop</code> command to bring them back. The other meaning of "checkout" relates to unstaged changes; You can checkout unstaged changes to revert back to the state they were in before you changed them.
 
-h4. Master
+h4. Master and Develop
 
-In the Northern Bites world this can be a fairly ambiguous word. Every repository, remote or local, has a <code>master</code> branch. This, for our team, is the branch used for the most stable software. In your local repository's master branch (referred to as "your master"), you should try to keep as up to date with the Northern-Bites master (referred to as "the master"), which is in the remote repository on Github, as possible. Your master should be where you keep the code that you think is ready for The Master. The master on your personal remote repository on Github (also referred to as "your master") should stay in line with your local master. Generally, we like to keep the remote repository and the local repository more or less the same.
+Every version of the repository, remote or local, has a <code>master</code> and a <code>develop</code> branch. Master, for our team, is the branch used for the most stable software, and only gets updated when new code has been thoroughly tested and we are sure that the new version will be just as stable as the previous one. Develop is our most stable working branch; you can think of it as a more updated version of master that we do not yet consider stable enough. You can read more about how we manage these branches "here":https://github.com/northern-bites/nbites/wiki/GitHub-Flow.
+
+In your local repository's master branch (referred to as "your master"), you should try to keep as up to date with the Northern-Bites master (referred to as "the master"), which is in the remote repository on Github, as possible. Your master should be where you keep the code that you think is ready for The Master. The master on your personal remote repository on Github (also referred to as "your master") should stay in line with your local master. Generally, we like to keep the remote repository and the local repository more or less the same.
 
 h2. Structure of Repositories
 
