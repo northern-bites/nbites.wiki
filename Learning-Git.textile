@@ -49,13 +49,14 @@ p. Now we are going to learn the every day commands through an example. There ar
 p. So let's suppose we want to work on a new kick for our robots. First CD into the nbites directory(repository). The first thing we want to do is make sure we have the latest master. To do this we must update our remotes (of which the northern-bites/nbites repository is one if you followed the instructions in [[Configuring Git]]) by running the command
 <pre><code>$> git remote update</code></pre>
 This will update all of the branches on all of your remotes. Next you need to merge the remote develop into your local copy of develop. To do this, you run
+
 <pre><code>$> git checkout develop
 $> git pull origin develop</code></pre>
 Origin is the northern bites repository, where you are fetching and merging the new version of the branch. Since we no longer for (again, as of summer 2016), you don't need to worry about pulling from the right remote. You should only have one.
 
 p. Now that you're all merged there you need to create a new branch to work on your new kick. So run the command
-<pre><code>$> git checkout -b newKick</code></pre>
-which will create a new branch called <code>newKick</code> and check it out for you all in one step. Since you were in your master before, it will use your master as a base for the new branch.
+<pre><code>$> git checkout -b be-new-kick</code></pre>
+which will create a new branch called <code>be-new-kick</code> and check it out for you all in one step. New kicks are generally made in the SweetMoves file in behaviors, which is why you would probably use be- instead of mo-, unless you're working on a kick engine.
 
 p. Now you can change things all you want. There are many parts to a kick so perhaps you will commit each part of the kick (the windup, the kick, the follow-through, ...). So lets say you have the windup tested and ready to commit. The files are probably unstaged, so you run
 <pre><code>$> git add [name-of-the-file]</code></pre> 
@@ -63,7 +64,9 @@ for each file you want to commit. Then once that is all done, you run
 <pre><code>$> git commit -m "adds windup for new kick"</code></pre>
 This will commit all the staged files with the message in quotes. You would do this until the kick is as close to perfect as possible.
 
-p. At this point you want to put the changes from your <code>newKick</code> branch into your master. So you run the following commands:
+p. At this point you want to merge any changes that could have been made in develop into your branch before pushing.
+// JAMES START HERE //
+ put the changes from your <code>be-new-kick</code> branch into your master. So you run the following commands:
 <pre><code>$> git checkout master
 $> git merge newKick</code></pre>
 There shouldn't be any merge conflicts, but if there are, you should fix them before continuing.
