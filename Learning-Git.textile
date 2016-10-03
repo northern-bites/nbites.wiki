@@ -68,8 +68,10 @@ p. At this point you want to merge any changes that could have been made in deve
 So you run the following commands:
 <pre><code>$> git checkout develop
 $> git remote update</code></pre>
+
 And pull any changes with
-$> git pull origin develop</code></pre>
+
+<pre><code>$> git pull origin develop</code></pre>
 
 Then to merge all of the changes into your kick branch, you want to check out your branch again and merge develop into it.
 <pre><code>$> git checkout be-new-kick
@@ -91,7 +93,7 @@ p. To delete a local branch, be in a different branch and type <code>$> git bran
 
 h4. Rebase
 
-p. *NOTE* This and the following section (Resetting your master) are not really relevant anymore; please ignore it until the team has edited it. The stuff after it is still useful, though.
+p. *NOTE: This and the following section (Resetting your master) are not really relevant anymore; please ignore it until the team has edited it. The stuff after it is still useful, though.*
 
 p. *CAUTION!* Rebasing can cause more harm than good. Make sure you know what you are doing.
 
