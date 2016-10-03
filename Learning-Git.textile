@@ -56,7 +56,7 @@ Origin is the northern bites repository, where you are fetching and merging the 
 
 p. Now that you're all merged there you need to create a new branch to work on your new kick. So run the command
 <pre><code>$> git checkout -b be-new-kick</code></pre>
-which will create a new branch called <code>be-new-kick</code> and check it out for you all in one step. New kicks are generally made in the SweetMoves file in behaviors, which is why you would probably use be- instead of mo-, unless you're working on a kick engine.
+which will create a new branch called <code>be-new-kick</code> and check it out for you all in one step. New kicks are generally made in the SweetMoves file in behaviors, which is why you would probably use be- instead of mo-, unless you're working on a kick engine. You should probably also name your branch something a little more specific, but let's just use this one for simplicity's sake.
 
 p. Now you can change things all you want. There are many parts to a kick so perhaps you will commit each part of the kick (the windup, the kick, the follow-through, ...). So lets say you have the windup tested and ready to commit. The files are probably unstaged, so you run
 <pre><code>$> git add [name-of-the-file]</code></pre> 
@@ -64,20 +64,20 @@ for each file you want to commit. Then once that is all done, you run
 <pre><code>$> git commit -m "adds windup for new kick"</code></pre>
 This will commit all the staged files with the message in quotes. You would do this until the kick is as close to perfect as possible.
 
-p. At this point you want to merge any changes that could have been made in develop into your branch before pushing.
-// JAMES START HERE //
- put the changes from your <code>be-new-kick</code> branch into your master. So you run the following commands:
-<pre><code>$> git checkout master
-$> git merge newKick</code></pre>
-There shouldn't be any merge conflicts, but if there are, you should fix them before continuing.
+p. At this point you want to merge any changes that could have been made in develop into your branch before pushing. As you've read before, make sure your version of develop is up to date.
+So you run the following commands:
+<pre><code>$> git checkout develop
+$> git remote update</code></pre>
+And pull any changes with
+$> git pull origin develop</code></pre>
 
-p. Now someone else may have added something they were working on to The Master, so you need to merge with that again as well. This is where the highest chance of merge conflicts arise. Fixing merge conflicts is outside the scope of this guide but if you encounter them, you should feel free to ask a veteran about how to fix them, but I digress... To merge your updated master with The Master, you now run:
-<pre><code>$> git remote update
-$> git merge [northern-bites]/master</code></pre>
+Then to merge all of the changes into your kick branch, you want to check out your branch again and merge develop into it.
+<pre><code>$> git checkout be-new-kick
+$> git merge develop</code></pre>
+There shouldn't be any merge conflicts, but if there are, you should fix them before continuing. Fixing merge conflicts is outside the scope of this guide but if you encounter them, you should feel free to ask a veteran about how to fix them, but I digress...
 
-p. Finally you need to push your updated master to your remote so that the team leaders can put it into The Master. To do this run 
-<pre><code>$> git push origin master</code></pre>
-which will push your changes to your origin repository's master branch. You could also checkout your newKick branch and run <code>$> git push origin newKick</code> to create a new remote branch called newKick.
+p. Finally you need to push your updated branch to the remote repository so that the team leaders can put it into develop. To do this run 
+<pre><code>$> git push origin be-new-kick</code></pre>
 
 p. Then you go to your Github page and click on the "Pull Request" to create a pull request so that the leaders will know about your changes.
 
@@ -90,6 +90,8 @@ h4. Deleting Branches (local and remote)
 p. To delete a local branch, be in a different branch and type <code>$> git branch -d [branch-name]</code> and to delete a remote branch, type <code>$> git push [repository] :[branch-name]</code> which actually pushes nothing into that remote branch (which has the same effect as deleting it on Github. So handy!
 
 h4. Rebase
+
+p. *NOTE* This and the following section (Resetting your master) are not really relevant anymore; please ignore it until the team has edited it. The stuff after it is still useful, though.
 
 p. *CAUTION!* Rebasing can cause more harm than good. Make sure you know what you are doing.
 
