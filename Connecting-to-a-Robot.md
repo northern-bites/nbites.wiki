@@ -1,7 +1,7 @@
 ### Setting up a link
 Connecting to a robot from your computer is important.
 
-If you are connecting to a robot wirelessly, then there hostname is just their name (e.g. inara, mal, etc.). There are stickers on their backs with their names. Watch 'Firefly' to understand where the names come from.
+If you are connecting to a robot wirelessly, then their hostname is just their name (e.g. inara, mal, etc.). There are stickers on their backs with their names. Watch 'Firefly' to understand where the names come from.
 
 If you are connecting to a robot with a wired connection, then add '.local' to the end of the names to get the new hostname. For example, Mal's hostname when connecting with an Ethernet chord is 'mal.local'.
 
