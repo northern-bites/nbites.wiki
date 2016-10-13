@@ -10,7 +10,9 @@ the 'r' flag tells grep to search subdirectories recursively
 so you can issue the command `grep -ir "lines"` and the console will output all occurrences of the string "lines" in the codebase
 
 * The robot stores an array of lines it sees in the property:
-player.brain.vision.line
+
+`player.brain.vision.line`
 
 * You can make the robot walk using:
-player.brain.nav.walk(int x, int y, int z) - where the x,y,z coordinate system is relative to the robot's position
+
+`player.brain.nav.walk(int x, int y, int z)` - where the x,y,z coordinate system is relative to the robot's position
