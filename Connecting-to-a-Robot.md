@@ -18,5 +18,8 @@ SSH or Secure SHell is a network protocol which allows data to be exchanged betw
 To ssh into the RoboCup server:
 `ssh username@robocup.bowdoin.edu`
 
-To ssh into a robot:
-`ssh nao@wash.local`
+To ssh into a robot via ethernet:
+`ssh nao@robot-name.local`
+
+Ssh via wireless:
+`ssh nao@robot-name`
