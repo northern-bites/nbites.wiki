@@ -1,4 +1,4 @@
-#### BEGINNER'S NOTE: You *need* to install Ubuntu 14.04 LTS 32-bit.
+## BEGINNER'S NOTE: You *need* to install Ubuntu 14.04 LTS 32-bit.
 
 Ubuntu 15.xx won't work. Ubuntu 16.xx won't work. Any 64-bit Ubuntu won't work.
 
