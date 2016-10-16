@@ -13,7 +13,7 @@ so you can issue the command `grep -ir "lines"` and the console will output all 
 
 `player.brain.vision.line`
 
-'player.brain.visionLines(0)' will return the first line in the array of lines.  
+`player.brain.visionLines(0)` will return the first line in the array of lines.  
 
 * You can make the robot walk using:
 
