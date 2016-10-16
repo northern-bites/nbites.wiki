@@ -17,4 +17,4 @@ so you can issue the command `grep -ir "lines"` and the console will output all 
 
 * You can make the robot walk using:
 
-`player.brain.nav.walk(int x, int y, int z)` - where the x,y,z coordinate system is relative to the robot's position
+`player.brain.nav.walk(int x, int y, int z)` - where the x,y,z is the speed robot is moving relative to the robot's position
