@@ -13,6 +13,8 @@ so you can issue the command `grep -ir "lines"` and the console will output all 
 
 `player.brain.vision.line`
 
+'player.brain.visionLines(0)' will return the first line in the array of lines.  
+
 * You can make the robot walk using:
 
 `player.brain.nav.walk(int x, int y, int z)` - where the x,y,z coordinate system is relative to the robot's position
