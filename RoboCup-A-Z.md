@@ -62,6 +62,9 @@ Common robocup terms + slang, jargon, etc
 "Pushing (Git)" 
 > Our code has to be synchronized with Github in order to share it with other people and put it on robots. The command we use to synchronize code with the server is `git push`; when we "push code" we are pushing it from our computer onto the server.
 
+"Python Crash"
+> The source of one of the team's biggest headaches. Since we write Behaviors in Python and Python uses an interpreter instead of a compiler, you have to run every single line of new behaviors code in order to properly test it and find errors. This means a robot can crash during run time - but don't worry, as of October 2016 the robot will also tell you if you turn on TTS. P.S. It's probably a spelling error.
+
 "Repository" 
 >
 
