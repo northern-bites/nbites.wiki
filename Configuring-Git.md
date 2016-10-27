@@ -54,7 +54,7 @@ This will download the other sources needed for compilation.
 
 -->
 
-## 8. Make Git aliases in the terminal. (Optional) 
+## 7. Make Git aliases in the terminal. (Optional) 
 
 These will provide shorter names for common git commands. For example `git branch` would be `git br` if you run the following commands:
 
@@ -65,7 +65,7 @@ These will provide shorter names for common git commands. For example `git branc
 
 Feel free to make the aliases whatever makes the most sense to you. 
 
-## 7. Other useful tweaks (Optional)
+## 8. Other useful tweaks (Optional)
 
 If you prefer to use emacs instead of vi (the default editor), run: 
 
