@@ -10,7 +10,8 @@ h2. Northern Bites Websites
 
 h2. Current Project/Ideas List
 
-* "2016 Project List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing
+* "Official Projects List":https://github.com/northern-bites/nbites/wiki/Projects-List
+* "Old 2016 Google Docs Version of the Projects List":https://docs.google.com/document/d/1MaZYfHn_CVhNHqE75gzEMQyCjfOjVaIDzMOiGz9qdiM/edit?usp=sharing
 
 h2. [[Beginner's Guide]]
 
