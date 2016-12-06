@@ -3,6 +3,8 @@
 ### Newbie-Friendly
 * Make a new soccer player. This project is commonly given to new members and was recently given to the students in the Robotics class. Look through the players directory (located in behaviors) and make a new one named after you (ex: pNikki).
 * Continue refactoring the wiki. This isn’t a coding project, but can help you understand various parts of the codebase at a high level.
+* Create a new and stable kick that we can use in the US Open.
+* Improve the striker challenge. This could be by improving kicks, behaviors, motion, or anything you can think of!
 
 
 ### Sizeable Projects
