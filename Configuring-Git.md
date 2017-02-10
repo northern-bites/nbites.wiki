@@ -20,7 +20,7 @@ Navigate to where you want our code to live on your machine. We recommend your h
 
     $> cd ~
 
-Then run the following, with your_username being your GitHub username:
+Then run the following line in the terminal:
 
     $> git clone git@github.com:northern-bites/nbites.git nbites
 
