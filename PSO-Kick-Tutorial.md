@@ -5,8 +5,7 @@
 Start by cd into `nbites/src/man/behaviors` then type `./startPSOKick.sh`. This will begin the program.
 
 #### 2. Using the program ####
-
-    ##### The cmake #####
+##### The cmake #####
 Please change the player name to `pPSOKick` and what you would normally change to install to a robot. Then hit `c` then `g` and install!
     ##### Particle Fitness #####
 After you install to the robot, the code will prompt you for an input. You have three options
