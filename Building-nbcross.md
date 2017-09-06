@@ -17,3 +17,11 @@ This will compile everything locally. It will take a while.
 Once it has finished compiling, run `make config` again. Turn `BUILD_PROTOBUFS` to `OFF`. Press `c` and `g` to configure and generate.
 
 Run `make nbcross` to start nbcross. From now on, you will only have to `cd` to `src/nbcross` and run `make nbcross` to start nbcross from now on.
+
+
+### Optional but recommended ###
+
+In order for you to run nbcross or nbtool from anywhere `cd nbites/src/nbtool/scripts` then run `./install_nbtool_scripts.sh`
+now you can type nbtool or nbcross from anywhere and launch those programs!
+
+
