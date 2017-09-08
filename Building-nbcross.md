@@ -1,6 +1,6 @@
 `nbcross` is the tool we use to run vision code on the computer so we can run vision algorithms on our computer instead of solely on the robot.
 
-This page assumes you've built man and you have the tool open.
+This page assumes you've built man and you have the [tool](https://github.com/northern-bites/nbites/wiki/Tool) open.
 
 `cd` to `~/nbites/src/nbcross`
 
