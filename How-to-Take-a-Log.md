@@ -1,14 +1,10 @@
-### 1. Connect to a Robot
-Turn on the robot you want to use and make sure you are connected to it. See [[Connecting to a Robot]]
-
-### 2. Compile your code
-cd into `nbites/src/man` and type `make cross`. 
+## 1. Compile your code
+cd into `nbites/src/man` and type `make cross` like you normally would. 
 Most of the fields are correct already, but some need to be changed. Specifically, 
 
-**@PYTHON_PLAYER@:** `pSnapshot' is the behavior that is used for taking pictures. 'pBrunswick' is normally used to do other kinds of logging (e.g. loc).
+**@PYTHON_PLAYER@:** `pSnapshot' is the behavior that simply pans its head and take pictures. Use 'pBrunswick' for logging that needs walking. 
 
-**@REMOTE_ADDRESS@:** \<robot name\> if you are using a wireless connection (e.g. mal) or \<robot name\>.local if you are using a wired connection (e.g. mal.local)
-
+**@REMOTE_ADDRESS@:** \<robot name\> if you are using a wireless connection (e.g. mal) or \<robot name\>.local if you are using a wired connection (e.g. mal.local) GOOD LOGS ARE NOT TAKING VIA WIFI!! GO GET AN ETHERNET CABLE!
 **BUILD_PROTOBUF:** `off`
 
 **CMAKE_BUILD_TYPE:** `release`
@@ -17,26 +13,14 @@ Most of the fields are correct already, but some need to be changed. Specificall
 
 After you've set all of the compile options type `c` to configure and `g` to exit and generate the make files which will govern the compilation of our code.
 
-### 3. Install on to the robot
-Run `make install`. Usually you will want to add `-j` to make it go faster (or `-j<number of threads>`).
-This will take a while the first time you run it, but subsequent installs will be faster.
-If you are experiencing problems, try running `make clean` to delete the saved settings.
+## 2. Open the tool
+Open up a new terminal window and type `nbtool`.
 
-### 4. SSH into the robot
-Open a secure shell on the robot by running `ssh nao@<robot address>` (e.g. `ssh nao@mal`).
-
-### 5. Restart the robot to run the code
-In the shell, run `man restart && naolog` (`naolog` will have the robot print output from behavior)
-Once it has stopped printing, you know it is done restarting. Make sure the robot is sitting down before you restart, because it will fall down if you restart while the robot is standing!
-
-### 6. Switch the robot into playing state
-The robot needs to switch states from initial → ready → set → playing, so press the chest button three times.
-It should say 'GAME_PLAYING' when it is in the correct state. The chest button should be green. If you are using the pSnapshot behavior, press the button one more time if you want the head to pan back and forth.
-Also make sure you kill stiffnesses by tapping the chest button twice when you are not actively running the robot around.
-
-### 7. Open and configure the tool
+If this doesnt work:
 In another terminal window or tab, `cd` to the `nbites/src/nbtool` directory and run the command `make nbtool` to start the java tool. 
 
+
+##  3. Configure the tool
 In the furthest left sidebar: under "directory", select "choose" and navigate to the log directory you just created. Under "robot", enter the robot name in the text box. If you want to save the logs (ie, you are not just trying to stream but want to keep the logs in your folder) select "save streamed logs to disk". 
 
 Feel free to adjust write and keep fraction to what you see fit, or to leave them at their defaults, they correspond to what fraction of logs taken are either kept locally in this tool session or else saved to the folder; can be useful if you are logging for a log time but otherwise not hugely relevant. 
@@ -47,12 +31,12 @@ If all goes well, under the "control" section the logging flags should appear. S
 
 You are logging!
 
-### 7.5. Save Logs
+## 3.5. Save Logs
 Click on the "Logs" tag and make sure you've taken some logs. Click on different groups. Find the logs you want and click "Save to directory" and put in the path that you want (should start ".../data/logs/location/robot/log_description...")
 
-FOR ROBOTICS CLASS! USE .../data/logs/searles16/robotics/robot-name/log_description...
+If you dont know what directory to save it, ask the current captains. 
 
-### 8. Upload to our server
+## 4. Upload to our server
 If you want to make the log available to the team, cd into the data/logs/ directory. Run `./sync up folderName/` and the script will take care of the rest. In order to get someone's logs, run the script `./sync down folderName/`. Both scripts will prompt you for your Bowdoin username and password.
 
-### 9. Done!
+## 9. Done!
