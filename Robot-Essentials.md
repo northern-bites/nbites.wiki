@@ -8,7 +8,7 @@
 [Taking a log](https://github.com/northern-bites/nbites/wiki/How-to-Take-a-Log)
 
 ### Lesson 3
-Making a Sweet Move
+[Make a Sweet Move](https://github.com/northern-bites/nbites/wiki/Make-a-Motion)
 
 ### Lesson 4
 Making a new Player
