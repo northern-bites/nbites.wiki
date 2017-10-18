@@ -9,7 +9,7 @@ To test if the connection is working try pinging the robot. For example
 
 `ping <hostname>`
 
-If that works then you're good to try and connect.
+If that works (if you see something like “64 bytes received...”) then you're good to try and connect.
 
 ### Connection via SSH
 
@@ -23,3 +23,5 @@ To ssh into a robot via ethernet:
 
 Ssh via wireless:
 `ssh nao@robot-name`
+
+Once you’ve connected, your terminal prompt will change to show the name of the robot. In most cases, you can confirm that you’re connected by running a `say` command like `say “hello world”`. If the robot speaks, you’ve definitely connected!
