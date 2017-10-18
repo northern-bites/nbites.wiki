@@ -4,16 +4,18 @@ Most of the fields are correct already, but some need to be changed. Specificall
 
 **@PYTHON_PLAYER@:** `pSnapshot' is the behavior that simply pans its head and take pictures. Use 'pBrunswick' for logging that needs walking. 
 
-**@REMOTE_ADDRESS@:** \<robot name\> if you are using a wireless connection (e.g. mal) or \<robot name\>.local if you are using a wired connection (e.g. mal.local) GOOD LOGS ARE NOT TAKING VIA WIFI!! GO GET AN ETHERNET CABLE!
+**@REMOTE_ADDRESS@:** \<robot name\> if you are using a wireless connection (e.g. mal) or \<robot name\>.local if you are using a wired connection (e.g. mal.local) If you want good logs, go get an ethernet cable. Wifi logs are slow and don’t work well.
+
 **BUILD_PROTOBUF:** `off`
 
 **CMAKE_BUILD_TYPE:** `release`
 
-**USE_LOGGING:** Turn this on! impt
+**USE_LOGGING:** Turn this on! Otherwise logging won’t work.
 
 After you've set all of the compile options type `c` to configure and `g` to exit and generate the make files which will govern the compilation of our code.
 
 ## 2. Open the tool
+
 Open up a new terminal window and type `nbtool`.
 
 If this doesnt work:
@@ -31,12 +33,11 @@ If all goes well, under the "control" section the logging flags should appear. S
 
 You are logging!
 
-## 3.5. Save Logs
+## 4. Save Logs
 Click on the "Logs" tag and make sure you've taken some logs. Click on different groups. Find the logs you want and click "Save to directory" and put in the path that you want (should start ".../data/logs/location/robot/log_description...")
 
 If you dont know what directory to save it, ask the current captains. 
 
-## 4. Upload to our server
-If you want to make the log available to the team, cd into the data/logs/ directory. Run `./sync up folderName/` and the script will take care of the rest. In order to get someone's logs, run the script `./sync down folderName/`. Both scripts will prompt you for your Bowdoin username and password.
+## 5. Upload to our server
 
-## 9. Done!
+If you want to make the log available to the team, cd into the data/logs/ directory. Run `./sync up folderName/` and the script will take care of the rest. In order to get someone's logs, run the script `./sync down folderName/`. Both scripts will prompt you for your Bowdoin username and password.
