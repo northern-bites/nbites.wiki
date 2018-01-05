@@ -1,4 +1,4 @@
-Megan Maher '16: 
+Megan Maher '16: [Robot Detection Using Gradient and Color Signatures](https://digitalcommons.bowdoin.edu/cgi/viewcontent.cgi?article=1052&context=honorsprojects)
 
 Josh Imhoff '15: RoboCup goal detection without consistent lighting conditions or unique color cues 
 
